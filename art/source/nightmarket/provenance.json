@@ -1,0 +1,77 @@
+{
+  "generation_records": "generation.json",
+  "reference_input": "The configured image tool accepts text prompts only; approved pictures were viewed by the artist but were not attached to generation calls.",
+  "background": {
+    "source": "raw/plaza-v1.png",
+    "operation": "LANCZOS resize to the 1600x900 design canvas"
+  },
+  "actors": {
+    "source": "raw/cast-v1.png",
+    "operation": "Measured ownership crops, magenta matte reconstruction, premultiplied resizing and sole registration",
+    "registration": "actors.json"
+  },
+  "machine": {
+    "art_source": "existing",
+    "source": "art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png",
+    "operation": "Manual silhouette alpha; preserved-aspect beast head and ornamental layers; compact body remap; original bronze lever; zero-alpha reel interiors"
+  },
+  "card_frame": {
+    "art_source": "existing",
+    "source": "art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png",
+    "operation": "Original parchment scroll outline and tassels with a mirrored clean-paper strip from the same machine",
+    "paper_source_crop": [
+      179,
+      296,
+      235,
+      305
+    ]
+  },
+  "fighter_portraits": {
+    "art_source": "existing",
+    "source": "assets/nightmarket/masters",
+    "operation": "Upper-body crops of the same accepted cast"
+  },
+  "skill_portraits": {
+    "art_source": "api",
+    "source": "raw/skills-v1.png",
+    "operation": "Measured six-cell ownership crops, reconstructed matte and premultiplied resize",
+    "crops": {
+      "ice": [
+        0,
+        0,
+        1280,
+        1080
+      ],
+      "lightning": [
+        1280,
+        0,
+        2560,
+        1080
+      ],
+      "blast": [
+        2560,
+        0,
+        3840,
+        1080
+      ],
+      "heal": [
+        0,
+        1080,
+        1280,
+        2160
+      ],
+      "barrier": [
+        1280,
+        1080,
+        2560,
+        2160
+      ],
+      "repel": [
+        2560,
+        1080,
+        3840,
+        2160
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="56" viewBox="0 0 144 56" data-codeart="storybook-element-fire_trail" data-anchor="126 28"><defs></defs><g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 24 C31 27 32 11 53 14 C39 22 41 29 57 25 C81 13 104 12 137 27 C118 44 86 48 65 37 C51 30 39 42 19 40 C32 35 31 30 7 24Z" fill="#cf7441" fill-opacity="0.20"/>
+<path d="M12 26 C37 32 44 18 63 19 C54 25 55 33 69 29 C91 19 109 18 138 27 C116 36 99 41 78 36 C59 32 48 41 31 36 C48 34 46 28 12 26Z" fill="#e48945" fill-opacity="0.73"/>
+<path d="M38 27 C54 25 61 31 74 29 C92 23 116 22 138 27 C120 33 99 35 84 31 C69 36 57 31 38 33 C48 30 48 28 38 27Z" fill="#f6bd65" fill-opacity="0.93"/>
+<path d="M78 27 C96 29 116 24 137 27 C117 29 107 32 87 30Z" fill="#fff4c9"/>
+<path d="M31 17 C39 18 45 10 54 12 M57 42 Q73 38 86 42 M13 34 L22 35" fill="none" stroke="#f1c37e" stroke-width="1.1" stroke-opacity="0.77"/>
+<path d="M19 13 Q24 11 27 14 Q23 18 19 13Z M47 45 Q53 41 56 44 Q53 49 47 45Z M99 12 Q104 12 106 15 Q101 19 99 12Z" fill="#efbc72" fill-opacity="0.68"/>
+</g></svg>

@@ -1,0 +1,20 @@
+{
+  "NotoSansSC-Regular.ttf": {
+    "bytes": 121392,
+    "source": "art/source/font-cache/noto-sans-sc.ttf",
+    "weight": 400,
+    "missing_runtime_glyphs": 0
+  },
+  "NotoSansSC-Semibold.ttf": {
+    "bytes": 121372,
+    "source": "art/source/font-cache/noto-sans-sc.ttf",
+    "weight": 600,
+    "missing_runtime_glyphs": 0
+  },
+  "NotoSerifSC-Semibold.ttf": {
+    "bytes": 164356,
+    "source": "art/source/font-cache/noto-serif-sc.ttf",
+    "weight": 600,
+    "missing_runtime_glyphs": 0
+  }
+}

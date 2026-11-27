@@ -1,0 +1,96 @@
+{
+  "art_source": "code",
+  "disclosure": "code-drawn, no image model",
+  "animations": {
+    "fire": {
+      "path": "res://assets/illustration/flight_fire.png",
+      "frame_size": [
+        128,
+        80
+      ],
+      "pivot": [
+        96,
+        40
+      ],
+      "raster_scale": 3,
+      "columns": 4,
+      "frame_count": 12,
+      "fps": 18,
+      "display_scale": 0.75,
+      "frames": [
+        "art/source/storybook/flight_frames/fire/frame-00.svg",
+        "art/source/storybook/flight_frames/fire/frame-01.svg",
+        "art/source/storybook/flight_frames/fire/frame-02.svg",
+        "art/source/storybook/flight_frames/fire/frame-03.svg",
+        "art/source/storybook/flight_frames/fire/frame-04.svg",
+        "art/source/storybook/flight_frames/fire/frame-05.svg",
+        "art/source/storybook/flight_frames/fire/frame-06.svg",
+        "art/source/storybook/flight_frames/fire/frame-07.svg",
+        "art/source/storybook/flight_frames/fire/frame-08.svg",
+        "art/source/storybook/flight_frames/fire/frame-09.svg",
+        "art/source/storybook/flight_frames/fire/frame-10.svg",
+        "art/source/storybook/flight_frames/fire/frame-11.svg"
+      ]
+    },
+    "ice": {
+      "path": "res://assets/illustration/flight_ice.png",
+      "frame_size": [
+        128,
+        80
+      ],
+      "pivot": [
+        96,
+        40
+      ],
+      "raster_scale": 3,
+      "columns": 4,
+      "frame_count": 12,
+      "fps": 18,
+      "display_scale": 0.75,
+      "frames": [
+        "art/source/storybook/flight_frames/ice/frame-00.svg",
+        "art/source/storybook/flight_frames/ice/frame-01.svg",
+        "art/source/storybook/flight_frames/ice/frame-02.svg",
+        "art/source/storybook/flight_frames/ice/frame-03.svg",
+        "art/source/storybook/flight_frames/ice/frame-04.svg",
+        "art/source/storybook/flight_frames/ice/frame-05.svg",
+        "art/source/storybook/flight_frames/ice/frame-06.svg",
+        "art/source/storybook/flight_frames/ice/frame-07.svg",
+        "art/source/storybook/flight_frames/ice/frame-08.svg",
+        "art/source/storybook/flight_frames/ice/frame-09.svg",
+        "art/source/storybook/flight_frames/ice/frame-10.svg",
+        "art/source/storybook/flight_frames/ice/frame-11.svg"
+      ]
+    },
+    "storm": {
+      "path": "res://assets/illustration/flight_storm.png",
+      "frame_size": [
+        128,
+        80
+      ],
+      "pivot": [
+        96,
+        40
+      ],
+      "raster_scale": 3,
+      "columns": 4,
+      "frame_count": 12,
+      "fps": 18,
+      "display_scale": 0.75,
+      "frames": [
+        "art/source/storybook/flight_frames/storm/frame-00.svg",
+        "art/source/storybook/flight_frames/storm/frame-01.svg",
+        "art/source/storybook/flight_frames/storm/frame-02.svg",
+        "art/source/storybook/flight_frames/storm/frame-03.svg",
+        "art/source/storybook/flight_frames/storm/frame-04.svg",
+        "art/source/storybook/flight_frames/storm/frame-05.svg",
+        "art/source/storybook/flight_frames/storm/frame-06.svg",
+        "art/source/storybook/flight_frames/storm/frame-07.svg",
+        "art/source/storybook/flight_frames/storm/frame-08.svg",
+        "art/source/storybook/flight_frames/storm/frame-09.svg",
+        "art/source/storybook/flight_frames/storm/frame-10.svg",
+        "art/source/storybook/flight_frames/storm/frame-11.svg"
+      ]
+    }
+  }
+}

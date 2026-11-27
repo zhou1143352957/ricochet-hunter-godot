@@ -1,0 +1,164 @@
+{
+  "environment": {
+    "counts": {
+      "triangles": 19954,
+      "meshes": 14,
+      "surfaces": 22
+    },
+    "decoration_projection": {
+      "BrokenForestColumns": {
+        "play_overlap_px2": 0.0,
+        "four_pixel_margin_overlap_px2": 0.0
+      },
+      "ForestWarmWood": {
+        "play_overlap_px2": 0.0,
+        "four_pixel_margin_overlap_px2": 0.0
+      },
+      "ForestPaintedCrowns": {
+        "play_overlap_px2": 0.0,
+        "four_pixel_margin_overlap_px2": 0.0
+      },
+      "MossBoundaryRocks": {
+        "play_overlap_px2": 0.0,
+        "four_pixel_margin_overlap_px2": 0.0
+      },
+      "FernLeafClusters": {
+        "play_overlap_px2": 0.0,
+        "four_pixel_margin_overlap_px2": 0.0
+      },
+      "FlowerHeads": {
+        "play_overlap_px2": 0.0,
+        "four_pixel_margin_overlap_px2": 0.0
+      },
+      "WoodlandMushrooms": {
+        "play_overlap_px2": 0.0,
+        "four_pixel_margin_overlap_px2": 0.0
+      },
+      "RuinLowStoneFrame": {
+        "play_overlap_px2": 0.0,
+        "four_pixel_margin_overlap_px2": 6027.851025179614
+      }
+    },
+    "distant_forest_screen_bounds": [
+      -9.5367431640625e-06,
+      -9.999989652986926,
+      480.00000953674316,
+      151.00000198230651
+    ],
+    "ground": {
+      "vertices": 84,
+      "faces": 158,
+      "edges": 241,
+      "interior_shared_edges": 233,
+      "outer_edges": 8,
+      "area_m2": 281.2013713777269,
+      "hunter_threshold_z": 7.99682005601114
+    },
+    "framing_canopy": {
+      "clusters": [
+        {
+          "vertices": 62,
+          "triangles": 120
+        },
+        {
+          "vertices": 62,
+          "triangles": 120
+        },
+        {
+          "vertices": 62,
+          "triangles": 120
+        },
+        {
+          "vertices": 62,
+          "triangles": 120
+        },
+        {
+          "vertices": 62,
+          "triangles": 120
+        },
+        {
+          "vertices": 62,
+          "triangles": 120
+        }
+      ],
+      "silhouette_leaves": [
+        {
+          "vertices": 7,
+          "triangles": 10
+        },
+        {
+          "vertices": 7,
+          "triangles": 10
+        },
+        {
+          "vertices": 7,
+          "triangles": 10
+        },
+        {
+          "vertices": 7,
+          "triangles": 10
+        },
+        {
+          "vertices": 7,
+          "triangles": 10
+        },
+        {
+          "vertices": 7,
+          "triangles": 10
+        },
+        {
+          "vertices": 7,
+          "triangles": 10
+        },
+        {
+          "vertices": 7,
+          "triangles": 10
+        },
+        {
+          "vertices": 7,
+          "triangles": 10
+        },
+        {
+          "vertices": 7,
+          "triangles": 10
+        },
+        {
+          "vertices": 7,
+          "triangles": 10
+        },
+        {
+          "vertices": 7,
+          "triangles": 10
+        }
+      ],
+      "material_triangles": {
+        "crown": 5376,
+        "canopy": 720,
+        "leaf": 120
+      },
+      "screen_bounds": [
+        26.367297172546387,
+        31.42068839088546,
+        449.91501808166504,
+        92.97455270498466
+      ],
+      "title_overlap_px2": 0.0
+    },
+    "atlas": {
+      "size": [
+        2048,
+        2048
+      ],
+      "regions": 16,
+      "canopy_region_px": [
+        1264,
+        1920,
+        2032,
+        2032
+      ],
+      "used_source_materials": 17,
+      "uv_failures": []
+    }
+  },
+  "failures": []
+}

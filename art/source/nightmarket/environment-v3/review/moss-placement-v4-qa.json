@@ -1,0 +1,14 @@
+{
+  "stage": "production_ground_camera_lighting",
+  "verified_client_date": "2026-11-27",
+  "method": "Blender BVH upward rays from every authored moss top vertex against the actual paving mesh",
+  "paving_source": "../build_plaza_structure.py",
+  "moss_patches": 650,
+  "checked_top_vertices": 5200,
+  "moss_top_vertices_under_paving": 0,
+  "moss_top_height_metres": -0.002,
+  "reversed_rendered_corner_normals": 0,
+  "smooth_polygons": 0,
+  "passed": true,
+  "runtime_integrated": false
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="800" viewBox="0 0 480 800" data-codeart="storybook">
+<path d="M0 0H11C9 25 18 40 15 60 C9 86 13 111 18 131 C18 154 11 168 10 194L0 208Z" fill="#425f48" stroke="#304d41" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 26C7 44 9 61 6 76 M7 109Q12 132 8 151 M4 174Q5 185 4 194" fill="none" stroke="#899a69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480 0H470C472 24 462 44 466 62 C472 81 467 103 463 126 C460 149 470 161 470 190L480 207Z" fill="#405f49" stroke="#304d41" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M479 27Q470 49 474 68 M469 106Q465 125 470 145 M474 167L475 189" fill="none" stroke="#90a071" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 84C19 77 26 68 45 66L48 70C30 73 22 85 10 91Z" fill="#586c4b" stroke="#344e40" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M472 85C457 79 448 68 432 66L429 70C447 76 455 87 470 92Z" fill="#576b4b" stroke="#344e40" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 86Q26 77 45 69 M470 87Q451 76 432 69" fill="none" stroke="#a5ab74" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 157L7 161L4 170 M474 147L478 152L475 160" fill="none" stroke="#304d41" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

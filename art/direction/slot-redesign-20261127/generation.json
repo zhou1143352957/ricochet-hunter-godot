@@ -1,0 +1,110 @@
+[
+  {
+    "asset": "gameplay",
+    "status": "superseded_gameplay_concept",
+    "route": "configured_image_studio_mcp",
+    "model": "gpt-image-2.5-flare",
+    "prompt": "prompts/gameplay.txt",
+    "requested_size": "1024x1536",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/gameplay-v1.png",
+        "size": [
+          1024,
+          1536
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "slot-machine",
+    "status": "concept_pending_user_review",
+    "route": "configured_image_studio_mcp",
+    "model": "gpt-image-2.5-flare",
+    "prompt": "prompts/slot-machine.txt",
+    "requested_size": "1536x1024",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "crew",
+    "status": "concept_pending_user_review",
+    "route": "configured_image_studio_mcp",
+    "model": "gpt-image-2.5-flare",
+    "prompt": "prompts/crew.txt",
+    "requested_size": "1536x1024",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/crew-v1.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "lane-gameplay-v2",
+    "status": "superseded_gameplay_concept",
+    "route": "configured_image_studio_mcp",
+    "model": "gpt-image-2.5-flare",
+    "prompt": "prompts/lane-gameplay-v2.txt",
+    "requested_size": "3840x2160",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/lane-gameplay-v2.png",
+        "size": [
+          1672,
+          941
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "lane-gameplay-v3",
+    "status": "superseded_gameplay_concept",
+    "route": "configured_image_studio_mcp",
+    "model": "gpt-image-2.5-flare",
+    "prompt": "prompts/lane-gameplay-v3.txt",
+    "requested_size": "3840x2160",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/lane-gameplay-v3.png",
+        "size": [
+          1672,
+          941
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "open-battle-v4",
+    "status": "concept_pending_user_review",
+    "route": "configured_image_studio_mcp",
+    "model": "gpt-image-2.5-flare",
+    "prompt": "prompts/open-battle-v4.txt",
+    "requested_size": "3840x2160",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/open-battle-v4.png",
+        "size": [
+          1672,
+          941
+        ],
+        "mode": "RGB"
+      }
+    ]
+  }
+]

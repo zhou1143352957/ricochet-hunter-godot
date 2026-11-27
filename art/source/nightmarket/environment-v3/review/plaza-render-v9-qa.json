@@ -1,0 +1,75 @@
+{
+  "source_scene": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/plaza-structure-v9.blend",
+  "author_scene_saved": false,
+  "runtime_integrated": false,
+  "engine": "CYCLES",
+  "samples": 32,
+  "world": "CoolNightmarketAmbient",
+  "lights": [
+    "WarmUpperLeftKey"
+  ],
+  "view_transform": "AgX",
+  "exposure": 0.3499999940395355,
+  "focus_position": [
+    0.19339805841445923,
+    -0.4893743693828583,
+    0.0
+  ],
+  "focus_weathered_stone_index": 451,
+  "views": [
+    {
+      "image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/review/plaza-structure-v9.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "camera_position": [
+        0.0,
+        -18.354446411132812,
+        26.212865829467773
+      ],
+      "camera_euler_radians": [
+        0.6108651757240295,
+        -0.0,
+        0.0
+      ],
+      "horizontal_ortho_scale_metres": 19.025949478149414
+    },
+    {
+      "image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/review/stone-moss-closeup-v9.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "camera_position": [
+        0.19339805841445923,
+        -11.96090316772461,
+        16.383041381835938
+      ],
+      "camera_euler_radians": [
+        0.6108651757240295,
+        -0.0,
+        0.0
+      ],
+      "horizontal_ortho_scale_metres": 2.9000000953674316
+    },
+    {
+      "image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/review/stone-moss-oblique-v9.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "camera_position": [
+        7.117170333862305,
+        -15.337451934814453,
+        11.471529006958008
+      ],
+      "camera_euler_radians": [
+        0.9599313139915466,
+        -6.225477022780979e-09,
+        0.43633246421813965
+      ],
+      "horizontal_ortho_scale_metres": 2.9000000953674316
+    }
+  ]
+}

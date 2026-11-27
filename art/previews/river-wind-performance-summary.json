@@ -1,0 +1,36 @@
+{
+  "presentation": "illustrated-2d",
+  "renderer": "Apple M4",
+  "resolution": [
+    480,
+    800
+  ],
+  "sample_count": 3835,
+  "frame_ms": {
+    "median": 16.666,
+    "p95": 16.6666666666667,
+    "min": 2.277,
+    "max": 37.441
+  },
+  "draw_calls": {
+    "median": 95.0,
+    "p95": 120.0,
+    "min": 58.0,
+    "max": 272.0
+  },
+  "primitives": {
+    "median": 3134.0,
+    "p95": 5098.0,
+    "min": 882.0,
+    "max": 21728.0
+  },
+  "fps": {
+    "median": 60.0,
+    "p95": 60.0,
+    "min": 59.0,
+    "max": 61.0
+  },
+  "fps_below_60_samples": 64,
+  "frame_ms_above_16_667_samples": 15,
+  "png_bytes": 1381664
+}

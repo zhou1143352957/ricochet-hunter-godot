@@ -1,0 +1,208 @@
+{
+  "status": "pass",
+  "source": "authored SVG curves",
+  "raster_scale": 3,
+  "river_centerline_points": 261,
+  "river_alpha_area_logical_pixels": 55656.78,
+  "visible_water_area_logical_pixels": 39989.22,
+  "visible_lower_water_area_logical_pixels": 26962.22,
+  "battle_water_or_canopy_overlap": 0,
+  "battle_or_hero_foliage_overlap_at_max_motion": 0,
+  "shader_author_displacement_maximum": [
+    3.7,
+    0.42
+  ],
+  "hero_feet_on_bridge": true,
+  "motion_placements": [
+    {
+      "index": 0,
+      "kind": "crown_far",
+      "full_motion_bbox": [
+        4.667,
+        19.667,
+        475.0,
+        128.667
+      ]
+    },
+    {
+      "index": 1,
+      "kind": "bough_left",
+      "full_motion_bbox": [
+        0.0,
+        19.0,
+        205.0,
+        146.667
+      ]
+    },
+    {
+      "index": 2,
+      "kind": "bough_right",
+      "full_motion_bbox": [
+        286.667,
+        18.333,
+        480.0,
+        148.0
+      ]
+    },
+    {
+      "index": 3,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        0.0,
+        203.333,
+        21.667,
+        244.0
+      ]
+    },
+    {
+      "index": 4,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        1.0,
+        324.0,
+        26.667,
+        368.0
+      ]
+    },
+    {
+      "index": 5,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        0.0,
+        451.333,
+        24.0,
+        493.667
+      ]
+    },
+    {
+      "index": 6,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        1.0,
+        559.0,
+        26.0,
+        602.333
+      ]
+    },
+    {
+      "index": 7,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        458.0,
+        214.667,
+        480.0,
+        255.333
+      ]
+    },
+    {
+      "index": 8,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        455.333,
+        333.333,
+        480.0,
+        376.667
+      ]
+    },
+    {
+      "index": 9,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        458.0,
+        457.667,
+        480.0,
+        499.333
+      ]
+    },
+    {
+      "index": 10,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        456.667,
+        569.0,
+        480.0,
+        609.0
+      ]
+    },
+    {
+      "index": 11,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        0.0,
+        675.667,
+        28.667,
+        731.333
+      ]
+    },
+    {
+      "index": 12,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        452.333,
+        676.0,
+        480.0,
+        732.667
+      ]
+    },
+    {
+      "index": 13,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        76.0,
+        715.333,
+        103.0,
+        759.0
+      ]
+    },
+    {
+      "index": 14,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        375.667,
+        714.0,
+        402.667,
+        759.333
+      ]
+    },
+    {
+      "index": 15,
+      "kind": "sprig",
+      "full_motion_bbox": [
+        25.0,
+        734.667,
+        59.333,
+        761.0
+      ]
+    },
+    {
+      "index": 16,
+      "kind": "sprig",
+      "full_motion_bbox": [
+        119.667,
+        737.333,
+        152.667,
+        761.667
+      ]
+    },
+    {
+      "index": 17,
+      "kind": "sprig",
+      "full_motion_bbox": [
+        328.333,
+        737.667,
+        359.333,
+        761.0
+      ]
+    },
+    {
+      "index": 18,
+      "kind": "sprig",
+      "full_motion_bbox": [
+        421.333,
+        734.667,
+        455.333,
+        760.0
+      ]
+    }
+  ]
+}

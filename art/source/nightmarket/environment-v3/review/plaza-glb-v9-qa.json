@@ -1,0 +1,251 @@
+{
+  "glb": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/plaza-structure-v9.glb",
+  "bytes": 21353336,
+  "runtime_integrated": false,
+  "meshes": [
+    {
+      "name": "FlagstonePavingMesh",
+      "node": "FlagstonePaving",
+      "vertices": 96708,
+      "triangles": 104560,
+      "primitives": 1,
+      "godot_height_range_metres": [
+        -0.11999999731779099,
+        0.003786905435845256
+      ],
+      "issues": {
+        "nonfinite_values": 0,
+        "invalid_indices": 0,
+        "nonunit_normals": 0,
+        "degenerate_geometry_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "reversed_corner_normals": 0,
+        "invalid_vertex_colors": 0
+      }
+    },
+    {
+      "name": "RecessedJointMossMesh",
+      "node": "RecessedJointMoss",
+      "vertices": 70101,
+      "triangles": 50468,
+      "primitives": 1,
+      "godot_height_range_metres": [
+        -0.02800000086426735,
+        -0.001500000013038516
+      ],
+      "issues": {
+        "nonfinite_values": 0,
+        "invalid_indices": 0,
+        "nonunit_normals": 0,
+        "degenerate_geometry_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "reversed_corner_normals": 0,
+        "invalid_vertex_colors": 0
+      }
+    },
+    {
+      "name": "Cube",
+      "node": "RecessedStoneFoundation",
+      "vertices": 24,
+      "triangles": 12,
+      "primitives": 1,
+      "godot_height_range_metres": [
+        -0.18599999696016312,
+        -0.026000000536441803
+      ],
+      "issues": {
+        "nonfinite_values": 0,
+        "invalid_indices": 0,
+        "nonunit_normals": 0,
+        "degenerate_geometry_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "reversed_corner_normals": 0,
+        "invalid_vertex_colors": 0
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "BlueGrayWeatheredFlagstone",
+      "base_color_factor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness_factor": 1.0,
+      "vertex_color_attribute": "Weathering",
+      "textures": {
+        "base_color": "flagstone-basecolor-v9",
+        "normal": "flagstone-normal-v9",
+        "roughness_green_channel": "flagstone-roughness-v9"
+      },
+      "metallic": 0.0,
+      "alpha_mode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ForestGreenJointMoss",
+      "base_color_factor": [
+        0.7200000286102295,
+        1,
+        0.8399999737739563,
+        1
+      ],
+      "roughness_factor": 1.0,
+      "vertex_color_attribute": null,
+      "textures": {
+        "base_color": "moss-basecolor-v9",
+        "normal": "moss-normal-v9",
+        "roughness_green_channel": "moss-roughness-v9"
+      },
+      "metallic": 0.0,
+      "alpha_mode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "RecessedStoneFoundation",
+      "base_color_factor": [
+        0.17000000178813934,
+        0.1599999964237213,
+        0.14499999582767487,
+        1
+      ],
+      "roughness_factor": 0.9800000190734863,
+      "vertex_color_attribute": null,
+      "textures": {},
+      "metallic": 0.0,
+      "alpha_mode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "flagstone-normal-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "bit_depth": 8,
+      "channels": "RGB",
+      "bytes": 3020962
+    },
+    {
+      "name": "flagstone-basecolor-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "bit_depth": 8,
+      "channels": "RGB",
+      "bytes": 2337225
+    },
+    {
+      "name": "flagstone-roughness-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "bit_depth": 8,
+      "channels": "RGB",
+      "bytes": 571232
+    },
+    {
+      "name": "moss-normal-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "bit_depth": 8,
+      "channels": "RGB",
+      "bytes": 3949424
+    },
+    {
+      "name": "moss-basecolor-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "bit_depth": 8,
+      "channels": "RGB",
+      "bytes": 2457945
+    },
+    {
+      "name": "moss-roughness-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "bit_depth": 8,
+      "channels": "RGB",
+      "bytes": 650149
+    }
+  ],
+  "camera": {
+    "elevation_degrees": 55.00000251578662,
+    "godot_keep_height_size": 10.702096581459045,
+    "actor_projected_height_pixels": 81.99999746839268,
+    "anchors": [
+      {
+        "name": "Anchor_Camp",
+        "projected_pixels": [
+          184.99999548875667,
+          384.9998675526447
+        ],
+        "error_pixels": 0.00013252416100270595
+      },
+      {
+        "name": "Anchor_FieldBottomLeft",
+        "projected_pixels": [
+          209.99998295752505,
+          659.9998847370782
+        ],
+        "error_pixels": 0.00011651603790908754
+      },
+      {
+        "name": "Anchor_FieldBottomRight",
+        "projected_pixels": [
+          1550.000025062463,
+          659.9998847370782
+        ],
+        "error_pixels": 0.00011795621301858498
+      },
+      {
+        "name": "Anchor_FieldCentre",
+        "projected_pixels": [
+          880.0000040099941,
+          429.9998690581904
+        ],
+        "error_pixels": 0.00013100319670455358
+      },
+      {
+        "name": "Anchor_FieldTopLeft",
+        "projected_pixels": [
+          209.99998295752505,
+          199.99985748529616
+        ],
+        "error_pixels": 0.00014353009009533086
+      },
+      {
+        "name": "Anchor_FieldTopRight",
+        "projected_pixels": [
+          1550.000025062463,
+          199.99985748529616
+        ],
+        "error_pixels": 0.0001447016512083662
+      }
+    ]
+  }
+}

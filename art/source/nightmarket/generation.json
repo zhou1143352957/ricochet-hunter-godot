@@ -1,0 +1,275 @@
+[
+  {
+    "asset": "plaza",
+    "art_source": "api",
+    "route": "configured_image_studio_mcp",
+    "model": "gpt-image-2.5-flare",
+    "prompt": "prompts/plaza.txt",
+    "requested_size": "3840x2160",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/plaza-v1.png",
+        "size": [
+          1672,
+          941
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "cast",
+    "art_source": "api",
+    "route": "configured_image_studio_mcp",
+    "model": "gpt-image-2.5-flare",
+    "prompt": "prompts/cast.txt",
+    "requested_size": "3840x2160",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/cast-v1.png",
+        "size": [
+          1448,
+          1086
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "skills",
+    "art_source": "api",
+    "route": "configured_image_studio_mcp",
+    "model": "gpt-image-2.5-flare",
+    "prompt": "prompts/skills.txt",
+    "requested_size": "3840x2160",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/skills-v1.png",
+        "size": [
+          3840,
+          2160
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "camp-gate-v3",
+    "art_source": "api",
+    "route": "imagegen_bundled_cli_edit",
+    "requested_model": "gpt-image-2.5-flare",
+    "response_model": null,
+    "response_model_observation": "The bundled CLI does not expose the raw API response.",
+    "prompt": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/prompts/camp-gate.txt",
+    "references": [
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/open-battle-v4.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png"
+    ],
+    "requested_size": "1024x1024",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/camp-gate-v3.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "market-shop-v3",
+    "art_source": "api",
+    "route": "imagegen_bundled_cli_edit",
+    "requested_model": "gpt-image-2.5-flare",
+    "response_model": null,
+    "response_model_observation": "The bundled CLI does not expose the raw API response.",
+    "prompt": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/prompts/market-shop.txt",
+    "references": [
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/open-battle-v4.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png"
+    ],
+    "requested_size": "1024x1024",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/market-shop-v3.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "bronze-lantern-v3",
+    "art_source": "api",
+    "route": "imagegen_bundled_cli_edit",
+    "requested_model": "gpt-image-2.5-flare",
+    "response_model": null,
+    "response_model_observation": "The bundled CLI does not expose the raw API response.",
+    "prompt": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/prompts/bronze-lantern.txt",
+    "references": [
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/open-battle-v4.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png"
+    ],
+    "requested_size": "1024x1024",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/bronze-lantern-v3.png",
+        "size": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA"
+      }
+    ]
+  },
+  {
+    "asset": "bronze-lantern-v4",
+    "art_source": "api",
+    "route": "imagegen_bundled_cli_edit",
+    "requested_model": "gpt-image-2.5-flare",
+    "response_model": null,
+    "response_model_observation": "The bundled CLI does not expose the raw API response.",
+    "prompt": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/prompts/bronze-lantern-v4.txt",
+    "references": [
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/open-battle-v4.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/bronze-lantern-v3.png"
+    ],
+    "requested_size": "1024x1024",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/bronze-lantern-v4.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "stone-surface-v3",
+    "art_source": "api",
+    "route": "imagegen_bundled_cli_edit",
+    "requested_model": "gpt-image-2.5-flare",
+    "response_model": null,
+    "response_model_observation": "The bundled CLI does not expose the raw API response.",
+    "prompt": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/prompts/stone-surface.txt",
+    "references": [
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/open-battle-v4.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png"
+    ],
+    "requested_size": "1024x1024",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/stone-surface-v3.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "stone-surface-v4",
+    "art_source": "api",
+    "route": "imagegen_bundled_cli_edit",
+    "requested_model": "gpt-image-2.5-flare",
+    "response_model": null,
+    "response_model_observation": "The bundled CLI does not expose the raw API response.",
+    "prompt": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/prompts/stone-surface-v4.txt",
+    "references": [
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/open-battle-v4.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png"
+    ],
+    "requested_size": "1024x1024",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/stone-surface-v4.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "moss-surface-v4",
+    "art_source": "api",
+    "route": "imagegen_bundled_cli_edit",
+    "requested_model": "gpt-image-2.5-flare",
+    "response_model": null,
+    "response_model_observation": "The bundled CLI does not expose the raw API response.",
+    "prompt": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/prompts/moss-surface-v4.txt",
+    "references": [
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/open-battle-v4.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png"
+    ],
+    "requested_size": "1024x1024",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/moss-surface-v4.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "stone-surface-v5",
+    "art_source": "api",
+    "route": "imagegen_bundled_cli_edit",
+    "requested_model": "gpt-image-2.5-flare",
+    "response_model": null,
+    "response_model_observation": "The bundled CLI does not expose the raw API response.",
+    "prompt": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/prompts/stone-surface-v5.txt",
+    "references": [
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/stone-surface-v4.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/open-battle-v4.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png"
+    ],
+    "requested_size": "1024x1024",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/stone-surface-v5.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGB"
+      }
+    ]
+  },
+  {
+    "asset": "moss-surface-v5",
+    "art_source": "api",
+    "route": "imagegen_bundled_cli_edit",
+    "requested_model": "gpt-image-2.5-flare",
+    "response_model": null,
+    "response_model_observation": "The bundled CLI does not expose the raw API response.",
+    "prompt": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/prompts/moss-surface-v5.txt",
+    "references": [
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/moss-surface-v4.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/open-battle-v4.png",
+      "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/slot-machine-v1.png"
+    ],
+    "requested_size": "1024x1024",
+    "images": [
+      {
+        "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/moss-surface-v5.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGB"
+      }
+    ]
+  }
+]

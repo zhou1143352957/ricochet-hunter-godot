@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" data-codeart="storybook-element-storm" data-anchor="48 48"><defs><radialGradient id="storm-halo"><stop stop-color="#d4b7e9" stop-opacity="0.43"/><stop offset="0.56" stop-color="#d4b7e9" stop-opacity="0.18"/><stop offset="1" stop-color="#8e73b4" stop-opacity="0"/></radialGradient></defs><g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="48" cy="49" r="40" fill="url(#storm-halo)"/>
+<path d="M19 42 C22 26 33 18 49 21 C67 18 82 35 77 54 C79 70 66 82 48 79 C31 83 16 69 18 52Z" fill="#9784bd" stroke="#726293" stroke-width="1.9"/>
+<path d="M25 41 C28 28 45 24 57 29 C69 34 73 47 67 60 C64 72 49 74 38 68 C27 65 20 53 25 41Z" fill="#baa5d4"/>
+<path d="M31 34 C35 27 48 26 55 29 C47 29 40 34 36 42 C29 45 27 39 31 34Z" fill="#e0d3e9"/>
+<path d="M33 43 C43 38 52 36 66 45 C73 51 65 64 55 66 C42 71 34 62 30 54 C33 53 36 48 33 43Z" fill="#d5c4e3"/>
+<path d="M40 38 L50 42 L45 50 L59 46 L52 58 L62 59 M38 56 L47 61 L58 54" fill="none" stroke="#fff4d1" stroke-width="3.3"/>
+<path d="M41 38 L50 42 L45 50 L59 46 L52 58 L62 59" fill="none" stroke="#fffbed" stroke-width="1.25"/>
+<path d="M18 39 L9 37 L14 28 L7 26 M77 34 L85 25 L80 20 L88 14 M77 64 L88 68 L84 76 L90 81 M22 70 L15 77 L21 85" fill="none" stroke="#b298d5" stroke-width="3.1"/>
+<path d="M18 39 L9 37 L14 28 M77 34 L85 25 L80 20 M77 64 L88 68 L84 76 M22 70 L15 77" fill="none" stroke="#f8f0d4" stroke-width="1.2"/>
+<path d="M30 16 Q45 11 57 16 M81 44 Q85 53 79 60 M58 85 Q44 89 35 83" fill="none" stroke="#d2bcdf" stroke-width="2.0"/>
+</g></svg>

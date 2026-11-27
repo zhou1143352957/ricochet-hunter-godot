@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="80" viewBox="0 0 128 80" data-anchor="96 40">
+<title>ice flight, frame 06</title>
+<desc>Code-drawn elemental motion; fixed pivot 96,40; facing right.</desc>
+<defs><radialGradient id="frost-halo"><stop offset="0%" stop-color="#d7ede8" stop-opacity="0.32"/><stop offset="58%" stop-color="#a5d4dc" stop-opacity="0.16"/><stop offset="100%" stop-color="#a5d4dc" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="96" cy="40" rx="22" ry="22" fill="url(#frost-halo)" opacity="1"/>
+<path d="M12,42.233 C13.833,41.623 19.167,39.506 23,37.986 C26.833,36.466 30.833,33.602 35,33.113 C39.167,32.624 43.5,34.693 48,35.052 C52.5,35.411 57.5,35.083 62,35.265 C66.5,35.447 70.667,35.636 75,36.141 C79.333,36.647 85.833,37.542 88,38.3 C90.167,39.058 90.167,39.149 88,40.69 C85.833,42.232 79.333,46.534 75,47.549 C70.667,48.564 66.5,47.776 62,46.781 C57.5,45.785 52.5,41.991 48,41.575 C43.5,41.159 39.167,43.829 35,44.285 C30.833,44.741 26.833,44.751 23,44.311 C19.167,43.871 13.833,41.989 12,41.642 C10.167,41.296 10.167,42.842 12,42.233 Z" fill="#aacfd6" opacity="0.36"/>
+<path d="M53.775,32.13 C53.775,32.508 53.375,32.709 52.768,33.263 C52.16,33.816 51.113,35.087 50.13,35.451 C49.147,35.816 47.853,35.816 46.87,35.451 C45.887,35.087 44.84,33.816 44.232,33.263 C43.625,32.709 43.225,32.508 43.225,32.13 C43.225,31.753 43.625,31.551 44.232,30.998 C44.84,30.444 45.887,29.174 46.87,28.809 C47.853,28.444 49.147,28.444 50.13,28.809 C51.113,29.174 52.16,30.444 52.768,30.998 C53.375,31.551 53.775,31.753 53.775,32.13 Z" fill="#d9e9e4" opacity="0.454"/>
+<path d="M45.862,32.658 Q48.5,29.387 51.929,31.444" fill="none" opacity="0.375" stroke="#80b6c7" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37.4,47.492 C37.4,47.998 36.915,48.352 36.178,49.009 C35.441,49.665 34.17,51.03 32.978,51.434 C31.785,51.838 30.215,51.838 29.022,51.434 C27.83,51.03 26.559,49.665 25.822,49.009 C25.085,48.352 24.6,47.998 24.6,47.492 C24.6,46.987 25.085,46.633 25.822,45.976 C26.559,45.319 27.83,43.955 29.022,43.551 C30.215,43.146 31.785,43.146 32.978,43.551 C34.17,43.955 35.441,45.319 36.178,45.976 C36.915,46.633 37.4,46.987 37.4,47.492 Z" fill="#d9e9e4" opacity="0.27"/>
+<path d="M27.8,48.132 Q31,44.164 35.16,46.66" fill="none" opacity="0.223" stroke="#80b6c7" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86.525,36.917 C86.525,37.039 86.296,36.936 85.947,37.282 C85.599,37.629 84.998,38.711 84.435,38.997 C83.871,39.283 83.129,39.283 82.565,38.997 C82.002,38.711 81.401,37.629 81.053,37.282 C80.704,36.936 80.475,37.039 80.475,36.917 C80.475,36.795 80.704,36.898 81.053,36.551 C81.401,36.205 82.002,35.123 82.565,34.837 C83.129,34.551 83.871,34.551 84.435,34.837 C84.998,35.123 85.599,36.205 85.947,36.551 C86.296,36.898 86.525,36.795 86.525,36.917 Z" fill="#d9e9e4" opacity="0.072"/>
+<path d="M81.987,37.219 Q83.5,35.344 85.466,36.524" fill="none" opacity="0.059" stroke="#80b6c7" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70.15,46.505 C70.15,46.755 69.835,46.804 69.357,47.255 C68.879,47.705 68.056,48.881 67.282,49.206 C66.509,49.531 65.491,49.531 64.718,49.206 C63.944,48.881 63.121,47.705 62.643,47.255 C62.165,46.804 61.85,46.755 61.85,46.505 C61.85,46.256 62.165,46.207 62.643,45.756 C63.121,45.306 63.944,44.13 64.718,43.805 C65.491,43.48 66.509,43.48 67.282,43.805 C68.056,44.13 68.879,45.306 69.357,45.756 C69.835,46.207 70.15,46.256 70.15,46.505 Z" fill="#d9e9e4" opacity="0.372"/>
+<path d="M63.925,46.92 Q66,44.347 68.698,45.966" fill="none" opacity="0.307" stroke="#80b6c7" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48.937,27.85 L44.765,24.812 L41.983,28.15 L45.981,30.888 Z" fill="#d7eeea" opacity="0.918" stroke="#6cabc1" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48.937,27.85 L44.765,24.812 L45.46,27.85 Z" fill="#eff8ed" opacity="0.918"/>
+<path d="M28.608,53.8 L25.862,51.541 L24.032,54.1 L26.663,56.059 Z" fill="#d7eeea" opacity="0.125" stroke="#6cabc1" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.608,53.8 L25.862,51.541 L26.32,53.8 Z" fill="#eff8ed" opacity="0.125"/>
+<path d="M68.465,29.55 L64.523,27.252 L61.895,29.85 L65.673,31.848 Z" fill="#d7eeea" opacity="0.79" stroke="#6cabc1" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68.465,29.55 L64.523,27.252 L65.18,29.55 Z" fill="#eff8ed" opacity="0.79"/>
+<path d="M81,40 L95,26 L114,40 L96.763,53.546 Z" fill="#9dcbda" opacity="1" stroke="#5d8ba3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114,40 L98.283,38.118 L95,26 Z" fill="#f3f8e9" opacity="1" stroke="#6f9fb4" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M109.024,37.724 L100.065,36.651 L102.428,34.706 Z" fill="#f4faef" opacity="0.24"/>
+<path d="M109.024,37.724 L100.065,36.651" fill="none" opacity="0.8" stroke="#f8fcf4" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114,40 L96.763,53.546 L98.283,38.118 Z" fill="#c7e7e7" opacity="1" stroke="#6f9fb4" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M109.277,41.672 L99.452,49.393 L103.015,43.888 Z" fill="#f4faef" opacity="0.24"/>
+<path d="M109.277,41.672 L99.452,49.393" fill="none" opacity="0.8" stroke="#f8fcf4" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M81,40 L98.283,38.118 L95,26 Z" fill="#c7e7e7" opacity="1" stroke="#6f9fb4" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M85.484,37.724 L95.335,36.651 L91.428,34.706 Z" fill="#f4faef" opacity="0.24"/>
+<path d="M81,40 L96.763,53.546 L98.283,38.118 Z" fill="#8fc9d8" opacity="1" stroke="#6f9fb4" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M81,40 L98.283,38.118 L114,40" fill="none" opacity="0.78" stroke="#e6f3ea" stroke-width="0.92" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="96" cy="40" rx="1.05" ry="1.05" fill="#edf6eb" opacity="0.8"/>
+</svg>

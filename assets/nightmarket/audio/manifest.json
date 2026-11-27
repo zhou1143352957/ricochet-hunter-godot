@@ -1,0 +1,16 @@
+{
+  "source": "original procedural audio",
+  "sample_rate": 22050,
+  "theme": "muted bronze chimes, lacquered wood, pentatonic plucked strings",
+  "clips": [
+    "lever",
+    "reward",
+    "summon",
+    "spell",
+    "hit",
+    "camp",
+    "victory",
+    "defeat",
+    "nightmarket_loop"
+  ]
+}

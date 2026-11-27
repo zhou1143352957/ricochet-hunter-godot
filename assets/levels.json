@@ -1,0 +1,9008 @@
+[
+  {
+    "id": 1,
+    "chapter": 1,
+    "theme": "forest",
+    "name": "分流试射",
+    "description": "林间河谷中的第1场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 3,
+    "advance": 14,
+    "enemies": [
+      {
+        "id": "l001-slime-0",
+        "kind": "slime",
+        "x": 131,
+        "y": 354,
+        "radius": 22,
+        "hp": 4
+      },
+      {
+        "id": "l001-golem-1",
+        "kind": "golem",
+        "x": 339,
+        "y": 354,
+        "radius": 24,
+        "hp": 6
+      },
+      {
+        "id": "l001-slime-2",
+        "kind": "slime",
+        "x": 103,
+        "y": 234,
+        "radius": 22,
+        "hp": 4
+      },
+      {
+        "id": "l001-slime-3",
+        "kind": "slime",
+        "x": 367,
+        "y": 234,
+        "radius": 22,
+        "hp": 4
+      },
+      {
+        "id": "l001-golem-4",
+        "kind": "golem",
+        "x": 187,
+        "y": 168,
+        "radius": 24,
+        "hp": 6
+      }
+    ],
+    "walls": [
+      {
+        "id": "l001-stone-0",
+        "x": 220,
+        "y": 258,
+        "width": 30,
+        "height": 150
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "chapter": 1,
+    "theme": "forest",
+    "name": "元素连锁",
+    "description": "林间河谷中的第2场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 3,
+    "advance": 15,
+    "enemies": [
+      {
+        "id": "l002-golem-0",
+        "kind": "golem",
+        "x": 153,
+        "y": 382,
+        "radius": 24,
+        "hp": 6
+      },
+      {
+        "id": "l002-slime-1",
+        "kind": "slime",
+        "x": 277,
+        "y": 382,
+        "radius": 22,
+        "hp": 4
+      },
+      {
+        "id": "l002-slime-2",
+        "kind": "slime",
+        "x": 107,
+        "y": 274,
+        "radius": 22,
+        "hp": 4
+      },
+      {
+        "id": "l002-golem-3",
+        "kind": "golem",
+        "x": 351,
+        "y": 274,
+        "radius": 24,
+        "hp": 6
+      },
+      {
+        "id": "l002-slime-4",
+        "kind": "slime",
+        "x": 169,
+        "y": 172,
+        "radius": 22,
+        "hp": 4
+      },
+      {
+        "id": "l002-slime-5",
+        "kind": "slime",
+        "x": 291,
+        "y": 172,
+        "radius": 22,
+        "hp": 4
+      },
+      {
+        "id": "l002-barrel",
+        "kind": "barrel",
+        "x": 227,
+        "y": 295,
+        "radius": 20,
+        "hp": 3
+      }
+    ],
+    "walls": [
+      {
+        "id": "l002-stone-0",
+        "x": 22,
+        "y": 328,
+        "width": 28,
+        "height": 98
+      },
+      {
+        "id": "l002-stone-1",
+        "x": 430,
+        "y": 328,
+        "width": 28,
+        "height": 98
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "chapter": 1,
+    "theme": "forest",
+    "name": "双翼夹击",
+    "description": "林间河谷中的第3场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 3,
+    "advance": 16,
+    "enemies": [
+      {
+        "id": "l003-slime-0",
+        "kind": "slime",
+        "x": 107,
+        "y": 402,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l003-slime-1",
+        "kind": "slime",
+        "x": 363,
+        "y": 402,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l003-golem-2",
+        "kind": "golem",
+        "x": 155,
+        "y": 282,
+        "radius": 24,
+        "hp": 7
+      },
+      {
+        "id": "l003-slime-3",
+        "kind": "slime",
+        "x": 315,
+        "y": 282,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l003-slime-4",
+        "kind": "slime",
+        "x": 185,
+        "y": 158,
+        "radius": 22,
+        "hp": 5
+      }
+    ],
+    "walls": [
+      {
+        "id": "l003-stone-0",
+        "x": 219,
+        "y": 274,
+        "width": 32,
+        "height": 110
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "chapter": 1,
+    "theme": "forest",
+    "name": "石门回响",
+    "description": "林间河谷中的第4场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 17,
+    "enemies": [
+      {
+        "id": "l004-slime-0",
+        "kind": "slime",
+        "x": 107,
+        "y": 438,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l004-golem-1",
+        "kind": "golem",
+        "x": 363,
+        "y": 438,
+        "radius": 24,
+        "hp": 7
+      },
+      {
+        "id": "l004-slime-2",
+        "kind": "slime",
+        "x": 91,
+        "y": 286,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l004-slime-3",
+        "kind": "slime",
+        "x": 379,
+        "y": 286,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l004-golem-4",
+        "kind": "golem",
+        "x": 119,
+        "y": 184,
+        "radius": 24,
+        "hp": 7
+      },
+      {
+        "id": "l004-slime-5",
+        "kind": "slime",
+        "x": 347,
+        "y": 184,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l004-barrel",
+        "kind": "barrel",
+        "x": 235,
+        "y": 254,
+        "radius": 20,
+        "hp": 3
+      }
+    ],
+    "walls": [
+      {
+        "id": "l004-stone-0",
+        "x": 159,
+        "y": 324,
+        "width": 28,
+        "height": 84
+      },
+      {
+        "id": "l004-stone-1",
+        "x": 283,
+        "y": 324,
+        "width": 28,
+        "height": 84
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "chapter": 1,
+    "theme": "forest",
+    "name": "交错石阵",
+    "description": "林间河谷中的第5场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 18,
+    "enemies": [
+      {
+        "id": "l005-golem-0",
+        "kind": "golem",
+        "x": 101,
+        "y": 438,
+        "radius": 24,
+        "hp": 7
+      },
+      {
+        "id": "l005-slime-1",
+        "kind": "slime",
+        "x": 247,
+        "y": 444,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l005-slime-2",
+        "kind": "slime",
+        "x": 367,
+        "y": 382,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l005-golem-3",
+        "kind": "golem",
+        "x": 115,
+        "y": 282,
+        "radius": 24,
+        "hp": 7
+      },
+      {
+        "id": "l005-slime-4",
+        "kind": "slime",
+        "x": 335,
+        "y": 254,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l005-slime-5",
+        "kind": "slime",
+        "x": 127,
+        "y": 166,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l005-golem-6",
+        "kind": "golem",
+        "x": 299,
+        "y": 154,
+        "radius": 24,
+        "hp": 7
+      }
+    ],
+    "walls": [
+      {
+        "id": "l005-stone-0",
+        "x": 207,
+        "y": 300,
+        "width": 56,
+        "height": 28
+      },
+      {
+        "id": "l005-stone-1",
+        "x": 167,
+        "y": 384,
+        "width": 28,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "chapter": 1,
+    "theme": "forest",
+    "name": "环阵余波",
+    "description": "林间河谷中的第6场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 19,
+    "enemies": [
+      {
+        "id": "l006-slime-0",
+        "kind": "slime",
+        "x": 181,
+        "y": 164,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l006-slime-1",
+        "kind": "slime",
+        "x": 135,
+        "y": 244,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l006-golem-2",
+        "kind": "golem",
+        "x": 335,
+        "y": 244,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l006-slime-3",
+        "kind": "slime",
+        "x": 97,
+        "y": 350,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l006-slime-4",
+        "kind": "slime",
+        "x": 373,
+        "y": 350,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l006-golem-5",
+        "kind": "golem",
+        "x": 167,
+        "y": 446,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l006-slime-6",
+        "kind": "slime",
+        "x": 303,
+        "y": 446,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l006-barrel",
+        "kind": "barrel",
+        "x": 235,
+        "y": 362,
+        "radius": 20,
+        "hp": 3
+      }
+    ],
+    "walls": [
+      {
+        "id": "l006-stone-0",
+        "x": 214,
+        "y": 262,
+        "width": 42,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "chapter": 1,
+    "theme": "forest",
+    "name": "四路攻势",
+    "description": "林间河谷中的第7场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 20,
+    "enemies": [
+      {
+        "id": "l007-slime-0",
+        "kind": "slime",
+        "x": 83,
+        "y": 184,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l007-golem-1",
+        "kind": "golem",
+        "x": 207,
+        "y": 184,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l007-slime-2",
+        "kind": "slime",
+        "x": 263,
+        "y": 184,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l007-slime-3",
+        "kind": "slime",
+        "x": 387,
+        "y": 184,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l007-golem-4",
+        "kind": "golem",
+        "x": 83,
+        "y": 370,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l007-slime-5",
+        "kind": "slime",
+        "x": 207,
+        "y": 370,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l007-slime-6",
+        "kind": "slime",
+        "x": 263,
+        "y": 370,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l007-golem-7",
+        "kind": "golem",
+        "x": 387,
+        "y": 370,
+        "radius": 24,
+        "hp": 8
+      }
+    ],
+    "walls": [
+      {
+        "id": "l007-stone-0",
+        "x": 123,
+        "y": 274,
+        "width": 44,
+        "height": 32
+      },
+      {
+        "id": "l007-stone-1",
+        "x": 303,
+        "y": 274,
+        "width": 44,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "chapter": 1,
+    "theme": "forest",
+    "name": "九叶阵列",
+    "description": "林间河谷中的第8场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 21,
+    "enemies": [
+      {
+        "id": "l008-golem-0",
+        "kind": "golem",
+        "x": 107,
+        "y": 156,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l008-slime-1",
+        "kind": "slime",
+        "x": 235,
+        "y": 160,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l008-slime-2",
+        "kind": "slime",
+        "x": 363,
+        "y": 156,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l008-golem-3",
+        "kind": "golem",
+        "x": 105,
+        "y": 278,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l008-slime-4",
+        "kind": "slime",
+        "x": 235,
+        "y": 282,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l008-slime-5",
+        "kind": "slime",
+        "x": 365,
+        "y": 278,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l008-golem-6",
+        "kind": "golem",
+        "x": 109,
+        "y": 438,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l008-slime-7",
+        "kind": "slime",
+        "x": 235,
+        "y": 442,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l008-slime-8",
+        "kind": "slime",
+        "x": 361,
+        "y": 438,
+        "radius": 22,
+        "hp": 6
+      }
+    ],
+    "walls": [
+      {
+        "id": "l008-stone-0",
+        "x": 169,
+        "y": 340,
+        "width": 26,
+        "height": 68
+      },
+      {
+        "id": "l008-stone-1",
+        "x": 275,
+        "y": 340,
+        "width": 26,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "chapter": 1,
+    "theme": "forest",
+    "name": "斜角包围",
+    "description": "林间河谷中的第9场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 22,
+    "enemies": [
+      {
+        "id": "l009-slime-0",
+        "kind": "slime",
+        "x": 107,
+        "y": 156,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l009-slime-1",
+        "kind": "slime",
+        "x": 235,
+        "y": 168,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l009-golem-2",
+        "kind": "golem",
+        "x": 365,
+        "y": 154,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l009-slime-3",
+        "kind": "slime",
+        "x": 79,
+        "y": 280,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l009-slime-4",
+        "kind": "slime",
+        "x": 217,
+        "y": 290,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l009-golem-5",
+        "kind": "golem",
+        "x": 337,
+        "y": 294,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l009-slime-6",
+        "kind": "slime",
+        "x": 117,
+        "y": 418,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l009-slime-7",
+        "kind": "slime",
+        "x": 261,
+        "y": 430,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l009-golem-8",
+        "kind": "golem",
+        "x": 385,
+        "y": 406,
+        "radius": 24,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l009-stone-0",
+        "x": 147,
+        "y": 338,
+        "width": 34,
+        "height": 24
+      },
+      {
+        "id": "l009-stone-1",
+        "x": 279,
+        "y": 220,
+        "width": 38,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "chapter": 1,
+    "theme": "forest",
+    "name": "守护者决战",
+    "description": "林间河谷中的第10场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 23,
+    "enemies": [
+      {
+        "id": "l010-boss",
+        "kind": "boss",
+        "x": 235,
+        "y": 180,
+        "radius": 42,
+        "hp": 38
+      },
+      {
+        "id": "l010-slime-0",
+        "kind": "slime",
+        "x": 105,
+        "y": 302,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l010-golem-1",
+        "kind": "golem",
+        "x": 365,
+        "y": 302,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l010-slime-2",
+        "kind": "slime",
+        "x": 151,
+        "y": 430,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l010-slime-3",
+        "kind": "slime",
+        "x": 319,
+        "y": 430,
+        "radius": 22,
+        "hp": 7
+      }
+    ],
+    "walls": [
+      {
+        "id": "l010-stone-0",
+        "x": 47,
+        "y": 242,
+        "width": 24,
+        "height": 102
+      },
+      {
+        "id": "l010-stone-1",
+        "x": 399,
+        "y": 242,
+        "width": 24,
+        "height": 102
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "chapter": 2,
+    "theme": "bamboo",
+    "name": "分流试射",
+    "description": "竹影溪流中的第1场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 3,
+    "advance": 15,
+    "enemies": [
+      {
+        "id": "l011-golem-0",
+        "kind": "golem",
+        "x": 344,
+        "y": 358,
+        "radius": 24,
+        "hp": 7
+      },
+      {
+        "id": "l011-slime-1",
+        "kind": "slime",
+        "x": 136,
+        "y": 358,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l011-slime-2",
+        "kind": "slime",
+        "x": 372,
+        "y": 238,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l011-golem-3",
+        "kind": "golem",
+        "x": 108,
+        "y": 238,
+        "radius": 24,
+        "hp": 7
+      },
+      {
+        "id": "l011-slime-4",
+        "kind": "slime",
+        "x": 288,
+        "y": 172,
+        "radius": 22,
+        "hp": 5
+      }
+    ],
+    "walls": [
+      {
+        "id": "l011-stone-0",
+        "x": 225,
+        "y": 262,
+        "width": 30,
+        "height": 150
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "chapter": 2,
+    "theme": "bamboo",
+    "name": "元素连锁",
+    "description": "竹影溪流中的第2场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 3,
+    "advance": 16,
+    "enemies": [
+      {
+        "id": "l012-slime-0",
+        "kind": "slime",
+        "x": 322,
+        "y": 386,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l012-slime-1",
+        "kind": "slime",
+        "x": 198,
+        "y": 386,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l012-golem-2",
+        "kind": "golem",
+        "x": 368,
+        "y": 278,
+        "radius": 24,
+        "hp": 7
+      },
+      {
+        "id": "l012-slime-3",
+        "kind": "slime",
+        "x": 124,
+        "y": 278,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l012-slime-4",
+        "kind": "slime",
+        "x": 306,
+        "y": 176,
+        "radius": 22,
+        "hp": 5
+      },
+      {
+        "id": "l012-golem-5",
+        "kind": "golem",
+        "x": 184,
+        "y": 176,
+        "radius": 24,
+        "hp": 7
+      },
+      {
+        "id": "l012-barrel",
+        "kind": "barrel",
+        "x": 248,
+        "y": 299,
+        "radius": 20,
+        "hp": 3
+      }
+    ],
+    "walls": [
+      {
+        "id": "l012-stone-0",
+        "x": 430,
+        "y": 332,
+        "width": 28,
+        "height": 98
+      },
+      {
+        "id": "l012-stone-1",
+        "x": 22,
+        "y": 332,
+        "width": 28,
+        "height": 98
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "chapter": 2,
+    "theme": "bamboo",
+    "name": "双翼夹击",
+    "description": "竹影溪流中的第3场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 3,
+    "advance": 17,
+    "enemies": [
+      {
+        "id": "l013-slime-0",
+        "kind": "slime",
+        "x": 368,
+        "y": 406,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l013-golem-1",
+        "kind": "golem",
+        "x": 112,
+        "y": 406,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l013-slime-2",
+        "kind": "slime",
+        "x": 320,
+        "y": 286,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l013-slime-3",
+        "kind": "slime",
+        "x": 160,
+        "y": 286,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l013-golem-4",
+        "kind": "golem",
+        "x": 290,
+        "y": 162,
+        "radius": 24,
+        "hp": 8
+      }
+    ],
+    "walls": [
+      {
+        "id": "l013-stone-0",
+        "x": 224,
+        "y": 278,
+        "width": 32,
+        "height": 110
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "chapter": 2,
+    "theme": "bamboo",
+    "name": "石门回响",
+    "description": "竹影溪流中的第4场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 18,
+    "enemies": [
+      {
+        "id": "l014-golem-0",
+        "kind": "golem",
+        "x": 368,
+        "y": 442,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l014-slime-1",
+        "kind": "slime",
+        "x": 112,
+        "y": 442,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l014-slime-2",
+        "kind": "slime",
+        "x": 384,
+        "y": 290,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l014-golem-3",
+        "kind": "golem",
+        "x": 96,
+        "y": 290,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l014-slime-4",
+        "kind": "slime",
+        "x": 356,
+        "y": 188,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l014-slime-5",
+        "kind": "slime",
+        "x": 128,
+        "y": 188,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l014-barrel",
+        "kind": "barrel",
+        "x": 240,
+        "y": 258,
+        "radius": 20,
+        "hp": 3
+      }
+    ],
+    "walls": [
+      {
+        "id": "l014-stone-0",
+        "x": 288,
+        "y": 328,
+        "width": 28,
+        "height": 84
+      },
+      {
+        "id": "l014-stone-1",
+        "x": 164,
+        "y": 328,
+        "width": 28,
+        "height": 84
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "chapter": 2,
+    "theme": "bamboo",
+    "name": "交错石阵",
+    "description": "竹影溪流中的第5场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 19,
+    "enemies": [
+      {
+        "id": "l015-slime-0",
+        "kind": "slime",
+        "x": 374,
+        "y": 442,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l015-slime-1",
+        "kind": "slime",
+        "x": 228,
+        "y": 448,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l015-golem-2",
+        "kind": "golem",
+        "x": 108,
+        "y": 386,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l015-slime-3",
+        "kind": "slime",
+        "x": 360,
+        "y": 286,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l015-slime-4",
+        "kind": "slime",
+        "x": 140,
+        "y": 258,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l015-golem-5",
+        "kind": "golem",
+        "x": 348,
+        "y": 170,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l015-slime-6",
+        "kind": "slime",
+        "x": 176,
+        "y": 158,
+        "radius": 22,
+        "hp": 6
+      }
+    ],
+    "walls": [
+      {
+        "id": "l015-stone-0",
+        "x": 212,
+        "y": 304,
+        "width": 56,
+        "height": 28
+      },
+      {
+        "id": "l015-stone-1",
+        "x": 280,
+        "y": 388,
+        "width": 28,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "chapter": 2,
+    "theme": "bamboo",
+    "name": "环阵余波",
+    "description": "竹影溪流中的第6场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 20,
+    "enemies": [
+      {
+        "id": "l016-slime-0",
+        "kind": "slime",
+        "x": 294,
+        "y": 168,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l016-golem-1",
+        "kind": "golem",
+        "x": 340,
+        "y": 248,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l016-slime-2",
+        "kind": "slime",
+        "x": 140,
+        "y": 248,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l016-slime-3",
+        "kind": "slime",
+        "x": 378,
+        "y": 354,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l016-golem-4",
+        "kind": "golem",
+        "x": 102,
+        "y": 354,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l016-slime-5",
+        "kind": "slime",
+        "x": 308,
+        "y": 450,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l016-slime-6",
+        "kind": "slime",
+        "x": 172,
+        "y": 450,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l016-barrel",
+        "kind": "barrel",
+        "x": 240,
+        "y": 366,
+        "radius": 20,
+        "hp": 3
+      }
+    ],
+    "walls": [
+      {
+        "id": "l016-stone-0",
+        "x": 219,
+        "y": 266,
+        "width": 42,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "chapter": 2,
+    "theme": "bamboo",
+    "name": "四路攻势",
+    "description": "竹影溪流中的第7场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 21,
+    "enemies": [
+      {
+        "id": "l017-golem-0",
+        "kind": "golem",
+        "x": 392,
+        "y": 188,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l017-slime-1",
+        "kind": "slime",
+        "x": 268,
+        "y": 188,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l017-slime-2",
+        "kind": "slime",
+        "x": 212,
+        "y": 188,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l017-golem-3",
+        "kind": "golem",
+        "x": 88,
+        "y": 188,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l017-slime-4",
+        "kind": "slime",
+        "x": 392,
+        "y": 374,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l017-slime-5",
+        "kind": "slime",
+        "x": 268,
+        "y": 374,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l017-golem-6",
+        "kind": "golem",
+        "x": 212,
+        "y": 374,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l017-slime-7",
+        "kind": "slime",
+        "x": 88,
+        "y": 374,
+        "radius": 22,
+        "hp": 7
+      }
+    ],
+    "walls": [
+      {
+        "id": "l017-stone-0",
+        "x": 308,
+        "y": 278,
+        "width": 44,
+        "height": 32
+      },
+      {
+        "id": "l017-stone-1",
+        "x": 128,
+        "y": 278,
+        "width": 44,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "chapter": 2,
+    "theme": "bamboo",
+    "name": "九叶阵列",
+    "description": "竹影溪流中的第8场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 22,
+    "enemies": [
+      {
+        "id": "l018-slime-0",
+        "kind": "slime",
+        "x": 368,
+        "y": 160,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l018-slime-1",
+        "kind": "slime",
+        "x": 240,
+        "y": 164,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l018-golem-2",
+        "kind": "golem",
+        "x": 112,
+        "y": 160,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l018-slime-3",
+        "kind": "slime",
+        "x": 370,
+        "y": 282,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l018-slime-4",
+        "kind": "slime",
+        "x": 240,
+        "y": 286,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l018-golem-5",
+        "kind": "golem",
+        "x": 110,
+        "y": 282,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l018-slime-6",
+        "kind": "slime",
+        "x": 366,
+        "y": 442,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l018-slime-7",
+        "kind": "slime",
+        "x": 240,
+        "y": 446,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l018-golem-8",
+        "kind": "golem",
+        "x": 114,
+        "y": 442,
+        "radius": 24,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l018-stone-0",
+        "x": 280,
+        "y": 344,
+        "width": 26,
+        "height": 68
+      },
+      {
+        "id": "l018-stone-1",
+        "x": 174,
+        "y": 344,
+        "width": 26,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "chapter": 2,
+    "theme": "bamboo",
+    "name": "斜角包围",
+    "description": "竹影溪流中的第9场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 23,
+    "enemies": [
+      {
+        "id": "l019-slime-0",
+        "kind": "slime",
+        "x": 368,
+        "y": 160,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l019-golem-1",
+        "kind": "golem",
+        "x": 240,
+        "y": 172,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l019-slime-2",
+        "kind": "slime",
+        "x": 110,
+        "y": 158,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l019-slime-3",
+        "kind": "slime",
+        "x": 396,
+        "y": 284,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l019-golem-4",
+        "kind": "golem",
+        "x": 258,
+        "y": 294,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l019-slime-5",
+        "kind": "slime",
+        "x": 138,
+        "y": 298,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l019-slime-6",
+        "kind": "slime",
+        "x": 358,
+        "y": 422,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l019-golem-7",
+        "kind": "golem",
+        "x": 214,
+        "y": 434,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l019-slime-8",
+        "kind": "slime",
+        "x": 90,
+        "y": 410,
+        "radius": 22,
+        "hp": 8
+      }
+    ],
+    "walls": [
+      {
+        "id": "l019-stone-0",
+        "x": 294,
+        "y": 342,
+        "width": 34,
+        "height": 24
+      },
+      {
+        "id": "l019-stone-1",
+        "x": 158,
+        "y": 224,
+        "width": 38,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "chapter": 2,
+    "theme": "bamboo",
+    "name": "守护者决战",
+    "description": "竹影溪流中的第10场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 24,
+    "enemies": [
+      {
+        "id": "l020-boss",
+        "kind": "boss",
+        "x": 240,
+        "y": 184,
+        "radius": 42,
+        "hp": 42
+      },
+      {
+        "id": "l020-golem-0",
+        "kind": "golem",
+        "x": 370,
+        "y": 306,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l020-slime-1",
+        "kind": "slime",
+        "x": 110,
+        "y": 306,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l020-slime-2",
+        "kind": "slime",
+        "x": 324,
+        "y": 434,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l020-golem-3",
+        "kind": "golem",
+        "x": 156,
+        "y": 434,
+        "radius": 24,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l020-stone-0",
+        "x": 404,
+        "y": 246,
+        "width": 24,
+        "height": 102
+      },
+      {
+        "id": "l020-stone-1",
+        "x": 52,
+        "y": 246,
+        "width": 24,
+        "height": 102
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "chapter": 3,
+    "theme": "meadow",
+    "name": "分流试射",
+    "description": "繁花草甸中的第1场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 3,
+    "advance": 16,
+    "enemies": [
+      {
+        "id": "l021-slime-0",
+        "kind": "slime",
+        "x": 141,
+        "y": 362,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l021-slime-1",
+        "kind": "slime",
+        "x": 349,
+        "y": 362,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l021-golem-2",
+        "kind": "golem",
+        "x": 113,
+        "y": 242,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l021-slime-3",
+        "kind": "slime",
+        "x": 377,
+        "y": 242,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l021-slime-4",
+        "kind": "slime",
+        "x": 197,
+        "y": 176,
+        "radius": 22,
+        "hp": 6
+      }
+    ],
+    "walls": [
+      {
+        "id": "l021-stone-0",
+        "x": 230,
+        "y": 266,
+        "width": 30,
+        "height": 150
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "chapter": 3,
+    "theme": "meadow",
+    "name": "元素连锁",
+    "description": "繁花草甸中的第2场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 3,
+    "advance": 17,
+    "enemies": [
+      {
+        "id": "l022-slime-0",
+        "kind": "slime",
+        "x": 163,
+        "y": 390,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l022-golem-1",
+        "kind": "golem",
+        "x": 287,
+        "y": 390,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l022-slime-2",
+        "kind": "slime",
+        "x": 117,
+        "y": 282,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l022-slime-3",
+        "kind": "slime",
+        "x": 361,
+        "y": 282,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l022-golem-4",
+        "kind": "golem",
+        "x": 179,
+        "y": 180,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l022-slime-5",
+        "kind": "slime",
+        "x": 301,
+        "y": 180,
+        "radius": 22,
+        "hp": 6
+      },
+      {
+        "id": "l022-barrel",
+        "kind": "barrel",
+        "x": 237,
+        "y": 303,
+        "radius": 20,
+        "hp": 3
+      }
+    ],
+    "walls": [
+      {
+        "id": "l022-stone-0",
+        "x": 22,
+        "y": 336,
+        "width": 28,
+        "height": 98
+      },
+      {
+        "id": "l022-stone-1",
+        "x": 430,
+        "y": 336,
+        "width": 28,
+        "height": 98
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "chapter": 3,
+    "theme": "meadow",
+    "name": "双翼夹击",
+    "description": "繁花草甸中的第3场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 3,
+    "advance": 18,
+    "enemies": [
+      {
+        "id": "l023-golem-0",
+        "kind": "golem",
+        "x": 117,
+        "y": 410,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l023-slime-1",
+        "kind": "slime",
+        "x": 373,
+        "y": 410,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l023-slime-2",
+        "kind": "slime",
+        "x": 165,
+        "y": 290,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l023-golem-3",
+        "kind": "golem",
+        "x": 325,
+        "y": 290,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l023-slime-4",
+        "kind": "slime",
+        "x": 195,
+        "y": 166,
+        "radius": 22,
+        "hp": 7
+      }
+    ],
+    "walls": [
+      {
+        "id": "l023-stone-0",
+        "x": 229,
+        "y": 282,
+        "width": 32,
+        "height": 110
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "chapter": 3,
+    "theme": "meadow",
+    "name": "石门回响",
+    "description": "繁花草甸中的第4场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 19,
+    "enemies": [
+      {
+        "id": "l024-slime-0",
+        "kind": "slime",
+        "x": 117,
+        "y": 446,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l024-slime-1",
+        "kind": "slime",
+        "x": 373,
+        "y": 446,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l024-golem-2",
+        "kind": "golem",
+        "x": 101,
+        "y": 294,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l024-slime-3",
+        "kind": "slime",
+        "x": 389,
+        "y": 294,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l024-slime-4",
+        "kind": "slime",
+        "x": 129,
+        "y": 192,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l024-golem-5",
+        "kind": "golem",
+        "x": 357,
+        "y": 192,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l024-barrel",
+        "kind": "barrel",
+        "x": 245,
+        "y": 262,
+        "radius": 20,
+        "hp": 3
+      }
+    ],
+    "walls": [
+      {
+        "id": "l024-stone-0",
+        "x": 169,
+        "y": 332,
+        "width": 28,
+        "height": 84
+      },
+      {
+        "id": "l024-stone-1",
+        "x": 293,
+        "y": 332,
+        "width": 28,
+        "height": 84
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "chapter": 3,
+    "theme": "meadow",
+    "name": "交错石阵",
+    "description": "繁花草甸中的第5场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 20,
+    "enemies": [
+      {
+        "id": "l025-slime-0",
+        "kind": "slime",
+        "x": 111,
+        "y": 446,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l025-golem-1",
+        "kind": "golem",
+        "x": 257,
+        "y": 452,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l025-slime-2",
+        "kind": "slime",
+        "x": 377,
+        "y": 390,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l025-slime-3",
+        "kind": "slime",
+        "x": 125,
+        "y": 290,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l025-golem-4",
+        "kind": "golem",
+        "x": 345,
+        "y": 262,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l025-slime-5",
+        "kind": "slime",
+        "x": 137,
+        "y": 174,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l025-slime-6",
+        "kind": "slime",
+        "x": 309,
+        "y": 162,
+        "radius": 22,
+        "hp": 7
+      }
+    ],
+    "walls": [
+      {
+        "id": "l025-stone-0",
+        "x": 217,
+        "y": 308,
+        "width": 56,
+        "height": 28
+      },
+      {
+        "id": "l025-stone-1",
+        "x": 177,
+        "y": 392,
+        "width": 28,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "chapter": 3,
+    "theme": "meadow",
+    "name": "环阵余波",
+    "description": "繁花草甸中的第6场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 21,
+    "enemies": [
+      {
+        "id": "l026-golem-0",
+        "kind": "golem",
+        "x": 191,
+        "y": 172,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l026-slime-1",
+        "kind": "slime",
+        "x": 145,
+        "y": 252,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l026-slime-2",
+        "kind": "slime",
+        "x": 345,
+        "y": 252,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l026-golem-3",
+        "kind": "golem",
+        "x": 107,
+        "y": 358,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l026-slime-4",
+        "kind": "slime",
+        "x": 383,
+        "y": 358,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l026-slime-5",
+        "kind": "slime",
+        "x": 177,
+        "y": 454,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l026-golem-6",
+        "kind": "golem",
+        "x": 313,
+        "y": 454,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l026-barrel",
+        "kind": "barrel",
+        "x": 245,
+        "y": 370,
+        "radius": 20,
+        "hp": 3
+      }
+    ],
+    "walls": [
+      {
+        "id": "l026-stone-0",
+        "x": 224,
+        "y": 270,
+        "width": 42,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "chapter": 3,
+    "theme": "meadow",
+    "name": "四路攻势",
+    "description": "繁花草甸中的第7场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 22,
+    "enemies": [
+      {
+        "id": "l027-slime-0",
+        "kind": "slime",
+        "x": 93,
+        "y": 192,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l027-slime-1",
+        "kind": "slime",
+        "x": 217,
+        "y": 192,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l027-golem-2",
+        "kind": "golem",
+        "x": 273,
+        "y": 192,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l027-slime-3",
+        "kind": "slime",
+        "x": 397,
+        "y": 192,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l027-slime-4",
+        "kind": "slime",
+        "x": 93,
+        "y": 378,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l027-golem-5",
+        "kind": "golem",
+        "x": 217,
+        "y": 378,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l027-slime-6",
+        "kind": "slime",
+        "x": 273,
+        "y": 378,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l027-slime-7",
+        "kind": "slime",
+        "x": 397,
+        "y": 378,
+        "radius": 22,
+        "hp": 8
+      }
+    ],
+    "walls": [
+      {
+        "id": "l027-stone-0",
+        "x": 133,
+        "y": 282,
+        "width": 44,
+        "height": 32
+      },
+      {
+        "id": "l027-stone-1",
+        "x": 313,
+        "y": 282,
+        "width": 44,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "chapter": 3,
+    "theme": "meadow",
+    "name": "九叶阵列",
+    "description": "繁花草甸中的第8场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 23,
+    "enemies": [
+      {
+        "id": "l028-slime-0",
+        "kind": "slime",
+        "x": 117,
+        "y": 164,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l028-golem-1",
+        "kind": "golem",
+        "x": 245,
+        "y": 168,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l028-slime-2",
+        "kind": "slime",
+        "x": 373,
+        "y": 164,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l028-slime-3",
+        "kind": "slime",
+        "x": 115,
+        "y": 286,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l028-golem-4",
+        "kind": "golem",
+        "x": 245,
+        "y": 290,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l028-slime-5",
+        "kind": "slime",
+        "x": 375,
+        "y": 286,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l028-slime-6",
+        "kind": "slime",
+        "x": 119,
+        "y": 446,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l028-golem-7",
+        "kind": "golem",
+        "x": 245,
+        "y": 450,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l028-slime-8",
+        "kind": "slime",
+        "x": 371,
+        "y": 446,
+        "radius": 22,
+        "hp": 8
+      }
+    ],
+    "walls": [
+      {
+        "id": "l028-stone-0",
+        "x": 179,
+        "y": 348,
+        "width": 26,
+        "height": 68
+      },
+      {
+        "id": "l028-stone-1",
+        "x": 285,
+        "y": 348,
+        "width": 26,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "chapter": 3,
+    "theme": "meadow",
+    "name": "斜角包围",
+    "description": "繁花草甸中的第9场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 24,
+    "enemies": [
+      {
+        "id": "l029-golem-0",
+        "kind": "golem",
+        "x": 117,
+        "y": 164,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l029-slime-1",
+        "kind": "slime",
+        "x": 245,
+        "y": 176,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l029-slime-2",
+        "kind": "slime",
+        "x": 375,
+        "y": 162,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l029-golem-3",
+        "kind": "golem",
+        "x": 89,
+        "y": 288,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l029-slime-4",
+        "kind": "slime",
+        "x": 227,
+        "y": 298,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l029-slime-5",
+        "kind": "slime",
+        "x": 347,
+        "y": 302,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l029-golem-6",
+        "kind": "golem",
+        "x": 127,
+        "y": 426,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l029-slime-7",
+        "kind": "slime",
+        "x": 271,
+        "y": 438,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l029-slime-8",
+        "kind": "slime",
+        "x": 395,
+        "y": 414,
+        "radius": 22,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l029-stone-0",
+        "x": 157,
+        "y": 346,
+        "width": 34,
+        "height": 24
+      },
+      {
+        "id": "l029-stone-1",
+        "x": 289,
+        "y": 228,
+        "width": 38,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "chapter": 3,
+    "theme": "meadow",
+    "name": "守护者决战",
+    "description": "繁花草甸中的第10场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 25,
+    "enemies": [
+      {
+        "id": "l030-boss",
+        "kind": "boss",
+        "x": 245,
+        "y": 188,
+        "radius": 42,
+        "hp": 46
+      },
+      {
+        "id": "l030-slime-0",
+        "kind": "slime",
+        "x": 115,
+        "y": 310,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l030-slime-1",
+        "kind": "slime",
+        "x": 375,
+        "y": 310,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l030-golem-2",
+        "kind": "golem",
+        "x": 161,
+        "y": 438,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l030-slime-3",
+        "kind": "slime",
+        "x": 329,
+        "y": 438,
+        "radius": 22,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l030-stone-0",
+        "x": 57,
+        "y": 250,
+        "width": 24,
+        "height": 102
+      },
+      {
+        "id": "l030-stone-1",
+        "x": 409,
+        "y": 250,
+        "width": 24,
+        "height": 102
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "chapter": 4,
+    "theme": "ruins",
+    "name": "分流试射",
+    "description": "苔痕遗迹中的第1场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 17,
+    "enemies": [
+      {
+        "id": "l031-slime-0",
+        "kind": "slime",
+        "x": 339,
+        "y": 366,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l031-golem-1",
+        "kind": "golem",
+        "x": 131,
+        "y": 366,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l031-slime-2",
+        "kind": "slime",
+        "x": 367,
+        "y": 246,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l031-slime-3",
+        "kind": "slime",
+        "x": 103,
+        "y": 246,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l031-golem-4",
+        "kind": "golem",
+        "x": 283,
+        "y": 180,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l031-flank-0",
+        "kind": "slime",
+        "x": 405,
+        "y": 157,
+        "radius": 21,
+        "hp": 7
+      }
+    ],
+    "walls": [
+      {
+        "id": "l031-stone-0",
+        "x": 220,
+        "y": 270,
+        "width": 30,
+        "height": 150
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "chapter": 4,
+    "theme": "ruins",
+    "name": "元素连锁",
+    "description": "苔痕遗迹中的第2场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 18,
+    "enemies": [
+      {
+        "id": "l032-golem-0",
+        "kind": "golem",
+        "x": 317,
+        "y": 394,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l032-slime-1",
+        "kind": "slime",
+        "x": 193,
+        "y": 394,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l032-slime-2",
+        "kind": "slime",
+        "x": 363,
+        "y": 286,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l032-golem-3",
+        "kind": "golem",
+        "x": 119,
+        "y": 286,
+        "radius": 24,
+        "hp": 9
+      },
+      {
+        "id": "l032-slime-4",
+        "kind": "slime",
+        "x": 301,
+        "y": 184,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l032-slime-5",
+        "kind": "slime",
+        "x": 179,
+        "y": 184,
+        "radius": 22,
+        "hp": 7
+      },
+      {
+        "id": "l032-barrel",
+        "kind": "barrel",
+        "x": 243,
+        "y": 307,
+        "radius": 20,
+        "hp": 3
+      },
+      {
+        "id": "l032-flank-2",
+        "kind": "slime",
+        "x": 235,
+        "y": 138,
+        "radius": 21,
+        "hp": 7
+      }
+    ],
+    "walls": [
+      {
+        "id": "l032-stone-0",
+        "x": 430,
+        "y": 340,
+        "width": 28,
+        "height": 98
+      },
+      {
+        "id": "l032-stone-1",
+        "x": 22,
+        "y": 340,
+        "width": 28,
+        "height": 98
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "chapter": 4,
+    "theme": "ruins",
+    "name": "双翼夹击",
+    "description": "苔痕遗迹中的第3场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 19,
+    "enemies": [
+      {
+        "id": "l033-slime-0",
+        "kind": "slime",
+        "x": 363,
+        "y": 414,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l033-slime-1",
+        "kind": "slime",
+        "x": 107,
+        "y": 414,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l033-golem-2",
+        "kind": "golem",
+        "x": 315,
+        "y": 294,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l033-slime-3",
+        "kind": "slime",
+        "x": 155,
+        "y": 294,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l033-slime-4",
+        "kind": "slime",
+        "x": 285,
+        "y": 170,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l033-flank-0",
+        "kind": "slime",
+        "x": 405,
+        "y": 157,
+        "radius": 21,
+        "hp": 8
+      }
+    ],
+    "walls": [
+      {
+        "id": "l033-stone-0",
+        "x": 219,
+        "y": 286,
+        "width": 32,
+        "height": 110
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "chapter": 4,
+    "theme": "ruins",
+    "name": "石门回响",
+    "description": "苔痕遗迹中的第4场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 20,
+    "enemies": [
+      {
+        "id": "l034-slime-0",
+        "kind": "slime",
+        "x": 363,
+        "y": 450,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l034-golem-1",
+        "kind": "golem",
+        "x": 107,
+        "y": 450,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l034-slime-2",
+        "kind": "slime",
+        "x": 379,
+        "y": 298,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l034-slime-3",
+        "kind": "slime",
+        "x": 91,
+        "y": 298,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l034-golem-4",
+        "kind": "golem",
+        "x": 351,
+        "y": 196,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l034-slime-5",
+        "kind": "slime",
+        "x": 123,
+        "y": 196,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l034-barrel",
+        "kind": "barrel",
+        "x": 235,
+        "y": 266,
+        "radius": 20,
+        "hp": 3
+      },
+      {
+        "id": "l034-flank-0",
+        "kind": "slime",
+        "x": 405,
+        "y": 157,
+        "radius": 21,
+        "hp": 8
+      }
+    ],
+    "walls": [
+      {
+        "id": "l034-stone-0",
+        "x": 283,
+        "y": 336,
+        "width": 28,
+        "height": 84
+      },
+      {
+        "id": "l034-stone-1",
+        "x": 159,
+        "y": 336,
+        "width": 28,
+        "height": 84
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "chapter": 4,
+    "theme": "ruins",
+    "name": "交错石阵",
+    "description": "苔痕遗迹中的第5场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 21,
+    "enemies": [
+      {
+        "id": "l035-golem-0",
+        "kind": "golem",
+        "x": 369,
+        "y": 450,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l035-slime-1",
+        "kind": "slime",
+        "x": 223,
+        "y": 456,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l035-slime-2",
+        "kind": "slime",
+        "x": 103,
+        "y": 394,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l035-golem-3",
+        "kind": "golem",
+        "x": 355,
+        "y": 294,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l035-slime-4",
+        "kind": "slime",
+        "x": 135,
+        "y": 266,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l035-slime-5",
+        "kind": "slime",
+        "x": 343,
+        "y": 178,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l035-golem-6",
+        "kind": "golem",
+        "x": 171,
+        "y": 166,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l035-flank-0",
+        "kind": "slime",
+        "x": 405,
+        "y": 157,
+        "radius": 21,
+        "hp": 8
+      }
+    ],
+    "walls": [
+      {
+        "id": "l035-stone-0",
+        "x": 207,
+        "y": 312,
+        "width": 56,
+        "height": 28
+      },
+      {
+        "id": "l035-stone-1",
+        "x": 275,
+        "y": 396,
+        "width": 28,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "chapter": 4,
+    "theme": "ruins",
+    "name": "环阵余波",
+    "description": "苔痕遗迹中的第6场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 22,
+    "enemies": [
+      {
+        "id": "l036-slime-0",
+        "kind": "slime",
+        "x": 289,
+        "y": 176,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l036-slime-1",
+        "kind": "slime",
+        "x": 335,
+        "y": 256,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l036-golem-2",
+        "kind": "golem",
+        "x": 135,
+        "y": 256,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l036-slime-3",
+        "kind": "slime",
+        "x": 373,
+        "y": 362,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l036-slime-4",
+        "kind": "slime",
+        "x": 97,
+        "y": 362,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l036-golem-5",
+        "kind": "golem",
+        "x": 303,
+        "y": 458,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l036-slime-6",
+        "kind": "slime",
+        "x": 167,
+        "y": 458,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l036-barrel",
+        "kind": "barrel",
+        "x": 235,
+        "y": 374,
+        "radius": 20,
+        "hp": 3
+      },
+      {
+        "id": "l036-flank-0",
+        "kind": "slime",
+        "x": 405,
+        "y": 157,
+        "radius": 21,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l036-stone-0",
+        "x": 214,
+        "y": 274,
+        "width": 42,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "chapter": 4,
+    "theme": "ruins",
+    "name": "四路攻势",
+    "description": "苔痕遗迹中的第7场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 23,
+    "enemies": [
+      {
+        "id": "l037-slime-0",
+        "kind": "slime",
+        "x": 387,
+        "y": 196,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l037-golem-1",
+        "kind": "golem",
+        "x": 263,
+        "y": 196,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l037-slime-2",
+        "kind": "slime",
+        "x": 207,
+        "y": 196,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l037-slime-3",
+        "kind": "slime",
+        "x": 83,
+        "y": 196,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l037-golem-4",
+        "kind": "golem",
+        "x": 387,
+        "y": 382,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l037-slime-5",
+        "kind": "slime",
+        "x": 263,
+        "y": 382,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l037-slime-6",
+        "kind": "slime",
+        "x": 207,
+        "y": 382,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l037-golem-7",
+        "kind": "golem",
+        "x": 83,
+        "y": 382,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l037-flank-2",
+        "kind": "slime",
+        "x": 235,
+        "y": 138,
+        "radius": 21,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l037-stone-0",
+        "x": 303,
+        "y": 286,
+        "width": 44,
+        "height": 32
+      },
+      {
+        "id": "l037-stone-1",
+        "x": 123,
+        "y": 286,
+        "width": 44,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "chapter": 4,
+    "theme": "ruins",
+    "name": "九叶阵列",
+    "description": "苔痕遗迹中的第8场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 24,
+    "enemies": [
+      {
+        "id": "l038-golem-0",
+        "kind": "golem",
+        "x": 363,
+        "y": 168,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l038-slime-1",
+        "kind": "slime",
+        "x": 235,
+        "y": 172,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l038-slime-2",
+        "kind": "slime",
+        "x": 107,
+        "y": 168,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l038-golem-3",
+        "kind": "golem",
+        "x": 365,
+        "y": 290,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l038-slime-4",
+        "kind": "slime",
+        "x": 235,
+        "y": 294,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l038-slime-5",
+        "kind": "slime",
+        "x": 105,
+        "y": 290,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l038-golem-6",
+        "kind": "golem",
+        "x": 361,
+        "y": 450,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l038-slime-7",
+        "kind": "slime",
+        "x": 235,
+        "y": 454,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l038-slime-8",
+        "kind": "slime",
+        "x": 109,
+        "y": 450,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l038-flank-3",
+        "kind": "slime",
+        "x": 401,
+        "y": 498,
+        "radius": 21,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l038-stone-0",
+        "x": 275,
+        "y": 352,
+        "width": 26,
+        "height": 68
+      },
+      {
+        "id": "l038-stone-1",
+        "x": 169,
+        "y": 352,
+        "width": 26,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "chapter": 4,
+    "theme": "ruins",
+    "name": "斜角包围",
+    "description": "苔痕遗迹中的第9场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 25,
+    "enemies": [
+      {
+        "id": "l039-slime-0",
+        "kind": "slime",
+        "x": 363,
+        "y": 168,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l039-slime-1",
+        "kind": "slime",
+        "x": 235,
+        "y": 180,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l039-golem-2",
+        "kind": "golem",
+        "x": 105,
+        "y": 166,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l039-slime-3",
+        "kind": "slime",
+        "x": 391,
+        "y": 292,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l039-slime-4",
+        "kind": "slime",
+        "x": 253,
+        "y": 302,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l039-golem-5",
+        "kind": "golem",
+        "x": 133,
+        "y": 306,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l039-slime-6",
+        "kind": "slime",
+        "x": 353,
+        "y": 430,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l039-slime-7",
+        "kind": "slime",
+        "x": 209,
+        "y": 442,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l039-golem-8",
+        "kind": "golem",
+        "x": 85,
+        "y": 418,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l039-flank-3",
+        "kind": "slime",
+        "x": 401,
+        "y": 498,
+        "radius": 21,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l039-stone-0",
+        "x": 289,
+        "y": 350,
+        "width": 34,
+        "height": 24
+      },
+      {
+        "id": "l039-stone-1",
+        "x": 153,
+        "y": 232,
+        "width": 38,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "chapter": 4,
+    "theme": "ruins",
+    "name": "守护者决战",
+    "description": "苔痕遗迹中的第10场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 26,
+    "enemies": [
+      {
+        "id": "l040-boss",
+        "kind": "boss",
+        "x": 235,
+        "y": 192,
+        "radius": 42,
+        "hp": 50
+      },
+      {
+        "id": "l040-slime-0",
+        "kind": "slime",
+        "x": 365,
+        "y": 314,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l040-golem-1",
+        "kind": "golem",
+        "x": 105,
+        "y": 314,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l040-slime-2",
+        "kind": "slime",
+        "x": 319,
+        "y": 442,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l040-slime-3",
+        "kind": "slime",
+        "x": 151,
+        "y": 442,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l040-flank-3",
+        "kind": "slime",
+        "x": 401,
+        "y": 498,
+        "radius": 21,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l040-stone-0",
+        "x": 399,
+        "y": 254,
+        "width": 24,
+        "height": 102
+      },
+      {
+        "id": "l040-stone-1",
+        "x": 47,
+        "y": 254,
+        "width": 24,
+        "height": 102
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "chapter": 5,
+    "theme": "autumn",
+    "name": "分流试射",
+    "description": "枫叶山谷中的第1场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 18,
+    "enemies": [
+      {
+        "id": "l041-golem-0",
+        "kind": "golem",
+        "x": 136,
+        "y": 354,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l041-slime-1",
+        "kind": "slime",
+        "x": 344,
+        "y": 354,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l041-slime-2",
+        "kind": "slime",
+        "x": 108,
+        "y": 234,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l041-golem-3",
+        "kind": "golem",
+        "x": 372,
+        "y": 234,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l041-slime-4",
+        "kind": "slime",
+        "x": 192,
+        "y": 168,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l041-flank-0",
+        "kind": "slime",
+        "x": 70,
+        "y": 145,
+        "radius": 21,
+        "hp": 8
+      }
+    ],
+    "walls": [
+      {
+        "id": "l041-stone-0",
+        "x": 225,
+        "y": 258,
+        "width": 30,
+        "height": 150
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "chapter": 5,
+    "theme": "autumn",
+    "name": "元素连锁",
+    "description": "枫叶山谷中的第2场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 19,
+    "enemies": [
+      {
+        "id": "l042-slime-0",
+        "kind": "slime",
+        "x": 158,
+        "y": 382,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l042-slime-1",
+        "kind": "slime",
+        "x": 282,
+        "y": 382,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l042-golem-2",
+        "kind": "golem",
+        "x": 112,
+        "y": 274,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l042-slime-3",
+        "kind": "slime",
+        "x": 356,
+        "y": 274,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l042-slime-4",
+        "kind": "slime",
+        "x": 174,
+        "y": 172,
+        "radius": 22,
+        "hp": 8
+      },
+      {
+        "id": "l042-golem-5",
+        "kind": "golem",
+        "x": 296,
+        "y": 172,
+        "radius": 24,
+        "hp": 10
+      },
+      {
+        "id": "l042-barrel",
+        "kind": "barrel",
+        "x": 232,
+        "y": 295,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l042-flank-2",
+        "kind": "slime",
+        "x": 240,
+        "y": 126,
+        "radius": 21,
+        "hp": 8
+      }
+    ],
+    "walls": [
+      {
+        "id": "l042-stone-0",
+        "x": 22,
+        "y": 328,
+        "width": 28,
+        "height": 98
+      },
+      {
+        "id": "l042-stone-1",
+        "x": 430,
+        "y": 328,
+        "width": 28,
+        "height": 98
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "chapter": 5,
+    "theme": "autumn",
+    "name": "双翼夹击",
+    "description": "枫叶山谷中的第3场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 20,
+    "enemies": [
+      {
+        "id": "l043-slime-0",
+        "kind": "slime",
+        "x": 112,
+        "y": 402,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l043-golem-1",
+        "kind": "golem",
+        "x": 368,
+        "y": 402,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l043-slime-2",
+        "kind": "slime",
+        "x": 160,
+        "y": 282,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l043-slime-3",
+        "kind": "slime",
+        "x": 320,
+        "y": 282,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l043-golem-4",
+        "kind": "golem",
+        "x": 190,
+        "y": 158,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l043-flank-0",
+        "kind": "slime",
+        "x": 70,
+        "y": 145,
+        "radius": 21,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l043-stone-0",
+        "x": 224,
+        "y": 274,
+        "width": 32,
+        "height": 110
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "chapter": 5,
+    "theme": "autumn",
+    "name": "石门回响",
+    "description": "枫叶山谷中的第4场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 21,
+    "enemies": [
+      {
+        "id": "l044-golem-0",
+        "kind": "golem",
+        "x": 112,
+        "y": 438,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l044-slime-1",
+        "kind": "slime",
+        "x": 368,
+        "y": 438,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l044-slime-2",
+        "kind": "slime",
+        "x": 96,
+        "y": 286,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l044-golem-3",
+        "kind": "golem",
+        "x": 384,
+        "y": 286,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l044-slime-4",
+        "kind": "slime",
+        "x": 124,
+        "y": 184,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l044-slime-5",
+        "kind": "slime",
+        "x": 352,
+        "y": 184,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l044-barrel",
+        "kind": "barrel",
+        "x": 240,
+        "y": 254,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l044-flank-0",
+        "kind": "slime",
+        "x": 70,
+        "y": 145,
+        "radius": 21,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l044-stone-0",
+        "x": 164,
+        "y": 324,
+        "width": 28,
+        "height": 84
+      },
+      {
+        "id": "l044-stone-1",
+        "x": 288,
+        "y": 324,
+        "width": 28,
+        "height": 84
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "chapter": 5,
+    "theme": "autumn",
+    "name": "交错石阵",
+    "description": "枫叶山谷中的第5场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 22,
+    "enemies": [
+      {
+        "id": "l045-slime-0",
+        "kind": "slime",
+        "x": 106,
+        "y": 438,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l045-slime-1",
+        "kind": "slime",
+        "x": 252,
+        "y": 444,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l045-golem-2",
+        "kind": "golem",
+        "x": 372,
+        "y": 382,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l045-slime-3",
+        "kind": "slime",
+        "x": 120,
+        "y": 282,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l045-slime-4",
+        "kind": "slime",
+        "x": 340,
+        "y": 254,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l045-golem-5",
+        "kind": "golem",
+        "x": 132,
+        "y": 166,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l045-slime-6",
+        "kind": "slime",
+        "x": 304,
+        "y": 154,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l045-flank-0",
+        "kind": "slime",
+        "x": 70,
+        "y": 145,
+        "radius": 21,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l045-stone-0",
+        "x": 212,
+        "y": 300,
+        "width": 56,
+        "height": 28
+      },
+      {
+        "id": "l045-stone-1",
+        "x": 172,
+        "y": 384,
+        "width": 28,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "chapter": 5,
+    "theme": "autumn",
+    "name": "环阵余波",
+    "description": "枫叶山谷中的第6场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 23,
+    "enemies": [
+      {
+        "id": "l046-slime-0",
+        "kind": "slime",
+        "x": 186,
+        "y": 164,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l046-golem-1",
+        "kind": "golem",
+        "x": 140,
+        "y": 244,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l046-slime-2",
+        "kind": "slime",
+        "x": 340,
+        "y": 244,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l046-slime-3",
+        "kind": "slime",
+        "x": 102,
+        "y": 350,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l046-golem-4",
+        "kind": "golem",
+        "x": 378,
+        "y": 350,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l046-slime-5",
+        "kind": "slime",
+        "x": 172,
+        "y": 446,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l046-slime-6",
+        "kind": "slime",
+        "x": 308,
+        "y": 446,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l046-barrel",
+        "kind": "barrel",
+        "x": 240,
+        "y": 362,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l046-flank-0",
+        "kind": "slime",
+        "x": 70,
+        "y": 145,
+        "radius": 21,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l046-stone-0",
+        "x": 219,
+        "y": 262,
+        "width": 42,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "chapter": 5,
+    "theme": "autumn",
+    "name": "四路攻势",
+    "description": "枫叶山谷中的第7场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 24,
+    "enemies": [
+      {
+        "id": "l047-golem-0",
+        "kind": "golem",
+        "x": 88,
+        "y": 184,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l047-slime-1",
+        "kind": "slime",
+        "x": 212,
+        "y": 184,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l047-slime-2",
+        "kind": "slime",
+        "x": 268,
+        "y": 184,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l047-golem-3",
+        "kind": "golem",
+        "x": 392,
+        "y": 184,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l047-slime-4",
+        "kind": "slime",
+        "x": 88,
+        "y": 370,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l047-slime-5",
+        "kind": "slime",
+        "x": 212,
+        "y": 370,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l047-golem-6",
+        "kind": "golem",
+        "x": 268,
+        "y": 370,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l047-slime-7",
+        "kind": "slime",
+        "x": 392,
+        "y": 370,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l047-flank-2",
+        "kind": "slime",
+        "x": 240,
+        "y": 126,
+        "radius": 21,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l047-stone-0",
+        "x": 128,
+        "y": 274,
+        "width": 44,
+        "height": 32
+      },
+      {
+        "id": "l047-stone-1",
+        "x": 308,
+        "y": 274,
+        "width": 44,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "chapter": 5,
+    "theme": "autumn",
+    "name": "九叶阵列",
+    "description": "枫叶山谷中的第8场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 25,
+    "enemies": [
+      {
+        "id": "l048-slime-0",
+        "kind": "slime",
+        "x": 112,
+        "y": 156,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l048-slime-1",
+        "kind": "slime",
+        "x": 240,
+        "y": 160,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l048-golem-2",
+        "kind": "golem",
+        "x": 368,
+        "y": 156,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l048-slime-3",
+        "kind": "slime",
+        "x": 110,
+        "y": 278,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l048-slime-4",
+        "kind": "slime",
+        "x": 240,
+        "y": 282,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l048-golem-5",
+        "kind": "golem",
+        "x": 370,
+        "y": 278,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l048-slime-6",
+        "kind": "slime",
+        "x": 114,
+        "y": 438,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l048-slime-7",
+        "kind": "slime",
+        "x": 240,
+        "y": 442,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l048-golem-8",
+        "kind": "golem",
+        "x": 366,
+        "y": 438,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l048-flank-3",
+        "kind": "slime",
+        "x": 74,
+        "y": 486,
+        "radius": 21,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l048-stone-0",
+        "x": 174,
+        "y": 340,
+        "width": 26,
+        "height": 68
+      },
+      {
+        "id": "l048-stone-1",
+        "x": 280,
+        "y": 340,
+        "width": 26,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "chapter": 5,
+    "theme": "autumn",
+    "name": "斜角包围",
+    "description": "枫叶山谷中的第9场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 26,
+    "enemies": [
+      {
+        "id": "l049-slime-0",
+        "kind": "slime",
+        "x": 112,
+        "y": 156,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l049-golem-1",
+        "kind": "golem",
+        "x": 240,
+        "y": 168,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l049-slime-2",
+        "kind": "slime",
+        "x": 370,
+        "y": 154,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l049-slime-3",
+        "kind": "slime",
+        "x": 84,
+        "y": 280,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l049-golem-4",
+        "kind": "golem",
+        "x": 222,
+        "y": 290,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l049-slime-5",
+        "kind": "slime",
+        "x": 342,
+        "y": 294,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l049-slime-6",
+        "kind": "slime",
+        "x": 122,
+        "y": 418,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l049-golem-7",
+        "kind": "golem",
+        "x": 266,
+        "y": 430,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l049-slime-8",
+        "kind": "slime",
+        "x": 390,
+        "y": 406,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l049-flank-3",
+        "kind": "slime",
+        "x": 74,
+        "y": 486,
+        "radius": 21,
+        "hp": 11
+      }
+    ],
+    "walls": [
+      {
+        "id": "l049-stone-0",
+        "x": 152,
+        "y": 338,
+        "width": 34,
+        "height": 24
+      },
+      {
+        "id": "l049-stone-1",
+        "x": 284,
+        "y": 220,
+        "width": 38,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "chapter": 5,
+    "theme": "autumn",
+    "name": "守护者决战",
+    "description": "枫叶山谷中的第10场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 8,
+    "advance": 27,
+    "enemies": [
+      {
+        "id": "l050-boss",
+        "kind": "boss",
+        "x": 240,
+        "y": 180,
+        "radius": 42,
+        "hp": 54
+      },
+      {
+        "id": "l050-golem-0",
+        "kind": "golem",
+        "x": 110,
+        "y": 302,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l050-slime-1",
+        "kind": "slime",
+        "x": 370,
+        "y": 302,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l050-slime-2",
+        "kind": "slime",
+        "x": 156,
+        "y": 430,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l050-golem-3",
+        "kind": "golem",
+        "x": 324,
+        "y": 430,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l050-flank-3",
+        "kind": "slime",
+        "x": 74,
+        "y": 486,
+        "radius": 21,
+        "hp": 11
+      }
+    ],
+    "walls": [
+      {
+        "id": "l050-stone-0",
+        "x": 52,
+        "y": 242,
+        "width": 24,
+        "height": 102
+      },
+      {
+        "id": "l050-stone-1",
+        "x": 404,
+        "y": 242,
+        "width": 24,
+        "height": 102
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "chapter": 6,
+    "theme": "canyon",
+    "name": "分流试射",
+    "description": "琥珀峡谷中的第1场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 19,
+    "enemies": [
+      {
+        "id": "l051-slime-0",
+        "kind": "slime",
+        "x": 349,
+        "y": 358,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l051-slime-1",
+        "kind": "slime",
+        "x": 141,
+        "y": 358,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l051-golem-2",
+        "kind": "golem",
+        "x": 377,
+        "y": 238,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l051-slime-3",
+        "kind": "slime",
+        "x": 113,
+        "y": 238,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l051-slime-4",
+        "kind": "slime",
+        "x": 293,
+        "y": 172,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l051-flank-0",
+        "kind": "slime",
+        "x": 415,
+        "y": 149,
+        "radius": 21,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l051-stone-0",
+        "x": 230,
+        "y": 262,
+        "width": 30,
+        "height": 150
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "chapter": 6,
+    "theme": "canyon",
+    "name": "元素连锁",
+    "description": "琥珀峡谷中的第2场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 20,
+    "enemies": [
+      {
+        "id": "l052-slime-0",
+        "kind": "slime",
+        "x": 327,
+        "y": 386,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l052-golem-1",
+        "kind": "golem",
+        "x": 203,
+        "y": 386,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l052-slime-2",
+        "kind": "slime",
+        "x": 373,
+        "y": 278,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l052-slime-3",
+        "kind": "slime",
+        "x": 129,
+        "y": 278,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l052-golem-4",
+        "kind": "golem",
+        "x": 311,
+        "y": 176,
+        "radius": 24,
+        "hp": 11
+      },
+      {
+        "id": "l052-slime-5",
+        "kind": "slime",
+        "x": 189,
+        "y": 176,
+        "radius": 22,
+        "hp": 9
+      },
+      {
+        "id": "l052-barrel",
+        "kind": "barrel",
+        "x": 253,
+        "y": 299,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l052-flank-2",
+        "kind": "slime",
+        "x": 245,
+        "y": 130,
+        "radius": 21,
+        "hp": 9
+      }
+    ],
+    "walls": [
+      {
+        "id": "l052-stone-0",
+        "x": 430,
+        "y": 332,
+        "width": 28,
+        "height": 98
+      },
+      {
+        "id": "l052-stone-1",
+        "x": 22,
+        "y": 332,
+        "width": 28,
+        "height": 98
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "chapter": 6,
+    "theme": "canyon",
+    "name": "双翼夹击",
+    "description": "琥珀峡谷中的第3场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 4,
+    "advance": 21,
+    "enemies": [
+      {
+        "id": "l053-golem-0",
+        "kind": "golem",
+        "x": 373,
+        "y": 406,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l053-slime-1",
+        "kind": "slime",
+        "x": 117,
+        "y": 406,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l053-slime-2",
+        "kind": "slime",
+        "x": 325,
+        "y": 286,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l053-golem-3",
+        "kind": "golem",
+        "x": 165,
+        "y": 286,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l053-slime-4",
+        "kind": "slime",
+        "x": 295,
+        "y": 162,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l053-flank-0",
+        "kind": "slime",
+        "x": 415,
+        "y": 149,
+        "radius": 21,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l053-stone-0",
+        "x": 229,
+        "y": 278,
+        "width": 32,
+        "height": 110
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "chapter": 6,
+    "theme": "canyon",
+    "name": "石门回响",
+    "description": "琥珀峡谷中的第4场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 22,
+    "enemies": [
+      {
+        "id": "l054-slime-0",
+        "kind": "slime",
+        "x": 373,
+        "y": 442,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l054-slime-1",
+        "kind": "slime",
+        "x": 117,
+        "y": 442,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l054-golem-2",
+        "kind": "golem",
+        "x": 389,
+        "y": 290,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l054-slime-3",
+        "kind": "slime",
+        "x": 101,
+        "y": 290,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l054-slime-4",
+        "kind": "slime",
+        "x": 361,
+        "y": 188,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l054-golem-5",
+        "kind": "golem",
+        "x": 133,
+        "y": 188,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l054-barrel",
+        "kind": "barrel",
+        "x": 245,
+        "y": 258,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l054-flank-0",
+        "kind": "slime",
+        "x": 415,
+        "y": 149,
+        "radius": 21,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l054-stone-0",
+        "x": 293,
+        "y": 328,
+        "width": 28,
+        "height": 84
+      },
+      {
+        "id": "l054-stone-1",
+        "x": 169,
+        "y": 328,
+        "width": 28,
+        "height": 84
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "chapter": 6,
+    "theme": "canyon",
+    "name": "交错石阵",
+    "description": "琥珀峡谷中的第5场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 23,
+    "enemies": [
+      {
+        "id": "l055-slime-0",
+        "kind": "slime",
+        "x": 379,
+        "y": 442,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l055-golem-1",
+        "kind": "golem",
+        "x": 233,
+        "y": 448,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l055-slime-2",
+        "kind": "slime",
+        "x": 113,
+        "y": 386,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l055-slime-3",
+        "kind": "slime",
+        "x": 365,
+        "y": 286,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l055-golem-4",
+        "kind": "golem",
+        "x": 145,
+        "y": 258,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l055-slime-5",
+        "kind": "slime",
+        "x": 353,
+        "y": 170,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l055-slime-6",
+        "kind": "slime",
+        "x": 181,
+        "y": 158,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l055-flank-0",
+        "kind": "slime",
+        "x": 415,
+        "y": 149,
+        "radius": 21,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l055-stone-0",
+        "x": 217,
+        "y": 304,
+        "width": 56,
+        "height": 28
+      },
+      {
+        "id": "l055-stone-1",
+        "x": 285,
+        "y": 388,
+        "width": 28,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "chapter": 6,
+    "theme": "canyon",
+    "name": "环阵余波",
+    "description": "琥珀峡谷中的第6场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 24,
+    "enemies": [
+      {
+        "id": "l056-golem-0",
+        "kind": "golem",
+        "x": 299,
+        "y": 168,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l056-slime-1",
+        "kind": "slime",
+        "x": 345,
+        "y": 248,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l056-slime-2",
+        "kind": "slime",
+        "x": 145,
+        "y": 248,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l056-golem-3",
+        "kind": "golem",
+        "x": 383,
+        "y": 354,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l056-slime-4",
+        "kind": "slime",
+        "x": 107,
+        "y": 354,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l056-slime-5",
+        "kind": "slime",
+        "x": 313,
+        "y": 450,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l056-golem-6",
+        "kind": "golem",
+        "x": 177,
+        "y": 450,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l056-barrel",
+        "kind": "barrel",
+        "x": 245,
+        "y": 366,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l056-flank-0",
+        "kind": "slime",
+        "x": 415,
+        "y": 149,
+        "radius": 21,
+        "hp": 11
+      }
+    ],
+    "walls": [
+      {
+        "id": "l056-stone-0",
+        "x": 224,
+        "y": 266,
+        "width": 42,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "chapter": 6,
+    "theme": "canyon",
+    "name": "四路攻势",
+    "description": "琥珀峡谷中的第7场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 25,
+    "enemies": [
+      {
+        "id": "l057-slime-0",
+        "kind": "slime",
+        "x": 397,
+        "y": 188,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l057-slime-1",
+        "kind": "slime",
+        "x": 273,
+        "y": 188,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l057-golem-2",
+        "kind": "golem",
+        "x": 217,
+        "y": 188,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l057-slime-3",
+        "kind": "slime",
+        "x": 93,
+        "y": 188,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l057-slime-4",
+        "kind": "slime",
+        "x": 397,
+        "y": 374,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l057-golem-5",
+        "kind": "golem",
+        "x": 273,
+        "y": 374,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l057-slime-6",
+        "kind": "slime",
+        "x": 217,
+        "y": 374,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l057-slime-7",
+        "kind": "slime",
+        "x": 93,
+        "y": 374,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l057-flank-2",
+        "kind": "slime",
+        "x": 245,
+        "y": 130,
+        "radius": 21,
+        "hp": 11
+      }
+    ],
+    "walls": [
+      {
+        "id": "l057-stone-0",
+        "x": 313,
+        "y": 278,
+        "width": 44,
+        "height": 32
+      },
+      {
+        "id": "l057-stone-1",
+        "x": 133,
+        "y": 278,
+        "width": 44,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "chapter": 6,
+    "theme": "canyon",
+    "name": "九叶阵列",
+    "description": "琥珀峡谷中的第8场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 26,
+    "enemies": [
+      {
+        "id": "l058-slime-0",
+        "kind": "slime",
+        "x": 373,
+        "y": 160,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l058-golem-1",
+        "kind": "golem",
+        "x": 245,
+        "y": 164,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l058-slime-2",
+        "kind": "slime",
+        "x": 117,
+        "y": 160,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l058-slime-3",
+        "kind": "slime",
+        "x": 375,
+        "y": 282,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l058-golem-4",
+        "kind": "golem",
+        "x": 245,
+        "y": 286,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l058-slime-5",
+        "kind": "slime",
+        "x": 115,
+        "y": 282,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l058-slime-6",
+        "kind": "slime",
+        "x": 371,
+        "y": 442,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l058-golem-7",
+        "kind": "golem",
+        "x": 245,
+        "y": 446,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l058-slime-8",
+        "kind": "slime",
+        "x": 119,
+        "y": 442,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l058-flank-3",
+        "kind": "slime",
+        "x": 411,
+        "y": 490,
+        "radius": 21,
+        "hp": 11
+      }
+    ],
+    "walls": [
+      {
+        "id": "l058-stone-0",
+        "x": 285,
+        "y": 344,
+        "width": 26,
+        "height": 68
+      },
+      {
+        "id": "l058-stone-1",
+        "x": 179,
+        "y": 344,
+        "width": 26,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "chapter": 6,
+    "theme": "canyon",
+    "name": "斜角包围",
+    "description": "琥珀峡谷中的第9场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 27,
+    "enemies": [
+      {
+        "id": "l059-golem-0",
+        "kind": "golem",
+        "x": 373,
+        "y": 160,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l059-slime-1",
+        "kind": "slime",
+        "x": 245,
+        "y": 172,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l059-slime-2",
+        "kind": "slime",
+        "x": 115,
+        "y": 158,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l059-golem-3",
+        "kind": "golem",
+        "x": 401,
+        "y": 284,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l059-slime-4",
+        "kind": "slime",
+        "x": 263,
+        "y": 294,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l059-slime-5",
+        "kind": "slime",
+        "x": 143,
+        "y": 298,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l059-golem-6",
+        "kind": "golem",
+        "x": 363,
+        "y": 422,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l059-slime-7",
+        "kind": "slime",
+        "x": 219,
+        "y": 434,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l059-slime-8",
+        "kind": "slime",
+        "x": 95,
+        "y": 410,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l059-flank-3",
+        "kind": "slime",
+        "x": 411,
+        "y": 490,
+        "radius": 21,
+        "hp": 12
+      }
+    ],
+    "walls": [
+      {
+        "id": "l059-stone-0",
+        "x": 299,
+        "y": 342,
+        "width": 34,
+        "height": 24
+      },
+      {
+        "id": "l059-stone-1",
+        "x": 163,
+        "y": 224,
+        "width": 38,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "chapter": 6,
+    "theme": "canyon",
+    "name": "守护者决战",
+    "description": "琥珀峡谷中的第10场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 8,
+    "advance": 28,
+    "enemies": [
+      {
+        "id": "l060-boss",
+        "kind": "boss",
+        "x": 245,
+        "y": 184,
+        "radius": 42,
+        "hp": 58
+      },
+      {
+        "id": "l060-slime-0",
+        "kind": "slime",
+        "x": 375,
+        "y": 306,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l060-slime-1",
+        "kind": "slime",
+        "x": 115,
+        "y": 306,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l060-golem-2",
+        "kind": "golem",
+        "x": 329,
+        "y": 434,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l060-slime-3",
+        "kind": "slime",
+        "x": 161,
+        "y": 434,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l060-flank-3",
+        "kind": "slime",
+        "x": 411,
+        "y": 490,
+        "radius": 21,
+        "hp": 12
+      }
+    ],
+    "walls": [
+      {
+        "id": "l060-stone-0",
+        "x": 409,
+        "y": 246,
+        "width": 24,
+        "height": 102
+      },
+      {
+        "id": "l060-stone-1",
+        "x": 57,
+        "y": 246,
+        "width": 24,
+        "height": 102
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "chapter": 7,
+    "theme": "marsh",
+    "name": "分流试射",
+    "description": "月光湿地中的第1场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 20,
+    "enemies": [
+      {
+        "id": "l061-slime-0",
+        "kind": "slime",
+        "x": 131,
+        "y": 362,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l061-golem-1",
+        "kind": "golem",
+        "x": 339,
+        "y": 362,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l061-slime-2",
+        "kind": "slime",
+        "x": 103,
+        "y": 242,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l061-slime-3",
+        "kind": "slime",
+        "x": 367,
+        "y": 242,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l061-golem-4",
+        "kind": "golem",
+        "x": 187,
+        "y": 176,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l061-flank-0",
+        "kind": "slime",
+        "x": 65,
+        "y": 153,
+        "radius": 21,
+        "hp": 10
+      },
+      {
+        "id": "l061-flank-1",
+        "kind": "slime",
+        "x": 405,
+        "y": 153,
+        "radius": 21,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l061-stone-0",
+        "x": 220,
+        "y": 266,
+        "width": 30,
+        "height": 150
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "chapter": 7,
+    "theme": "marsh",
+    "name": "元素连锁",
+    "description": "月光湿地中的第2场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 21,
+    "enemies": [
+      {
+        "id": "l062-golem-0",
+        "kind": "golem",
+        "x": 153,
+        "y": 390,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l062-slime-1",
+        "kind": "slime",
+        "x": 277,
+        "y": 390,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l062-slime-2",
+        "kind": "slime",
+        "x": 107,
+        "y": 282,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l062-golem-3",
+        "kind": "golem",
+        "x": 351,
+        "y": 282,
+        "radius": 24,
+        "hp": 12
+      },
+      {
+        "id": "l062-slime-4",
+        "kind": "slime",
+        "x": 169,
+        "y": 180,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l062-slime-5",
+        "kind": "slime",
+        "x": 291,
+        "y": 180,
+        "radius": 22,
+        "hp": 10
+      },
+      {
+        "id": "l062-barrel",
+        "kind": "barrel",
+        "x": 227,
+        "y": 303,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l062-flank-2",
+        "kind": "slime",
+        "x": 235,
+        "y": 134,
+        "radius": 21,
+        "hp": 10
+      },
+      {
+        "id": "l062-flank-3",
+        "kind": "slime",
+        "x": 69,
+        "y": 494,
+        "radius": 21,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l062-stone-0",
+        "x": 22,
+        "y": 336,
+        "width": 28,
+        "height": 98
+      },
+      {
+        "id": "l062-stone-1",
+        "x": 430,
+        "y": 336,
+        "width": 28,
+        "height": 98
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "chapter": 7,
+    "theme": "marsh",
+    "name": "双翼夹击",
+    "description": "月光湿地中的第3场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 22,
+    "enemies": [
+      {
+        "id": "l063-slime-0",
+        "kind": "slime",
+        "x": 107,
+        "y": 410,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l063-slime-1",
+        "kind": "slime",
+        "x": 363,
+        "y": 410,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l063-golem-2",
+        "kind": "golem",
+        "x": 155,
+        "y": 290,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l063-slime-3",
+        "kind": "slime",
+        "x": 315,
+        "y": 290,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l063-slime-4",
+        "kind": "slime",
+        "x": 185,
+        "y": 166,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l063-flank-0",
+        "kind": "slime",
+        "x": 65,
+        "y": 153,
+        "radius": 21,
+        "hp": 11
+      },
+      {
+        "id": "l063-flank-1",
+        "kind": "slime",
+        "x": 405,
+        "y": 153,
+        "radius": 21,
+        "hp": 11
+      }
+    ],
+    "walls": [
+      {
+        "id": "l063-stone-0",
+        "x": 219,
+        "y": 282,
+        "width": 32,
+        "height": 110
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "chapter": 7,
+    "theme": "marsh",
+    "name": "石门回响",
+    "description": "月光湿地中的第4场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 23,
+    "enemies": [
+      {
+        "id": "l064-slime-0",
+        "kind": "slime",
+        "x": 107,
+        "y": 446,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l064-golem-1",
+        "kind": "golem",
+        "x": 363,
+        "y": 446,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l064-slime-2",
+        "kind": "slime",
+        "x": 91,
+        "y": 294,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l064-slime-3",
+        "kind": "slime",
+        "x": 379,
+        "y": 294,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l064-golem-4",
+        "kind": "golem",
+        "x": 119,
+        "y": 192,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l064-slime-5",
+        "kind": "slime",
+        "x": 347,
+        "y": 192,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l064-barrel",
+        "kind": "barrel",
+        "x": 235,
+        "y": 262,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l064-flank-0",
+        "kind": "slime",
+        "x": 65,
+        "y": 153,
+        "radius": 21,
+        "hp": 11
+      },
+      {
+        "id": "l064-flank-1",
+        "kind": "slime",
+        "x": 405,
+        "y": 153,
+        "radius": 21,
+        "hp": 11
+      }
+    ],
+    "walls": [
+      {
+        "id": "l064-stone-0",
+        "x": 159,
+        "y": 332,
+        "width": 28,
+        "height": 84
+      },
+      {
+        "id": "l064-stone-1",
+        "x": 283,
+        "y": 332,
+        "width": 28,
+        "height": 84
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "chapter": 7,
+    "theme": "marsh",
+    "name": "交错石阵",
+    "description": "月光湿地中的第5场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 24,
+    "enemies": [
+      {
+        "id": "l065-golem-0",
+        "kind": "golem",
+        "x": 101,
+        "y": 446,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l065-slime-1",
+        "kind": "slime",
+        "x": 247,
+        "y": 452,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l065-slime-2",
+        "kind": "slime",
+        "x": 367,
+        "y": 390,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l065-golem-3",
+        "kind": "golem",
+        "x": 115,
+        "y": 290,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l065-slime-4",
+        "kind": "slime",
+        "x": 335,
+        "y": 262,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l065-slime-5",
+        "kind": "slime",
+        "x": 127,
+        "y": 174,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l065-golem-6",
+        "kind": "golem",
+        "x": 299,
+        "y": 162,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l065-flank-0",
+        "kind": "slime",
+        "x": 65,
+        "y": 153,
+        "radius": 21,
+        "hp": 11
+      },
+      {
+        "id": "l065-flank-1",
+        "kind": "slime",
+        "x": 405,
+        "y": 153,
+        "radius": 21,
+        "hp": 11
+      }
+    ],
+    "walls": [
+      {
+        "id": "l065-stone-0",
+        "x": 207,
+        "y": 308,
+        "width": 56,
+        "height": 28
+      },
+      {
+        "id": "l065-stone-1",
+        "x": 167,
+        "y": 392,
+        "width": 28,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "chapter": 7,
+    "theme": "marsh",
+    "name": "环阵余波",
+    "description": "月光湿地中的第6场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 25,
+    "enemies": [
+      {
+        "id": "l066-slime-0",
+        "kind": "slime",
+        "x": 181,
+        "y": 172,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l066-slime-1",
+        "kind": "slime",
+        "x": 135,
+        "y": 252,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l066-golem-2",
+        "kind": "golem",
+        "x": 335,
+        "y": 252,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l066-slime-3",
+        "kind": "slime",
+        "x": 97,
+        "y": 358,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l066-slime-4",
+        "kind": "slime",
+        "x": 373,
+        "y": 358,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l066-golem-5",
+        "kind": "golem",
+        "x": 167,
+        "y": 454,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l066-slime-6",
+        "kind": "slime",
+        "x": 303,
+        "y": 454,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l066-barrel",
+        "kind": "barrel",
+        "x": 235,
+        "y": 370,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l066-flank-0",
+        "kind": "slime",
+        "x": 65,
+        "y": 153,
+        "radius": 21,
+        "hp": 12
+      },
+      {
+        "id": "l066-flank-1",
+        "kind": "slime",
+        "x": 405,
+        "y": 153,
+        "radius": 21,
+        "hp": 12
+      }
+    ],
+    "walls": [
+      {
+        "id": "l066-stone-0",
+        "x": 214,
+        "y": 270,
+        "width": 42,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "chapter": 7,
+    "theme": "marsh",
+    "name": "四路攻势",
+    "description": "月光湿地中的第7场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 26,
+    "enemies": [
+      {
+        "id": "l067-slime-0",
+        "kind": "slime",
+        "x": 83,
+        "y": 192,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l067-golem-1",
+        "kind": "golem",
+        "x": 207,
+        "y": 192,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l067-slime-2",
+        "kind": "slime",
+        "x": 263,
+        "y": 192,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l067-slime-3",
+        "kind": "slime",
+        "x": 387,
+        "y": 192,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l067-golem-4",
+        "kind": "golem",
+        "x": 83,
+        "y": 378,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l067-slime-5",
+        "kind": "slime",
+        "x": 207,
+        "y": 378,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l067-slime-6",
+        "kind": "slime",
+        "x": 263,
+        "y": 378,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l067-golem-7",
+        "kind": "golem",
+        "x": 387,
+        "y": 378,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l067-flank-2",
+        "kind": "slime",
+        "x": 235,
+        "y": 134,
+        "radius": 21,
+        "hp": 12
+      },
+      {
+        "id": "l067-flank-3",
+        "kind": "slime",
+        "x": 69,
+        "y": 494,
+        "radius": 21,
+        "hp": 12
+      }
+    ],
+    "walls": [
+      {
+        "id": "l067-stone-0",
+        "x": 123,
+        "y": 282,
+        "width": 44,
+        "height": 32
+      },
+      {
+        "id": "l067-stone-1",
+        "x": 303,
+        "y": 282,
+        "width": 44,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "chapter": 7,
+    "theme": "marsh",
+    "name": "九叶阵列",
+    "description": "月光湿地中的第8场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 27,
+    "enemies": [
+      {
+        "id": "l068-golem-0",
+        "kind": "golem",
+        "x": 107,
+        "y": 164,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l068-slime-1",
+        "kind": "slime",
+        "x": 235,
+        "y": 168,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l068-slime-2",
+        "kind": "slime",
+        "x": 363,
+        "y": 164,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l068-golem-3",
+        "kind": "golem",
+        "x": 105,
+        "y": 286,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l068-slime-4",
+        "kind": "slime",
+        "x": 235,
+        "y": 290,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l068-slime-5",
+        "kind": "slime",
+        "x": 365,
+        "y": 286,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l068-golem-6",
+        "kind": "golem",
+        "x": 109,
+        "y": 446,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l068-slime-7",
+        "kind": "slime",
+        "x": 235,
+        "y": 450,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l068-slime-8",
+        "kind": "slime",
+        "x": 361,
+        "y": 446,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l068-flank-3",
+        "kind": "slime",
+        "x": 69,
+        "y": 494,
+        "radius": 21,
+        "hp": 12
+      }
+    ],
+    "walls": [
+      {
+        "id": "l068-stone-0",
+        "x": 169,
+        "y": 348,
+        "width": 26,
+        "height": 68
+      },
+      {
+        "id": "l068-stone-1",
+        "x": 275,
+        "y": 348,
+        "width": 26,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "chapter": 7,
+    "theme": "marsh",
+    "name": "斜角包围",
+    "description": "月光湿地中的第9场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 28,
+    "enemies": [
+      {
+        "id": "l069-slime-0",
+        "kind": "slime",
+        "x": 107,
+        "y": 164,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l069-slime-1",
+        "kind": "slime",
+        "x": 235,
+        "y": 176,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l069-golem-2",
+        "kind": "golem",
+        "x": 365,
+        "y": 162,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l069-slime-3",
+        "kind": "slime",
+        "x": 79,
+        "y": 288,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l069-slime-4",
+        "kind": "slime",
+        "x": 217,
+        "y": 298,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l069-golem-5",
+        "kind": "golem",
+        "x": 337,
+        "y": 302,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l069-slime-6",
+        "kind": "slime",
+        "x": 117,
+        "y": 426,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l069-slime-7",
+        "kind": "slime",
+        "x": 261,
+        "y": 438,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l069-golem-8",
+        "kind": "golem",
+        "x": 385,
+        "y": 414,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l069-flank-3",
+        "kind": "slime",
+        "x": 69,
+        "y": 494,
+        "radius": 21,
+        "hp": 13
+      }
+    ],
+    "walls": [
+      {
+        "id": "l069-stone-0",
+        "x": 147,
+        "y": 346,
+        "width": 34,
+        "height": 24
+      },
+      {
+        "id": "l069-stone-1",
+        "x": 279,
+        "y": 228,
+        "width": 38,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "chapter": 7,
+    "theme": "marsh",
+    "name": "守护者决战",
+    "description": "月光湿地中的第10场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 9,
+    "advance": 29,
+    "enemies": [
+      {
+        "id": "l070-boss",
+        "kind": "boss",
+        "x": 235,
+        "y": 188,
+        "radius": 42,
+        "hp": 62
+      },
+      {
+        "id": "l070-slime-0",
+        "kind": "slime",
+        "x": 105,
+        "y": 310,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l070-golem-1",
+        "kind": "golem",
+        "x": 365,
+        "y": 310,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l070-slime-2",
+        "kind": "slime",
+        "x": 151,
+        "y": 438,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l070-slime-3",
+        "kind": "slime",
+        "x": 319,
+        "y": 438,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l070-flank-3",
+        "kind": "slime",
+        "x": 69,
+        "y": 494,
+        "radius": 21,
+        "hp": 13
+      },
+      {
+        "id": "l070-flank-4",
+        "kind": "slime",
+        "x": 401,
+        "y": 494,
+        "radius": 21,
+        "hp": 13
+      }
+    ],
+    "walls": [
+      {
+        "id": "l070-stone-0",
+        "x": 47,
+        "y": 250,
+        "width": 24,
+        "height": 102
+      },
+      {
+        "id": "l070-stone-1",
+        "x": 399,
+        "y": 250,
+        "width": 24,
+        "height": 102
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "chapter": 8,
+    "theme": "cavern",
+    "name": "分流试射",
+    "description": "晶石洞窟中的第1场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 21,
+    "enemies": [
+      {
+        "id": "l071-golem-0",
+        "kind": "golem",
+        "x": 344,
+        "y": 366,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l071-slime-1",
+        "kind": "slime",
+        "x": 136,
+        "y": 366,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l071-slime-2",
+        "kind": "slime",
+        "x": 372,
+        "y": 246,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l071-golem-3",
+        "kind": "golem",
+        "x": 108,
+        "y": 246,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l071-slime-4",
+        "kind": "slime",
+        "x": 288,
+        "y": 180,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l071-flank-0",
+        "kind": "slime",
+        "x": 410,
+        "y": 157,
+        "radius": 21,
+        "hp": 11
+      },
+      {
+        "id": "l071-flank-1",
+        "kind": "slime",
+        "x": 70,
+        "y": 157,
+        "radius": 21,
+        "hp": 11
+      }
+    ],
+    "walls": [
+      {
+        "id": "l071-stone-0",
+        "x": 225,
+        "y": 270,
+        "width": 30,
+        "height": 150
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "chapter": 8,
+    "theme": "cavern",
+    "name": "元素连锁",
+    "description": "晶石洞窟中的第2场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 22,
+    "enemies": [
+      {
+        "id": "l072-slime-0",
+        "kind": "slime",
+        "x": 322,
+        "y": 394,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l072-slime-1",
+        "kind": "slime",
+        "x": 198,
+        "y": 394,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l072-golem-2",
+        "kind": "golem",
+        "x": 368,
+        "y": 286,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l072-slime-3",
+        "kind": "slime",
+        "x": 124,
+        "y": 286,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l072-slime-4",
+        "kind": "slime",
+        "x": 306,
+        "y": 184,
+        "radius": 22,
+        "hp": 11
+      },
+      {
+        "id": "l072-golem-5",
+        "kind": "golem",
+        "x": 184,
+        "y": 184,
+        "radius": 24,
+        "hp": 13
+      },
+      {
+        "id": "l072-barrel",
+        "kind": "barrel",
+        "x": 248,
+        "y": 307,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l072-flank-2",
+        "kind": "slime",
+        "x": 240,
+        "y": 138,
+        "radius": 21,
+        "hp": 11
+      },
+      {
+        "id": "l072-flank-3",
+        "kind": "slime",
+        "x": 406,
+        "y": 498,
+        "radius": 21,
+        "hp": 11
+      }
+    ],
+    "walls": [
+      {
+        "id": "l072-stone-0",
+        "x": 430,
+        "y": 340,
+        "width": 28,
+        "height": 98
+      },
+      {
+        "id": "l072-stone-1",
+        "x": 22,
+        "y": 340,
+        "width": 28,
+        "height": 98
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "chapter": 8,
+    "theme": "cavern",
+    "name": "双翼夹击",
+    "description": "晶石洞窟中的第3场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 23,
+    "enemies": [
+      {
+        "id": "l073-slime-0",
+        "kind": "slime",
+        "x": 368,
+        "y": 414,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l073-golem-1",
+        "kind": "golem",
+        "x": 112,
+        "y": 414,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l073-slime-2",
+        "kind": "slime",
+        "x": 320,
+        "y": 294,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l073-slime-3",
+        "kind": "slime",
+        "x": 160,
+        "y": 294,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l073-golem-4",
+        "kind": "golem",
+        "x": 290,
+        "y": 170,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l073-flank-0",
+        "kind": "slime",
+        "x": 410,
+        "y": 157,
+        "radius": 21,
+        "hp": 12
+      },
+      {
+        "id": "l073-flank-1",
+        "kind": "slime",
+        "x": 70,
+        "y": 157,
+        "radius": 21,
+        "hp": 12
+      }
+    ],
+    "walls": [
+      {
+        "id": "l073-stone-0",
+        "x": 224,
+        "y": 286,
+        "width": 32,
+        "height": 110
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "chapter": 8,
+    "theme": "cavern",
+    "name": "石门回响",
+    "description": "晶石洞窟中的第4场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 24,
+    "enemies": [
+      {
+        "id": "l074-golem-0",
+        "kind": "golem",
+        "x": 368,
+        "y": 450,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l074-slime-1",
+        "kind": "slime",
+        "x": 112,
+        "y": 450,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l074-slime-2",
+        "kind": "slime",
+        "x": 384,
+        "y": 298,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l074-golem-3",
+        "kind": "golem",
+        "x": 96,
+        "y": 298,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l074-slime-4",
+        "kind": "slime",
+        "x": 356,
+        "y": 196,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l074-slime-5",
+        "kind": "slime",
+        "x": 128,
+        "y": 196,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l074-barrel",
+        "kind": "barrel",
+        "x": 240,
+        "y": 266,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l074-flank-0",
+        "kind": "slime",
+        "x": 410,
+        "y": 157,
+        "radius": 21,
+        "hp": 12
+      },
+      {
+        "id": "l074-flank-1",
+        "kind": "slime",
+        "x": 70,
+        "y": 157,
+        "radius": 21,
+        "hp": 12
+      }
+    ],
+    "walls": [
+      {
+        "id": "l074-stone-0",
+        "x": 288,
+        "y": 336,
+        "width": 28,
+        "height": 84
+      },
+      {
+        "id": "l074-stone-1",
+        "x": 164,
+        "y": 336,
+        "width": 28,
+        "height": 84
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "chapter": 8,
+    "theme": "cavern",
+    "name": "交错石阵",
+    "description": "晶石洞窟中的第5场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 25,
+    "enemies": [
+      {
+        "id": "l075-slime-0",
+        "kind": "slime",
+        "x": 374,
+        "y": 450,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l075-slime-1",
+        "kind": "slime",
+        "x": 228,
+        "y": 456,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l075-golem-2",
+        "kind": "golem",
+        "x": 108,
+        "y": 394,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l075-slime-3",
+        "kind": "slime",
+        "x": 360,
+        "y": 294,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l075-slime-4",
+        "kind": "slime",
+        "x": 140,
+        "y": 266,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l075-golem-5",
+        "kind": "golem",
+        "x": 348,
+        "y": 178,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l075-slime-6",
+        "kind": "slime",
+        "x": 176,
+        "y": 166,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l075-flank-0",
+        "kind": "slime",
+        "x": 410,
+        "y": 157,
+        "radius": 21,
+        "hp": 12
+      },
+      {
+        "id": "l075-flank-1",
+        "kind": "slime",
+        "x": 70,
+        "y": 157,
+        "radius": 21,
+        "hp": 12
+      }
+    ],
+    "walls": [
+      {
+        "id": "l075-stone-0",
+        "x": 212,
+        "y": 312,
+        "width": 56,
+        "height": 28
+      },
+      {
+        "id": "l075-stone-1",
+        "x": 280,
+        "y": 396,
+        "width": 28,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "chapter": 8,
+    "theme": "cavern",
+    "name": "环阵余波",
+    "description": "晶石洞窟中的第6场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 26,
+    "enemies": [
+      {
+        "id": "l076-slime-0",
+        "kind": "slime",
+        "x": 294,
+        "y": 176,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l076-golem-1",
+        "kind": "golem",
+        "x": 340,
+        "y": 256,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l076-slime-2",
+        "kind": "slime",
+        "x": 140,
+        "y": 256,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l076-slime-3",
+        "kind": "slime",
+        "x": 378,
+        "y": 362,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l076-golem-4",
+        "kind": "golem",
+        "x": 102,
+        "y": 362,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l076-slime-5",
+        "kind": "slime",
+        "x": 308,
+        "y": 458,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l076-slime-6",
+        "kind": "slime",
+        "x": 172,
+        "y": 458,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l076-barrel",
+        "kind": "barrel",
+        "x": 240,
+        "y": 374,
+        "radius": 20,
+        "hp": 4
+      },
+      {
+        "id": "l076-flank-0",
+        "kind": "slime",
+        "x": 410,
+        "y": 157,
+        "radius": 21,
+        "hp": 13
+      },
+      {
+        "id": "l076-flank-1",
+        "kind": "slime",
+        "x": 70,
+        "y": 157,
+        "radius": 21,
+        "hp": 13
+      }
+    ],
+    "walls": [
+      {
+        "id": "l076-stone-0",
+        "x": 219,
+        "y": 274,
+        "width": 42,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "chapter": 8,
+    "theme": "cavern",
+    "name": "四路攻势",
+    "description": "晶石洞窟中的第7场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 27,
+    "enemies": [
+      {
+        "id": "l077-golem-0",
+        "kind": "golem",
+        "x": 392,
+        "y": 196,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l077-slime-1",
+        "kind": "slime",
+        "x": 268,
+        "y": 196,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l077-slime-2",
+        "kind": "slime",
+        "x": 212,
+        "y": 196,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l077-golem-3",
+        "kind": "golem",
+        "x": 88,
+        "y": 196,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l077-slime-4",
+        "kind": "slime",
+        "x": 392,
+        "y": 382,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l077-slime-5",
+        "kind": "slime",
+        "x": 268,
+        "y": 382,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l077-golem-6",
+        "kind": "golem",
+        "x": 212,
+        "y": 382,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l077-slime-7",
+        "kind": "slime",
+        "x": 88,
+        "y": 382,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l077-flank-2",
+        "kind": "slime",
+        "x": 240,
+        "y": 138,
+        "radius": 21,
+        "hp": 13
+      },
+      {
+        "id": "l077-flank-3",
+        "kind": "slime",
+        "x": 406,
+        "y": 498,
+        "radius": 21,
+        "hp": 13
+      }
+    ],
+    "walls": [
+      {
+        "id": "l077-stone-0",
+        "x": 308,
+        "y": 286,
+        "width": 44,
+        "height": 32
+      },
+      {
+        "id": "l077-stone-1",
+        "x": 128,
+        "y": 286,
+        "width": 44,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "chapter": 8,
+    "theme": "cavern",
+    "name": "九叶阵列",
+    "description": "晶石洞窟中的第8场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 28,
+    "enemies": [
+      {
+        "id": "l078-slime-0",
+        "kind": "slime",
+        "x": 368,
+        "y": 168,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l078-slime-1",
+        "kind": "slime",
+        "x": 240,
+        "y": 172,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l078-golem-2",
+        "kind": "golem",
+        "x": 112,
+        "y": 168,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l078-slime-3",
+        "kind": "slime",
+        "x": 370,
+        "y": 290,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l078-slime-4",
+        "kind": "slime",
+        "x": 240,
+        "y": 294,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l078-golem-5",
+        "kind": "golem",
+        "x": 110,
+        "y": 290,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l078-slime-6",
+        "kind": "slime",
+        "x": 366,
+        "y": 450,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l078-slime-7",
+        "kind": "slime",
+        "x": 240,
+        "y": 454,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l078-golem-8",
+        "kind": "golem",
+        "x": 114,
+        "y": 450,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l078-flank-3",
+        "kind": "slime",
+        "x": 406,
+        "y": 498,
+        "radius": 21,
+        "hp": 13
+      }
+    ],
+    "walls": [
+      {
+        "id": "l078-stone-0",
+        "x": 280,
+        "y": 352,
+        "width": 26,
+        "height": 68
+      },
+      {
+        "id": "l078-stone-1",
+        "x": 174,
+        "y": 352,
+        "width": 26,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "chapter": 8,
+    "theme": "cavern",
+    "name": "斜角包围",
+    "description": "晶石洞窟中的第9场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 29,
+    "enemies": [
+      {
+        "id": "l079-slime-0",
+        "kind": "slime",
+        "x": 368,
+        "y": 168,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l079-golem-1",
+        "kind": "golem",
+        "x": 240,
+        "y": 180,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l079-slime-2",
+        "kind": "slime",
+        "x": 110,
+        "y": 166,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l079-slime-3",
+        "kind": "slime",
+        "x": 396,
+        "y": 292,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l079-golem-4",
+        "kind": "golem",
+        "x": 258,
+        "y": 302,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l079-slime-5",
+        "kind": "slime",
+        "x": 138,
+        "y": 306,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l079-slime-6",
+        "kind": "slime",
+        "x": 358,
+        "y": 430,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l079-golem-7",
+        "kind": "golem",
+        "x": 214,
+        "y": 442,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l079-slime-8",
+        "kind": "slime",
+        "x": 90,
+        "y": 418,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l079-flank-3",
+        "kind": "slime",
+        "x": 406,
+        "y": 498,
+        "radius": 21,
+        "hp": 14
+      }
+    ],
+    "walls": [
+      {
+        "id": "l079-stone-0",
+        "x": 294,
+        "y": 350,
+        "width": 34,
+        "height": 24
+      },
+      {
+        "id": "l079-stone-1",
+        "x": 158,
+        "y": 232,
+        "width": 38,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "chapter": 8,
+    "theme": "cavern",
+    "name": "守护者决战",
+    "description": "晶石洞窟中的第10场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 9,
+    "advance": 30,
+    "enemies": [
+      {
+        "id": "l080-boss",
+        "kind": "boss",
+        "x": 240,
+        "y": 192,
+        "radius": 42,
+        "hp": 66
+      },
+      {
+        "id": "l080-golem-0",
+        "kind": "golem",
+        "x": 370,
+        "y": 314,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l080-slime-1",
+        "kind": "slime",
+        "x": 110,
+        "y": 314,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l080-slime-2",
+        "kind": "slime",
+        "x": 324,
+        "y": 442,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l080-golem-3",
+        "kind": "golem",
+        "x": 156,
+        "y": 442,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l080-flank-3",
+        "kind": "slime",
+        "x": 406,
+        "y": 498,
+        "radius": 21,
+        "hp": 14
+      },
+      {
+        "id": "l080-flank-4",
+        "kind": "slime",
+        "x": 74,
+        "y": 498,
+        "radius": 21,
+        "hp": 14
+      }
+    ],
+    "walls": [
+      {
+        "id": "l080-stone-0",
+        "x": 404,
+        "y": 254,
+        "width": 24,
+        "height": 102
+      },
+      {
+        "id": "l080-stone-1",
+        "x": 52,
+        "y": 254,
+        "width": 24,
+        "height": 102
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "chapter": 9,
+    "theme": "snow",
+    "name": "分流试射",
+    "description": "白雪森林中的第1场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 22,
+    "enemies": [
+      {
+        "id": "l081-slime-0",
+        "kind": "slime",
+        "x": 141,
+        "y": 354,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l081-slime-1",
+        "kind": "slime",
+        "x": 349,
+        "y": 354,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l081-golem-2",
+        "kind": "golem",
+        "x": 113,
+        "y": 234,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l081-slime-3",
+        "kind": "slime",
+        "x": 377,
+        "y": 234,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l081-slime-4",
+        "kind": "slime",
+        "x": 197,
+        "y": 168,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l081-flank-0",
+        "kind": "slime",
+        "x": 75,
+        "y": 145,
+        "radius": 21,
+        "hp": 12
+      },
+      {
+        "id": "l081-flank-1",
+        "kind": "slime",
+        "x": 415,
+        "y": 145,
+        "radius": 21,
+        "hp": 12
+      }
+    ],
+    "walls": [
+      {
+        "id": "l081-stone-0",
+        "x": 230,
+        "y": 258,
+        "width": 30,
+        "height": 150
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "chapter": 9,
+    "theme": "snow",
+    "name": "元素连锁",
+    "description": "白雪森林中的第2场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 23,
+    "enemies": [
+      {
+        "id": "l082-slime-0",
+        "kind": "slime",
+        "x": 163,
+        "y": 382,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l082-golem-1",
+        "kind": "golem",
+        "x": 287,
+        "y": 382,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l082-slime-2",
+        "kind": "slime",
+        "x": 117,
+        "y": 274,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l082-slime-3",
+        "kind": "slime",
+        "x": 361,
+        "y": 274,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l082-golem-4",
+        "kind": "golem",
+        "x": 179,
+        "y": 172,
+        "radius": 24,
+        "hp": 14
+      },
+      {
+        "id": "l082-slime-5",
+        "kind": "slime",
+        "x": 301,
+        "y": 172,
+        "radius": 22,
+        "hp": 12
+      },
+      {
+        "id": "l082-barrel",
+        "kind": "barrel",
+        "x": 237,
+        "y": 295,
+        "radius": 20,
+        "hp": 5
+      },
+      {
+        "id": "l082-flank-2",
+        "kind": "slime",
+        "x": 245,
+        "y": 126,
+        "radius": 21,
+        "hp": 12
+      },
+      {
+        "id": "l082-flank-3",
+        "kind": "slime",
+        "x": 79,
+        "y": 486,
+        "radius": 21,
+        "hp": 12
+      }
+    ],
+    "walls": [
+      {
+        "id": "l082-stone-0",
+        "x": 22,
+        "y": 328,
+        "width": 28,
+        "height": 98
+      },
+      {
+        "id": "l082-stone-1",
+        "x": 430,
+        "y": 328,
+        "width": 28,
+        "height": 98
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "chapter": 9,
+    "theme": "snow",
+    "name": "双翼夹击",
+    "description": "白雪森林中的第3场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 5,
+    "advance": 24,
+    "enemies": [
+      {
+        "id": "l083-golem-0",
+        "kind": "golem",
+        "x": 117,
+        "y": 402,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l083-slime-1",
+        "kind": "slime",
+        "x": 373,
+        "y": 402,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l083-slime-2",
+        "kind": "slime",
+        "x": 165,
+        "y": 282,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l083-golem-3",
+        "kind": "golem",
+        "x": 325,
+        "y": 282,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l083-slime-4",
+        "kind": "slime",
+        "x": 195,
+        "y": 158,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l083-flank-0",
+        "kind": "slime",
+        "x": 75,
+        "y": 145,
+        "radius": 21,
+        "hp": 13
+      },
+      {
+        "id": "l083-flank-1",
+        "kind": "slime",
+        "x": 415,
+        "y": 145,
+        "radius": 21,
+        "hp": 13
+      }
+    ],
+    "walls": [
+      {
+        "id": "l083-stone-0",
+        "x": 229,
+        "y": 274,
+        "width": 32,
+        "height": 110
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "chapter": 9,
+    "theme": "snow",
+    "name": "石门回响",
+    "description": "白雪森林中的第4场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 25,
+    "enemies": [
+      {
+        "id": "l084-slime-0",
+        "kind": "slime",
+        "x": 117,
+        "y": 438,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l084-slime-1",
+        "kind": "slime",
+        "x": 373,
+        "y": 438,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l084-golem-2",
+        "kind": "golem",
+        "x": 101,
+        "y": 286,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l084-slime-3",
+        "kind": "slime",
+        "x": 389,
+        "y": 286,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l084-slime-4",
+        "kind": "slime",
+        "x": 129,
+        "y": 184,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l084-golem-5",
+        "kind": "golem",
+        "x": 357,
+        "y": 184,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l084-barrel",
+        "kind": "barrel",
+        "x": 245,
+        "y": 254,
+        "radius": 20,
+        "hp": 5
+      },
+      {
+        "id": "l084-flank-0",
+        "kind": "slime",
+        "x": 75,
+        "y": 145,
+        "radius": 21,
+        "hp": 13
+      },
+      {
+        "id": "l084-flank-1",
+        "kind": "slime",
+        "x": 415,
+        "y": 145,
+        "radius": 21,
+        "hp": 13
+      }
+    ],
+    "walls": [
+      {
+        "id": "l084-stone-0",
+        "x": 169,
+        "y": 324,
+        "width": 28,
+        "height": 84
+      },
+      {
+        "id": "l084-stone-1",
+        "x": 293,
+        "y": 324,
+        "width": 28,
+        "height": 84
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "chapter": 9,
+    "theme": "snow",
+    "name": "交错石阵",
+    "description": "白雪森林中的第5场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 26,
+    "enemies": [
+      {
+        "id": "l085-slime-0",
+        "kind": "slime",
+        "x": 111,
+        "y": 438,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l085-golem-1",
+        "kind": "golem",
+        "x": 257,
+        "y": 444,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l085-slime-2",
+        "kind": "slime",
+        "x": 377,
+        "y": 382,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l085-slime-3",
+        "kind": "slime",
+        "x": 125,
+        "y": 282,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l085-golem-4",
+        "kind": "golem",
+        "x": 345,
+        "y": 254,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l085-slime-5",
+        "kind": "slime",
+        "x": 137,
+        "y": 166,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l085-slime-6",
+        "kind": "slime",
+        "x": 309,
+        "y": 154,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l085-flank-0",
+        "kind": "slime",
+        "x": 75,
+        "y": 145,
+        "radius": 21,
+        "hp": 13
+      },
+      {
+        "id": "l085-flank-1",
+        "kind": "slime",
+        "x": 415,
+        "y": 145,
+        "radius": 21,
+        "hp": 13
+      }
+    ],
+    "walls": [
+      {
+        "id": "l085-stone-0",
+        "x": 217,
+        "y": 300,
+        "width": 56,
+        "height": 28
+      },
+      {
+        "id": "l085-stone-1",
+        "x": 177,
+        "y": 384,
+        "width": 28,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "chapter": 9,
+    "theme": "snow",
+    "name": "环阵余波",
+    "description": "白雪森林中的第6场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 27,
+    "enemies": [
+      {
+        "id": "l086-golem-0",
+        "kind": "golem",
+        "x": 191,
+        "y": 164,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l086-slime-1",
+        "kind": "slime",
+        "x": 145,
+        "y": 244,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l086-slime-2",
+        "kind": "slime",
+        "x": 345,
+        "y": 244,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l086-golem-3",
+        "kind": "golem",
+        "x": 107,
+        "y": 350,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l086-slime-4",
+        "kind": "slime",
+        "x": 383,
+        "y": 350,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l086-slime-5",
+        "kind": "slime",
+        "x": 177,
+        "y": 446,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l086-golem-6",
+        "kind": "golem",
+        "x": 313,
+        "y": 446,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l086-barrel",
+        "kind": "barrel",
+        "x": 245,
+        "y": 362,
+        "radius": 20,
+        "hp": 5
+      },
+      {
+        "id": "l086-flank-0",
+        "kind": "slime",
+        "x": 75,
+        "y": 145,
+        "radius": 21,
+        "hp": 14
+      },
+      {
+        "id": "l086-flank-1",
+        "kind": "slime",
+        "x": 415,
+        "y": 145,
+        "radius": 21,
+        "hp": 14
+      }
+    ],
+    "walls": [
+      {
+        "id": "l086-stone-0",
+        "x": 224,
+        "y": 262,
+        "width": 42,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "chapter": 9,
+    "theme": "snow",
+    "name": "四路攻势",
+    "description": "白雪森林中的第7场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 28,
+    "enemies": [
+      {
+        "id": "l087-slime-0",
+        "kind": "slime",
+        "x": 93,
+        "y": 184,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l087-slime-1",
+        "kind": "slime",
+        "x": 217,
+        "y": 184,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l087-golem-2",
+        "kind": "golem",
+        "x": 273,
+        "y": 184,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l087-slime-3",
+        "kind": "slime",
+        "x": 397,
+        "y": 184,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l087-slime-4",
+        "kind": "slime",
+        "x": 93,
+        "y": 370,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l087-golem-5",
+        "kind": "golem",
+        "x": 217,
+        "y": 370,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l087-slime-6",
+        "kind": "slime",
+        "x": 273,
+        "y": 370,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l087-slime-7",
+        "kind": "slime",
+        "x": 397,
+        "y": 370,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l087-flank-2",
+        "kind": "slime",
+        "x": 245,
+        "y": 126,
+        "radius": 21,
+        "hp": 14
+      },
+      {
+        "id": "l087-flank-3",
+        "kind": "slime",
+        "x": 79,
+        "y": 486,
+        "radius": 21,
+        "hp": 14
+      }
+    ],
+    "walls": [
+      {
+        "id": "l087-stone-0",
+        "x": 133,
+        "y": 274,
+        "width": 44,
+        "height": 32
+      },
+      {
+        "id": "l087-stone-1",
+        "x": 313,
+        "y": 274,
+        "width": 44,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "chapter": 9,
+    "theme": "snow",
+    "name": "九叶阵列",
+    "description": "白雪森林中的第8场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 29,
+    "enemies": [
+      {
+        "id": "l088-slime-0",
+        "kind": "slime",
+        "x": 117,
+        "y": 156,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l088-golem-1",
+        "kind": "golem",
+        "x": 245,
+        "y": 160,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l088-slime-2",
+        "kind": "slime",
+        "x": 373,
+        "y": 156,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l088-slime-3",
+        "kind": "slime",
+        "x": 115,
+        "y": 278,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l088-golem-4",
+        "kind": "golem",
+        "x": 245,
+        "y": 282,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l088-slime-5",
+        "kind": "slime",
+        "x": 375,
+        "y": 278,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l088-slime-6",
+        "kind": "slime",
+        "x": 119,
+        "y": 438,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l088-golem-7",
+        "kind": "golem",
+        "x": 245,
+        "y": 442,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l088-slime-8",
+        "kind": "slime",
+        "x": 371,
+        "y": 438,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l088-flank-3",
+        "kind": "slime",
+        "x": 79,
+        "y": 486,
+        "radius": 21,
+        "hp": 14
+      }
+    ],
+    "walls": [
+      {
+        "id": "l088-stone-0",
+        "x": 179,
+        "y": 340,
+        "width": 26,
+        "height": 68
+      },
+      {
+        "id": "l088-stone-1",
+        "x": 285,
+        "y": 340,
+        "width": 26,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "chapter": 9,
+    "theme": "snow",
+    "name": "斜角包围",
+    "description": "白雪森林中的第9场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 30,
+    "enemies": [
+      {
+        "id": "l089-golem-0",
+        "kind": "golem",
+        "x": 117,
+        "y": 156,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l089-slime-1",
+        "kind": "slime",
+        "x": 245,
+        "y": 168,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l089-slime-2",
+        "kind": "slime",
+        "x": 375,
+        "y": 154,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l089-golem-3",
+        "kind": "golem",
+        "x": 89,
+        "y": 280,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l089-slime-4",
+        "kind": "slime",
+        "x": 227,
+        "y": 290,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l089-slime-5",
+        "kind": "slime",
+        "x": 347,
+        "y": 294,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l089-golem-6",
+        "kind": "golem",
+        "x": 127,
+        "y": 418,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l089-slime-7",
+        "kind": "slime",
+        "x": 271,
+        "y": 430,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l089-slime-8",
+        "kind": "slime",
+        "x": 395,
+        "y": 406,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l089-flank-3",
+        "kind": "slime",
+        "x": 79,
+        "y": 486,
+        "radius": 21,
+        "hp": 15
+      }
+    ],
+    "walls": [
+      {
+        "id": "l089-stone-0",
+        "x": 157,
+        "y": 338,
+        "width": 34,
+        "height": 24
+      },
+      {
+        "id": "l089-stone-1",
+        "x": 289,
+        "y": 220,
+        "width": 38,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "chapter": 9,
+    "theme": "snow",
+    "name": "守护者决战",
+    "description": "白雪森林中的第10场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 10,
+    "advance": 31,
+    "enemies": [
+      {
+        "id": "l090-boss",
+        "kind": "boss",
+        "x": 245,
+        "y": 180,
+        "radius": 42,
+        "hp": 70
+      },
+      {
+        "id": "l090-slime-0",
+        "kind": "slime",
+        "x": 115,
+        "y": 302,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l090-slime-1",
+        "kind": "slime",
+        "x": 375,
+        "y": 302,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l090-golem-2",
+        "kind": "golem",
+        "x": 161,
+        "y": 430,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l090-slime-3",
+        "kind": "slime",
+        "x": 329,
+        "y": 430,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l090-flank-3",
+        "kind": "slime",
+        "x": 79,
+        "y": 486,
+        "radius": 21,
+        "hp": 15
+      },
+      {
+        "id": "l090-flank-4",
+        "kind": "slime",
+        "x": 411,
+        "y": 486,
+        "radius": 21,
+        "hp": 15
+      }
+    ],
+    "walls": [
+      {
+        "id": "l090-stone-0",
+        "x": 57,
+        "y": 242,
+        "width": 24,
+        "height": 102
+      },
+      {
+        "id": "l090-stone-1",
+        "x": 409,
+        "y": 242,
+        "width": 24,
+        "height": 102
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "chapter": 10,
+    "theme": "sanctuary",
+    "name": "分流试射",
+    "description": "古树圣域中的第1场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 23,
+    "enemies": [
+      {
+        "id": "l091-slime-0",
+        "kind": "slime",
+        "x": 339,
+        "y": 358,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l091-golem-1",
+        "kind": "golem",
+        "x": 131,
+        "y": 358,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l091-slime-2",
+        "kind": "slime",
+        "x": 367,
+        "y": 238,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l091-slime-3",
+        "kind": "slime",
+        "x": 103,
+        "y": 238,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l091-golem-4",
+        "kind": "golem",
+        "x": 283,
+        "y": 172,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l091-flank-0",
+        "kind": "slime",
+        "x": 405,
+        "y": 149,
+        "radius": 21,
+        "hp": 13
+      },
+      {
+        "id": "l091-flank-1",
+        "kind": "slime",
+        "x": 65,
+        "y": 149,
+        "radius": 21,
+        "hp": 13
+      }
+    ],
+    "walls": [
+      {
+        "id": "l091-stone-0",
+        "x": 220,
+        "y": 262,
+        "width": 30,
+        "height": 150
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "chapter": 10,
+    "theme": "sanctuary",
+    "name": "元素连锁",
+    "description": "古树圣域中的第2场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 24,
+    "enemies": [
+      {
+        "id": "l092-golem-0",
+        "kind": "golem",
+        "x": 317,
+        "y": 386,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l092-slime-1",
+        "kind": "slime",
+        "x": 193,
+        "y": 386,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l092-slime-2",
+        "kind": "slime",
+        "x": 363,
+        "y": 278,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l092-golem-3",
+        "kind": "golem",
+        "x": 119,
+        "y": 278,
+        "radius": 24,
+        "hp": 15
+      },
+      {
+        "id": "l092-slime-4",
+        "kind": "slime",
+        "x": 301,
+        "y": 176,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l092-slime-5",
+        "kind": "slime",
+        "x": 179,
+        "y": 176,
+        "radius": 22,
+        "hp": 13
+      },
+      {
+        "id": "l092-barrel",
+        "kind": "barrel",
+        "x": 243,
+        "y": 299,
+        "radius": 20,
+        "hp": 5
+      },
+      {
+        "id": "l092-flank-2",
+        "kind": "slime",
+        "x": 235,
+        "y": 130,
+        "radius": 21,
+        "hp": 13
+      },
+      {
+        "id": "l092-flank-3",
+        "kind": "slime",
+        "x": 401,
+        "y": 490,
+        "radius": 21,
+        "hp": 13
+      }
+    ],
+    "walls": [
+      {
+        "id": "l092-stone-0",
+        "x": 430,
+        "y": 332,
+        "width": 28,
+        "height": 98
+      },
+      {
+        "id": "l092-stone-1",
+        "x": 22,
+        "y": 332,
+        "width": 28,
+        "height": 98
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "chapter": 10,
+    "theme": "sanctuary",
+    "name": "双翼夹击",
+    "description": "古树圣域中的第3场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 6,
+    "advance": 25,
+    "enemies": [
+      {
+        "id": "l093-slime-0",
+        "kind": "slime",
+        "x": 363,
+        "y": 406,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l093-slime-1",
+        "kind": "slime",
+        "x": 107,
+        "y": 406,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l093-golem-2",
+        "kind": "golem",
+        "x": 315,
+        "y": 286,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l093-slime-3",
+        "kind": "slime",
+        "x": 155,
+        "y": 286,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l093-slime-4",
+        "kind": "slime",
+        "x": 285,
+        "y": 162,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l093-flank-0",
+        "kind": "slime",
+        "x": 405,
+        "y": 149,
+        "radius": 21,
+        "hp": 14
+      },
+      {
+        "id": "l093-flank-1",
+        "kind": "slime",
+        "x": 65,
+        "y": 149,
+        "radius": 21,
+        "hp": 14
+      }
+    ],
+    "walls": [
+      {
+        "id": "l093-stone-0",
+        "x": 219,
+        "y": 278,
+        "width": 32,
+        "height": 110
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "chapter": 10,
+    "theme": "sanctuary",
+    "name": "石门回响",
+    "description": "古树圣域中的第4场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 26,
+    "enemies": [
+      {
+        "id": "l094-slime-0",
+        "kind": "slime",
+        "x": 363,
+        "y": 442,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l094-golem-1",
+        "kind": "golem",
+        "x": 107,
+        "y": 442,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l094-slime-2",
+        "kind": "slime",
+        "x": 379,
+        "y": 290,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l094-slime-3",
+        "kind": "slime",
+        "x": 91,
+        "y": 290,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l094-golem-4",
+        "kind": "golem",
+        "x": 351,
+        "y": 188,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l094-slime-5",
+        "kind": "slime",
+        "x": 123,
+        "y": 188,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l094-barrel",
+        "kind": "barrel",
+        "x": 235,
+        "y": 258,
+        "radius": 20,
+        "hp": 5
+      },
+      {
+        "id": "l094-flank-0",
+        "kind": "slime",
+        "x": 405,
+        "y": 149,
+        "radius": 21,
+        "hp": 14
+      },
+      {
+        "id": "l094-flank-1",
+        "kind": "slime",
+        "x": 65,
+        "y": 149,
+        "radius": 21,
+        "hp": 14
+      }
+    ],
+    "walls": [
+      {
+        "id": "l094-stone-0",
+        "x": 283,
+        "y": 328,
+        "width": 28,
+        "height": 84
+      },
+      {
+        "id": "l094-stone-1",
+        "x": 159,
+        "y": 328,
+        "width": 28,
+        "height": 84
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "chapter": 10,
+    "theme": "sanctuary",
+    "name": "交错石阵",
+    "description": "古树圣域中的第5场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 27,
+    "enemies": [
+      {
+        "id": "l095-golem-0",
+        "kind": "golem",
+        "x": 369,
+        "y": 442,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l095-slime-1",
+        "kind": "slime",
+        "x": 223,
+        "y": 448,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l095-slime-2",
+        "kind": "slime",
+        "x": 103,
+        "y": 386,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l095-golem-3",
+        "kind": "golem",
+        "x": 355,
+        "y": 286,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l095-slime-4",
+        "kind": "slime",
+        "x": 135,
+        "y": 258,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l095-slime-5",
+        "kind": "slime",
+        "x": 343,
+        "y": 170,
+        "radius": 22,
+        "hp": 14
+      },
+      {
+        "id": "l095-golem-6",
+        "kind": "golem",
+        "x": 171,
+        "y": 158,
+        "radius": 24,
+        "hp": 16
+      },
+      {
+        "id": "l095-flank-0",
+        "kind": "slime",
+        "x": 405,
+        "y": 149,
+        "radius": 21,
+        "hp": 14
+      },
+      {
+        "id": "l095-flank-1",
+        "kind": "slime",
+        "x": 65,
+        "y": 149,
+        "radius": 21,
+        "hp": 14
+      }
+    ],
+    "walls": [
+      {
+        "id": "l095-stone-0",
+        "x": 207,
+        "y": 304,
+        "width": 56,
+        "height": 28
+      },
+      {
+        "id": "l095-stone-1",
+        "x": 275,
+        "y": 388,
+        "width": 28,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "chapter": 10,
+    "theme": "sanctuary",
+    "name": "环阵余波",
+    "description": "古树圣域中的第6场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 28,
+    "enemies": [
+      {
+        "id": "l096-slime-0",
+        "kind": "slime",
+        "x": 289,
+        "y": 168,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l096-slime-1",
+        "kind": "slime",
+        "x": 335,
+        "y": 248,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l096-golem-2",
+        "kind": "golem",
+        "x": 135,
+        "y": 248,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l096-slime-3",
+        "kind": "slime",
+        "x": 373,
+        "y": 354,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l096-slime-4",
+        "kind": "slime",
+        "x": 97,
+        "y": 354,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l096-golem-5",
+        "kind": "golem",
+        "x": 303,
+        "y": 450,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l096-slime-6",
+        "kind": "slime",
+        "x": 167,
+        "y": 450,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l096-barrel",
+        "kind": "barrel",
+        "x": 235,
+        "y": 366,
+        "radius": 20,
+        "hp": 5
+      },
+      {
+        "id": "l096-flank-0",
+        "kind": "slime",
+        "x": 405,
+        "y": 149,
+        "radius": 21,
+        "hp": 15
+      },
+      {
+        "id": "l096-flank-1",
+        "kind": "slime",
+        "x": 65,
+        "y": 149,
+        "radius": 21,
+        "hp": 15
+      }
+    ],
+    "walls": [
+      {
+        "id": "l096-stone-0",
+        "x": 214,
+        "y": 266,
+        "width": 42,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "chapter": 10,
+    "theme": "sanctuary",
+    "name": "四路攻势",
+    "description": "古树圣域中的第7场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 7,
+    "advance": 29,
+    "enemies": [
+      {
+        "id": "l097-slime-0",
+        "kind": "slime",
+        "x": 387,
+        "y": 188,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l097-golem-1",
+        "kind": "golem",
+        "x": 263,
+        "y": 188,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l097-slime-2",
+        "kind": "slime",
+        "x": 207,
+        "y": 188,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l097-slime-3",
+        "kind": "slime",
+        "x": 83,
+        "y": 188,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l097-golem-4",
+        "kind": "golem",
+        "x": 387,
+        "y": 374,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l097-slime-5",
+        "kind": "slime",
+        "x": 263,
+        "y": 374,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l097-slime-6",
+        "kind": "slime",
+        "x": 207,
+        "y": 374,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l097-golem-7",
+        "kind": "golem",
+        "x": 83,
+        "y": 374,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l097-flank-2",
+        "kind": "slime",
+        "x": 235,
+        "y": 130,
+        "radius": 21,
+        "hp": 15
+      },
+      {
+        "id": "l097-flank-3",
+        "kind": "slime",
+        "x": 401,
+        "y": 490,
+        "radius": 21,
+        "hp": 15
+      }
+    ],
+    "walls": [
+      {
+        "id": "l097-stone-0",
+        "x": 303,
+        "y": 278,
+        "width": 44,
+        "height": 32
+      },
+      {
+        "id": "l097-stone-1",
+        "x": 123,
+        "y": 278,
+        "width": 44,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "chapter": 10,
+    "theme": "sanctuary",
+    "name": "九叶阵列",
+    "description": "古树圣域中的第8场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 8,
+    "advance": 30,
+    "enemies": [
+      {
+        "id": "l098-golem-0",
+        "kind": "golem",
+        "x": 363,
+        "y": 160,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l098-slime-1",
+        "kind": "slime",
+        "x": 235,
+        "y": 164,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l098-slime-2",
+        "kind": "slime",
+        "x": 107,
+        "y": 160,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l098-golem-3",
+        "kind": "golem",
+        "x": 365,
+        "y": 282,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l098-slime-4",
+        "kind": "slime",
+        "x": 235,
+        "y": 286,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l098-slime-5",
+        "kind": "slime",
+        "x": 105,
+        "y": 282,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l098-golem-6",
+        "kind": "golem",
+        "x": 361,
+        "y": 442,
+        "radius": 24,
+        "hp": 17
+      },
+      {
+        "id": "l098-slime-7",
+        "kind": "slime",
+        "x": 235,
+        "y": 446,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l098-slime-8",
+        "kind": "slime",
+        "x": 109,
+        "y": 442,
+        "radius": 22,
+        "hp": 15
+      },
+      {
+        "id": "l098-flank-3",
+        "kind": "slime",
+        "x": 401,
+        "y": 490,
+        "radius": 21,
+        "hp": 15
+      }
+    ],
+    "walls": [
+      {
+        "id": "l098-stone-0",
+        "x": 275,
+        "y": 344,
+        "width": 26,
+        "height": 68
+      },
+      {
+        "id": "l098-stone-1",
+        "x": 169,
+        "y": 344,
+        "width": 26,
+        "height": 68
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "chapter": 10,
+    "theme": "sanctuary",
+    "name": "斜角包围",
+    "description": "古树圣域中的第9场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 8,
+    "advance": 31,
+    "enemies": [
+      {
+        "id": "l099-slime-0",
+        "kind": "slime",
+        "x": 363,
+        "y": 160,
+        "radius": 22,
+        "hp": 16
+      },
+      {
+        "id": "l099-slime-1",
+        "kind": "slime",
+        "x": 235,
+        "y": 172,
+        "radius": 22,
+        "hp": 16
+      },
+      {
+        "id": "l099-golem-2",
+        "kind": "golem",
+        "x": 105,
+        "y": 158,
+        "radius": 24,
+        "hp": 18
+      },
+      {
+        "id": "l099-slime-3",
+        "kind": "slime",
+        "x": 391,
+        "y": 284,
+        "radius": 22,
+        "hp": 16
+      },
+      {
+        "id": "l099-slime-4",
+        "kind": "slime",
+        "x": 253,
+        "y": 294,
+        "radius": 22,
+        "hp": 16
+      },
+      {
+        "id": "l099-golem-5",
+        "kind": "golem",
+        "x": 133,
+        "y": 298,
+        "radius": 24,
+        "hp": 18
+      },
+      {
+        "id": "l099-slime-6",
+        "kind": "slime",
+        "x": 353,
+        "y": 422,
+        "radius": 22,
+        "hp": 16
+      },
+      {
+        "id": "l099-slime-7",
+        "kind": "slime",
+        "x": 209,
+        "y": 434,
+        "radius": 22,
+        "hp": 16
+      },
+      {
+        "id": "l099-golem-8",
+        "kind": "golem",
+        "x": 85,
+        "y": 410,
+        "radius": 24,
+        "hp": 18
+      },
+      {
+        "id": "l099-flank-3",
+        "kind": "slime",
+        "x": 401,
+        "y": 490,
+        "radius": 21,
+        "hp": 16
+      }
+    ],
+    "walls": [
+      {
+        "id": "l099-stone-0",
+        "x": 289,
+        "y": 342,
+        "width": 34,
+        "height": 24
+      },
+      {
+        "id": "l099-stone-1",
+        "x": 153,
+        "y": 224,
+        "width": 38,
+        "height": 30
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "chapter": 10,
+    "theme": "sanctuary",
+    "name": "守护者决战",
+    "description": "古树圣域中的第10场挑战。",
+    "hint": "观察石堆两侧的反弹路线；冰封后衔接火焰或雷电。",
+    "parShots": 10,
+    "advance": 32,
+    "enemies": [
+      {
+        "id": "l100-boss",
+        "kind": "boss",
+        "x": 235,
+        "y": 184,
+        "radius": 42,
+        "hp": 74
+      },
+      {
+        "id": "l100-slime-0",
+        "kind": "slime",
+        "x": 365,
+        "y": 306,
+        "radius": 22,
+        "hp": 16
+      },
+      {
+        "id": "l100-golem-1",
+        "kind": "golem",
+        "x": 105,
+        "y": 306,
+        "radius": 24,
+        "hp": 18
+      },
+      {
+        "id": "l100-slime-2",
+        "kind": "slime",
+        "x": 319,
+        "y": 434,
+        "radius": 22,
+        "hp": 16
+      },
+      {
+        "id": "l100-slime-3",
+        "kind": "slime",
+        "x": 151,
+        "y": 434,
+        "radius": 22,
+        "hp": 16
+      },
+      {
+        "id": "l100-flank-3",
+        "kind": "slime",
+        "x": 401,
+        "y": 490,
+        "radius": 21,
+        "hp": 16
+      },
+      {
+        "id": "l100-flank-4",
+        "kind": "slime",
+        "x": 69,
+        "y": 490,
+        "radius": 21,
+        "hp": 16
+      }
+    ],
+    "walls": [
+      {
+        "id": "l100-stone-0",
+        "x": 399,
+        "y": 246,
+        "width": 24,
+        "height": 102
+      },
+      {
+        "id": "l100-stone-1",
+        "x": 47,
+        "y": 246,
+        "width": 24,
+        "height": 102
+      }
+    ]
+  }
+]

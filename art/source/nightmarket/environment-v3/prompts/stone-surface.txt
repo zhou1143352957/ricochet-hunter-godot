@@ -1,0 +1,10 @@
+Use case: stylized-concept
+Asset type: opaque, reusable base-color surface texture for real bevelled stone geometry in Blender.
+
+Input images: Image 1 is the approved open-battle-v4.png and provides the cool blue-gray stone palette and mature hand-painted finish. Image 2 is the approved slot-machine-v1.png and provides the care and restraint of the painted material treatment. Supply both as actual image inputs. Extract only the stone color family and painterly surface handling; exclude their scene composition, objects, text, bronze-red palette, lighting, and shadows.
+
+Primary request: create one continuous, generic blue-gray stone surface, filling the entire 1024x1024 square. Use a low-saturation mid-tone blue-gray base with very subtle irregular mineral color variation, fine stone grain, and soft hand-painted mottling. Keep local contrast low and the detail quiet at gameplay size. Distribute the variation evenly, with no dominant stain, obvious repeated symbol, bright white flecks, or dense noisy speckling. Opposite edges should join seamlessly for repeated UV use.
+
+Material contract: this image is flat, unlit albedo only. Keep color and brightness uniform in direction across the canvas. Physical slabs, irregular stone outlines, bevels, thickness, seams, and joints are authored separately as Blender geometry. Normal, roughness, ambient occlusion, and runtime lighting are separate material inputs. Surface variation expresses mineral color, without suggesting directional relief or pre-painted illumination.
+
+Output: one full-bleed square surface texture with no border, transparency, perspective, horizon, camera angle, or surrounding background. No discrete stones, paving layout, tilemap, grid, cracks, grout, slab edges, objects, architecture, scene fragments, cast shadows, contact shadows, occlusion darkening, highlights, light gradients, rim lighting, glow, vignette, text, labels, logos, or watermark.

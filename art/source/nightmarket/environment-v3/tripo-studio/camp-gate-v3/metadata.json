@@ -1,0 +1,118 @@
+{
+  "asset": "camp-gate-v3",
+  "source_image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/camp-gate-v3.png",
+  "site": "https://studio.tripo3d.com",
+  "visible_model": "v3.1 – 最高质量",
+  "model_version": null,
+  "studio_route_id": "55e24768-46b2-4bb0-98be-b952ef3a588f",
+  "task_id": null,
+  "task_url": "https://studio.tripo3d.com/workspace/generate/55e24768-46b2-4bb0-98be-b952ef3a588f",
+  "generation_status": "completed",
+  "generation_progress_observed": 77,
+  "completion_observed": true,
+  "completion_observed_at_utc": "2026-11-27T15:03:22Z",
+  "cost_credits_displayed": 55,
+  "balance_before": 300,
+  "balance_after_submission": 245,
+  "cost_credits_observed_from_balance": 55,
+  "settings_observed": {
+    "ultra_geometry": true,
+    "geometry_enhancement": true,
+    "texture_generation": true,
+    "texture_quality": "4K",
+    "pbr": true,
+    "delight_enabled": null,
+    "delight_requested": true,
+    "topology": "triangles",
+    "face_limit": 2000000,
+    "part_generation": false,
+    "texture_8k": false
+  },
+  "geometry_observed": {
+    "topology": "Triangle",
+    "faces": 1922344,
+    "vertices": 1023996
+  },
+  "export_status": "blocked_subscription_required",
+  "export_settings_observed": {
+    "filename": "nightmarket-camp-gate-v3",
+    "format": "GLB",
+    "texture_resolution": "4k",
+    "bottom_center_pivot": false
+  },
+  "export_blocking_message": "升级解锁多格式导出，3D 资产即导即用",
+  "balance_after_export_attempt": 245,
+  "export_reviewed_at_utc": "2026-11-27T15:24:23Z",
+  "export_attempts_observed": [
+    {
+      "format": "GLB",
+      "texture_resolution": "4k",
+      "result": "blocked_subscription_required"
+    },
+    {
+      "format": "GLB",
+      "texture_resolution": "512",
+      "result": "blocked_subscription_required"
+    },
+    {
+      "format": "OBJ",
+      "texture_resolution": "512",
+      "result": "blocked_subscription_required"
+    }
+  ],
+  "export_formats_observed": ["USD", "FBX", "OBJ", "STL", "GLB", "3MF"],
+  "original_model_download_entry_observed": false,
+  "bridge_observed": {
+    "software": "Blender",
+    "version": "v1.1.0",
+    "enabled": false,
+    "installation_url": "https://assets.cdn.tripo3d.com/fe-tripo-studio/plugins/blender-bridge/Tripo3d_Blender_Bridge-latest.zip",
+    "help_url": "https://studio.tripo3d.com/help.html#api",
+    "subscription_rights_label": "无限批量导出 · DCC Bridge",
+    "official_help_subscription_text": "如果您需要更高的每月积分额度、更快的生成效率、更多并发任务、私有模型、商业用途、批量生成、DCC Bridge 或高级生产工具包等能力，可以根据实际使用量和生产需求选择适合的付费套餐。具体套餐权益请以订阅/定价页面实时展示为准。",
+    "free_transfer_confirmed": null,
+    "transfer_tested": false,
+    "plugin_installed_during_review": false
+  },
+  "subscription_prices_observed_cny": {
+    "annual": {
+      "professional": {
+        "first_year": 810,
+        "displayed_monthly_equivalent": 67.5,
+        "renewal_year": null
+      },
+      "ultimate": {
+        "first_year": 2928,
+        "displayed_monthly_equivalent": 244,
+        "renewal_year": 4392
+      }
+    },
+    "monthly": {
+      "professional": {
+        "first_week": 33.75,
+        "monthly_after_first_week": 135,
+        "auto_renewal": true
+      },
+      "ultimate": {
+        "first_week": 152.5,
+        "monthly_after_first_week": 610,
+        "auto_renewal": true
+      }
+    }
+  },
+  "review_screenshots": [
+    "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/review/tripo-studio-camp-gate-v3-front.png",
+    "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/review/tripo-studio-camp-gate-v3-front-crop.png"
+  ],
+  "generated_local_files": [],
+  "notes": [
+    "The Studio route identifier is observable; the backend task identifier and dated model version are not exposed in the native UI.",
+    "Completion was observed through the finished model, mesh statistics, and available export dialog. No final progress percentage was displayed; the last observed percentage remains 77.",
+    "Exporting GLB at 4k opened a subscription offer instead of downloading a file. No subscription or recharge was purchased, and no additional generation was submitted.",
+    "The only GLB found in Downloads predates this task by one month and is not attributed to this asset. No local generated file was recorded.",
+    "The normal UI also blocks GLB and OBJ exports at 512 texture resolution. The export format list exposes no separate original-model download entry.",
+    "The official Blender Bridge installation entry is visible. DCC Bridge is listed as a paid-plan benefit, and its documented transfer flow uses the export panel. The plugin was not installed or enabled, so a free transfer was not confirmed.",
+    "The review PNGs are screenshots of the actual Studio 3D preview captured with CUA. The crop is derived from the preserved full screenshot.",
+    "The existing task page remains open with GLB and 4k export settings. Shop and lantern generation was not submitted. The remaining 245 credits were preserved."
+  ]
+}

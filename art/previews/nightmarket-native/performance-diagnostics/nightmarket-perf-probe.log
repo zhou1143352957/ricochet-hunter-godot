@@ -1,0 +1,10 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M4
+
+{"actors":64,"cpu_mean_us":{"advance_us":5.51666666666667,"events_us":0.625,"present_us":555.291666666667,"rules_us":16.2333333333333,"ui_us":43.8833333333333},"draw_calls":171.0,"fps":41.0,"primitives":67468.0,"stage":"animated","wall_mean_ms":24.5559666666667}
+{"actors":64,"cpu_mean_us":{"advance_us":5.65833333333333,"events_us":0.608333333333333,"present_us":551.816666666667,"rules_us":0.125,"ui_us":43.9833333333333},"draw_calls":171.0,"fps":40.0,"primitives":67468.0,"stage":"static_pose","wall_mean_ms":24.1004083333333}
+{"actors":64,"cpu_mean_us":{"advance_us":72.525,"events_us":1.075,"present_us":0.0833333333333333,"rules_us":0.191666666666667,"ui_us":115.525},"draw_calls":171.0,"fps":60.0,"primitives":67468.0,"stage":"no_present","wall_mean_ms":16.666525}
+{"actors":64,"cpu_mean_us":{"advance_us":11.4083333333333,"events_us":0.891666666666667,"present_us":959.591666666667,"rules_us":31.2416666666667,"ui_us":92.8333333333333},"draw_calls":107.0,"fps":60.0,"primitives":4852.0,"stage":"hidden_actor_meshes","wall_mean_ms":16.6626166666667}
+{"actors":64,"cpu_mean_us":{"advance_us":5.68333333333333,"events_us":0.5,"present_us":548.9,"rules_us":15.6166666666667,"ui_us":43.5083333333333},"draw_calls":106.0,"fps":43.0,"primitives":65916.0,"stage":"hidden_ground_overlay","wall_mean_ms":23.6689333333333}
+{"actors":64,"cpu_mean_us":{"advance_us":5.425,"events_us":0.491666666666667,"present_us":556.166666666667,"rules_us":15.925,"ui_us":0.075},"draw_calls":171.0,"fps":40.0,"primitives":67468.0,"stage":"no_ui_present","wall_mean_ms":25.160275}
+{"actors":56,"cpu_mean_us":{"advance_us":23.5416666666667,"events_us":4.18333333333333,"present_us":542.083333333333,"rules_us":1427.125,"ui_us":43.05},"draw_calls":240.0,"fps":38.0,"primitives":68210.0,"stage":"live_rules","wall_mean_ms":26.147525}

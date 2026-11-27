@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="416" viewBox="0 0 105 100" preserveAspectRatio="none">
+<rect width="105" height="100" fill="#cbd2b7"/>
+<path d="M-6 12 Q22 9 47 12 L99 11 Q110 14 110 22 L109 29 Q81 30 58 29 L-6 30 Z" fill="#d1d6ba"/>
+<path d="M-4 31 L47 32 Q51 34 51 39 L50 67 Q48 71 42 71 L-4 70 Z" fill="#c2cdb4"/>
+<path d="M57 32 L109 31 V69 L59 71 Q54 69 54 64 L54 39 Q54 34 57 32 Z" fill="#d1d6ba"/>
+<path d="M-4 75 Q22 73 50 75 L109 74 V109 H-4 Z" fill="#cbd2b7"/>
+<g fill="none" stroke="#87967c" stroke-width="1.05" opacity=".74" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-6 30 Q18 29 46 31 Q76 30 111 29" fill="none"/>
+<path d="M53 36 Q51 51 52 66" fill="none"/>
+<path d="M-5 72 Q24 73 43 72 L51 74 Q79 71 111 72" fill="none"/>
+</g>
+<path d="M-4 33 Q15 30 37 33" fill="none" stroke="#e8e9cb" stroke-width="1.15" stroke-linecap="round" opacity=".48"/>
+<path d="M61 35 Q78 31 99 34" fill="none" stroke="#e9eace" stroke-width="1.10" stroke-linecap="round" opacity=".48"/>
+<path d="M3 78 Q33 75 58 78" fill="none" stroke="#e8e9cb" stroke-width="1.05" stroke-linecap="round" opacity=".42"/>
+<path d="M6 45 Q18 37 35 43 Q40 50 33 54 Q18 57 6 55 Z" fill="#e5e8ca" opacity=".17"/>
+<path d="M62 48 Q78 39 99 45 L105 56 Q82 55 65 60 Z" fill="#9db098" opacity=".16"/>
+<path d="M12 88 Q30 79 46 86 Q53 90 48 94 Q32 96 14 96 Z" fill="#e4e7c9" opacity=".15"/>
+<path d="M-4 68 Q5 66 10 70 L14 72 Q7 76-4 75 Z" fill="#789164" opacity=".67"/>
+<path d="M99 69 Q105 65 110 68 V78 Q105 75 97 75 Z" fill="#789164" opacity=".64"/>
+<path d="M73 57 L77 61 L76 66" fill="none" stroke="#789079" stroke-width=".66" stroke-linecap="round" opacity=".32"/>
+<path d="M0 0 H105 V10 H0 Z" fill="#cbd2b7"/>
+</svg>

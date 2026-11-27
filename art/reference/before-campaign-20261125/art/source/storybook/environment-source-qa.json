@@ -1,0 +1,59 @@
+{
+  "arena": {
+    "dimensions": [
+      480,
+      800
+    ],
+    "viewBox": "0 0 480 800",
+    "paths": 260,
+    "alpha_bounds": [
+      0,
+      0,
+      480,
+      800
+    ]
+  },
+  "canopy": {
+    "dimensions": [
+      480,
+      800
+    ],
+    "viewBox": "0 0 480 800",
+    "paths": 155,
+    "alpha_bounds": [
+      0,
+      0,
+      480,
+      738
+    ],
+    "combat_interior_alpha_bounds": null
+  },
+  "sprig": {
+    "dimensions": [
+      48,
+      64
+    ],
+    "viewBox": "0 0 48 64",
+    "paths": 13,
+    "alpha_bounds": [
+      2,
+      28,
+      43,
+      62
+    ]
+  },
+  "drifting_leaf": {
+    "dimensions": [
+      24,
+      16
+    ],
+    "viewBox": "0 0 24 16",
+    "paths": 3,
+    "alpha_bounds": [
+      1,
+      1,
+      23,
+      13
+    ]
+  }
+}

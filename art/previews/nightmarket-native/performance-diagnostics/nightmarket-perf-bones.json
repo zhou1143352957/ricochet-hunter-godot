@@ -1,0 +1,107 @@
+[
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 81.1666666666667,
+			"events_us": 1.03333333333333,
+			"present_us": 0.208333333333333,
+			"rules_us": 0.2,
+			"ui_us": 109.283333333333
+		},
+		"draw_calls": 171.0,
+		"fps": 60.0,
+		"primitives": 67468.0,
+		"stage": "baseline_no_present",
+		"wall_mean_ms": 16.6659083333333
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 37.225,
+			"events_us": 1.18333333333333,
+			"present_us": 156.983333333333,
+			"rules_us": 0.175,
+			"ui_us": 101.075
+		},
+		"draw_calls": 171.0,
+		"fps": 60.0,
+		"primitives": 67468.0,
+		"stage": "skeleton_static",
+		"wall_mean_ms": 16.6657833333333
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 32.4333333333333,
+			"events_us": 1.08333333333333,
+			"present_us": 136.408333333333,
+			"rules_us": 32.2916666666667,
+			"ui_us": 89.15
+		},
+		"draw_calls": 171.0,
+		"fps": 60.0,
+		"primitives": 67468.0,
+		"stage": "skeleton_animated",
+		"wall_mean_ms": 16.6653916666667
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 24.2083333333333,
+			"events_us": 0.616666666666667,
+			"present_us": 359.891666666667,
+			"rules_us": 0.166666666666667,
+			"ui_us": 50.8583333333333
+		},
+		"draw_calls": 171.0,
+		"fps": 41.0,
+		"primitives": 67468.0,
+		"stage": "rotations_static",
+		"wall_mean_ms": 24.8053
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 23.0416666666667,
+			"events_us": 0.691666666666667,
+			"present_us": 372.5,
+			"rules_us": 17.65,
+			"ui_us": 49.8583333333333
+		},
+		"draw_calls": 171.0,
+		"fps": 40.0,
+		"primitives": 67468.0,
+		"stage": "rotations_animated",
+		"wall_mean_ms": 24.68105
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 23.0083333333333,
+			"events_us": 0.541666666666667,
+			"present_us": 133.5,
+			"rules_us": 0.175,
+			"ui_us": 46.5666666666667
+		},
+		"draw_calls": 171.0,
+		"fps": 43.0,
+		"primitives": 67468.0,
+		"stage": "one_rotation_static",
+		"wall_mean_ms": 23.5604833333333
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 22.8083333333333,
+			"events_us": 0.566666666666667,
+			"present_us": 133.55,
+			"rules_us": 16.175,
+			"ui_us": 46.3666666666667
+		},
+		"draw_calls": 171.0,
+		"fps": 42.0,
+		"primitives": 67468.0,
+		"stage": "one_rotation_animated",
+		"wall_mean_ms": 23.4434166666667
+	}
+]

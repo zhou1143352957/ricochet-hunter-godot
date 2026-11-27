@@ -1,0 +1,107 @@
+[
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 78.0583333333333,
+			"events_us": 1.30833333333333,
+			"present_us": 0.175,
+			"rules_us": 0.258333333333333,
+			"ui_us": 114.333333333333
+		},
+		"draw_calls": 171.0,
+		"fps": 60.0,
+		"primitives": 67468.0,
+		"stage": "baseline_no_present",
+		"wall_mean_ms": 16.665725
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 68.0583333333333,
+			"events_us": 1.19166666666667,
+			"present_us": 107.675,
+			"rules_us": 0.225,
+			"ui_us": 95.2666666666667
+		},
+		"draw_calls": 171.0,
+		"fps": 60.0,
+		"primitives": 67468.0,
+		"stage": "uniform_only",
+		"wall_mean_ms": 16.673875
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 76.325,
+			"events_us": 1.31666666666667,
+			"present_us": 99.125,
+			"rules_us": 0.3,
+			"ui_us": 113.191666666667
+		},
+		"draw_calls": 171.0,
+		"fps": 60.0,
+		"primitives": 67468.0,
+		"stage": "alpha_only",
+		"wall_mean_ms": 16.6674
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 13.7083333333333,
+			"events_us": 1.25,
+			"present_us": 181.633333333333,
+			"rules_us": 0.175,
+			"ui_us": 105.491666666667
+		},
+		"draw_calls": 171.0,
+		"fps": 60.0,
+		"primitives": 67468.0,
+		"stage": "placement_only",
+		"wall_mean_ms": 16.66595
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 16.925,
+			"events_us": 0.566666666666667,
+			"present_us": 405.158333333333,
+			"rules_us": 0.125,
+			"ui_us": 46.4583333333333
+		},
+		"draw_calls": 171.0,
+		"fps": 42.0,
+		"primitives": 67468.0,
+		"stage": "bone_pose_static",
+		"wall_mean_ms": 24.3429
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 17.2666666666667,
+			"events_us": 0.616666666666667,
+			"present_us": 438.958333333333,
+			"rules_us": 16.175,
+			"ui_us": 47.0666666666667
+		},
+		"draw_calls": 171.0,
+		"fps": 40.0,
+		"primitives": 67468.0,
+		"stage": "bone_pose_animated",
+		"wall_mean_ms": 24.727475
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 73.45,
+			"events_us": 1.40833333333333,
+			"present_us": 119.158333333333,
+			"rules_us": 38.9166666666667,
+			"ui_us": 106.3
+		},
+		"draw_calls": 171.0,
+		"fps": 60.0,
+		"primitives": 67468.0,
+		"stage": "uniform_flash",
+		"wall_mean_ms": 16.664825
+	}
+]

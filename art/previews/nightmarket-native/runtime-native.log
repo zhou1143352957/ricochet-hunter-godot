@@ -1,0 +1,15 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward Mobile - Using Device #0: Apple - Apple M4 (Apple9)
+
+CASE runtime: real reel, drag, stash, keyboard and spell inputs
+CASE runtime: normal wave movement and fighting
+CASE runtime: pause, menu input isolation and restart
+CASE runtime: six-wave normal-input autoplay
+PROGRESS runtime: wave=1 time=6.07 enemies=4 allies=5 camp=100.0
+PROGRESS runtime: wave=2 time=32.08 enemies=6 allies=10 camp=100.0
+PROGRESS runtime: wave=3 time=60.07 enemies=24 allies=14 camp=100.0
+PROGRESS runtime: wave=4 time=90.07 enemies=32 allies=20 camp=100.0
+PROGRESS runtime: wave=5 time=122.03 enemies=38 allies=27 camp=100.0
+PROGRESS runtime: wave=6 time=156.05 enemies=40 allies=31 camp=100.0
+RESULT runtime: status=won time=177.87 kills=171 camp=100.0 min_camp=100.0 peak_enemies=40 peak_allies=35 fallen_allies=7 spells={ "ice": 3, "lightning": 1, "blast": 4, "heal": 2, "barrier": 5, "repel": 3 }
+PASS runtime: 348 checks; native_capture=true; stress=true

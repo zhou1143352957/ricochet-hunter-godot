@@ -1,0 +1,58 @@
+{
+  "source": "native Godot production render",
+  "contact": {
+    "output": "art/previews/campaign-native-contact.png",
+    "chapters": 10,
+    "resolution": [
+      1200,
+      888
+    ],
+    "bytes": 1000380
+  },
+  "flights": [
+    {
+      "element": "fire",
+      "output": "art/previews/campaign-fire-native.gif",
+      "frames": 16,
+      "duration_ms": 950,
+      "resolution": [
+        480,
+        800
+      ],
+      "bytes": 1795572,
+      "maximum_distinct_body_frames": 12,
+      "observed_reflection": true,
+      "loop": "repeated capture excerpt"
+    },
+    {
+      "element": "ice",
+      "output": "art/previews/campaign-ice-native.gif",
+      "frames": 16,
+      "duration_ms": 1060,
+      "resolution": [
+        480,
+        800
+      ],
+      "bytes": 1792313,
+      "maximum_distinct_body_frames": 11,
+      "observed_reflection": true,
+      "loop": "repeated capture excerpt"
+    },
+    {
+      "element": "storm",
+      "output": "art/previews/campaign-storm-native.gif",
+      "frames": 16,
+      "duration_ms": 1090,
+      "resolution": [
+        480,
+        800
+      ],
+      "bytes": 1812734,
+      "maximum_distinct_body_frames": 10,
+      "observed_reflection": true,
+      "loop": "repeated capture excerpt"
+    }
+  ],
+  "palette_colors": 256,
+  "dither": "none"
+}

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128"
+ viewBox="0 0 128 128" data-anchor="64 64"
+ data-codeart="woodland-sprout" data-facing="front-three-quarter">
+ <defs>
+  <style>.c-outline{fill:#354f49;}.c-deep{fill:#395e55;}.c-jade{fill:#5c9276;}.c-sage{fill:#90b58e;}.c-mint{fill:#c3d7ae;}.c-paper{fill:#f2e9cc;}.c-cream{fill:#fff4d7;}.c-stone{fill:#bbc3a6;}.c-stone-shadow{fill:#879d8f;}.c-teal{fill:#668f99;}.c-teal-shade{fill:#426d79;}.c-amber{fill:#e9b66d;}.c-terracotta{fill:#c97853;}.c-rust{fill:#925445;}.c-leaf-light{fill:#b8cf8c;}.c-leaf-dark{fill:#4b8064;}.c-wood-light{fill:#f2d293;}.c-wood{fill:#cb965d;}.c-wood-shadow{fill:#a56e4d;}.c-stone-light{fill:#d9d9bd;}.c-stone-deep{fill:#63867e;}.c-eye{fill:#2e4843;}</style>
+  <linearGradient id="jade-wash" x1="0" y1="0" x2="0.86" y2="1">
+   <stop stop-color="#afca90"/><stop offset="0.55" stop-color="#90b58e"/>
+   <stop offset="1" stop-color="#65977c"/>
+  </linearGradient>
+  <linearGradient id="stone-wash" x1="0" y1="0" x2="0.85" y2="1">
+   <stop stop-color="#d9d9bd"/><stop offset="0.56" stop-color="#bbc3a6"/>
+   <stop offset="1" stop-color="#879d8f"/>
+  </linearGradient>
+  <linearGradient id="blue-stone" x1="0" y1="0" x2="0.82" y2="1">
+   <stop stop-color="#a9c2b1"/><stop offset="0.51" stop-color="#84aaa1"/>
+   <stop offset="1" stop-color="#63867e"/>
+  </linearGradient>
+  <linearGradient id="honey-wood" x1="0" y1="0" x2="1" y2="0.65">
+   <stop stop-color="#e9b66d"/><stop offset="0.45" stop-color="#cb965d"/>
+   <stop offset="1" stop-color="#a56e4d"/>
+  </linearGradient>
+ </defs>
+ <g stroke="#354f49" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+ 
+    <path class="c-leaf-dark" d="M30 53 C16 52 9 41 11 29 C24 28 37 36 43 48 L40 55Z"/>
+    <path class="c-jade" d="M87 53 C99 40 107 32 116 29 C120 42 111 53 99 57Z"/>
+    <path class="c-mint" d="M14 33 C24 33 32 41 35 46 C24 44 17 39 14 33Z" stroke="none"/>
+    <path d="M17 36 Q27 40 36 50 M109 36 Q102 43 94 50" fill="none" stroke="#395e55" stroke-width="1.4"/>
+    <path class="c-leaf-dark" d="M60 40 C60 29 58 22 52 17 L56 14 C64 20 68 29 67 40Z"/>
+    <path class="c-sage" d="M55 25 C45 25 34 20 33 10 C44 8 54 13 57 22Z"/>
+    <path class="c-leaf-light" d="M60 26 C59 15 69 8 83 10 C82 19 74 27 63 30Z"/>
+    <path d="M39 14 Q47 16 54 22 M76 14 Q67 17 63 25" fill="none" stroke="#5c9276" stroke-width="1.5"/>
+    <path d="M33 43 C43 32 67 31 83 36 C100 40 106 55 107 67
+     C115 78 110 89 103 96 C104 106 84 111 64 108
+     C44 113 23 109 19 99 C12 89 19 82 19 72 C20 58 23 51 33 43Z"
+     fill="url(#jade-wash)"/>
+    <path class="c-jade" d="M21 83 C33 93 46 93 61 91 C79 96 98 89 109 82
+     C106 101 95 107 73 107 C58 109 36 110 24 101Z" stroke="none"/>
+    <path class="c-mint" d="M30 50 C39 38 58 37 68 40 C55 43 43 49 39 59
+     C35 64 28 64 26 60 C25 57 27 53 30 50Z" stroke="none"/>
+    <path class="c-leaf-light" d="M54 95 C61 98 77 98 86 95 C82 103 63 104 54 100Z" stroke="none"/>
+    <path class="c-sage" d="M23 84 C14 82 11 89 16 94 C19 98 28 97 34 92Z"/>
+    <path class="c-jade" d="M102 85 C113 80 117 88 112 94 C109 97 101 95 96 93Z"/>
+    <path d="M19 88 L27 92 M108 88 L102 92" fill="none" stroke="#395e55" stroke-width="1.4"/>
+    <path class="c-leaf-dark" d="M33 105 C32 108 31 112 36 114 C43 116 49 114 50 108
+     M79 107 C80 112 87 115 94 112 C97 110 96 106 94 104"/>
+    <path d="M36 58 Q41 53 48 58 M80 56 Q86 52 92 57" fill="none" stroke="#4b8064" stroke-width="2.0"/>
+    <path d="M37 70 Q44 76 50 70 M78 70 Q85 76 91 70"
+         fill="none" stroke-width="2.7"/>
+    <path class="c-cream" d="M30 79 Q36 76 38 79 Q37 84 31 83Z M91 79 Q97 76 100 80 Q97 84 92 83Z" stroke="none"/>
+    <path d="M53 84 Q64 92 76 83" fill="none" stroke-width="2.2"/>
+    <path class="c-cream" d="M55 87 L56 91 Q60 92 61 88 M70 87 L71 90 Q74 89 74 85" stroke-width="1"/>
+    <path d="M60 77 Q64 74 67 77" fill="none" stroke="#5c9276" stroke-width="1.2"/>
+    <path class="c-leaf-light" d="M73 42 C77 43 79 46 78 48 C74 48 72 46 73 42Z
+     M80 48 Q85 49 85 53 Q81 54 80 48Z" stroke="none"/>
+    
+ </g>
+</svg>

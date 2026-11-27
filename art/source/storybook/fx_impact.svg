@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-codeart="storybook-element-impact" data-anchor="64 64"><defs><radialGradient id="impact-halo"><stop stop-color="#ffda94" stop-opacity="0.43"/><stop offset="0.56" stop-color="#ffda94" stop-opacity="0.18"/><stop offset="1" stop-color="#f6cb8e" stop-opacity="0"/></radialGradient></defs><g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="64" cy="64" r="48" fill="url(#impact-halo)"/>
+<path d="M61 16 L70 42 L84 27 L81 48 L109 39 L89 60 L114 68 L86 74 L103 96 L79 86 L75 115 L62 89 L45 105 L48 83 L20 93 L40 72 L14 62 L43 54 L26 31 L51 42Z" fill="#edbc77" fill-opacity="0.52"/>
+<path d="M63 27 L68 49 L82 37 L77 56 L100 48 L83 63 L103 69 L79 72 L94 89 L75 81 L72 103 L63 82 L49 93 L53 76 L31 81 L47 67 L27 62 L50 56 L38 41 L56 51Z" fill="#ffdfa0" fill-opacity="0.91"/>
+<path d="M64 42 L69 58 L84 54 L74 65 L85 75 L68 73 L63 89 L58 72 L42 77 L52 64 L42 54 L59 57Z" fill="#fff9e4"/>
+<path d="M29 19 L35 28 M98 20 L93 30 M108 103 L99 96 M20 107 L31 99 M12 40 L23 44 M105 13 L101 20" fill="none" stroke="#ffd58b" stroke-width="2.1"/>
+<path d="M44 17 Q54 11 64 13 M110 51 Q117 61 112 71 M81 111 Q67 119 57 113 M15 73 Q11 62 17 54" fill="none" stroke="#f2c48c" stroke-width="1.4" stroke-opacity="0.58"/>
+</g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" data-codeart="storybook-element-fire" data-anchor="48 48"><defs><radialGradient id="fire-halo"><stop stop-color="#ffc974" stop-opacity="0.43"/><stop offset="0.56" stop-color="#ffc974" stop-opacity="0.18"/><stop offset="1" stop-color="#e68a4f" stop-opacity="0"/></radialGradient></defs><g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="48" cy="52" r="40" fill="url(#fire-halo)"/>
+<path d="M48 8 C50 24 62 27 65 39 C73 33 76 24 77 21 C88 44 88 67 75 81 C63 94 38 92 22 79 C9 67 12 51 23 35 C23 47 29 49 33 44 C39 33 35 22 48 8Z" fill="#db743f" stroke="#995538" stroke-width="2.2"/>
+<path d="M47 21 C52 37 61 37 57 49 C67 45 72 40 75 35 C80 52 79 69 66 79 C54 88 32 82 25 70 C20 60 29 51 35 44 C33 59 43 64 47 53 C53 41 42 36 47 21Z" fill="#f2ad50"/>
+<path d="M48 40 C57 55 61 52 64 62 C69 57 71 54 72 51 C75 66 66 78 54 82 C38 85 30 71 38 60 C40 72 45 69 48 59 C51 53 48 48 48 40Z" fill="#ffdc84"/>
+<path d="M49 55 C54 62 61 65 57 73 C52 80 42 77 42 70 C43 67 47 62 49 55Z" fill="#fff7dc"/>
+<path d="M23 55 C18 62 20 71 28 77 M72 64 Q70 74 64 77" fill="none" stroke="#ffd488" stroke-width="2.2"/>
+<path d="M16 25 Q18 31 14 34 Q10 31 16 25Z M84 68 Q88 73 84 77 Q80 74 84 68Z" fill="#eaa151"/>
+<path d="M18 80 L14 85 M79 15 L83 10" fill="none" stroke="#f2bc66" stroke-width="2.4"/>
+</g></svg>

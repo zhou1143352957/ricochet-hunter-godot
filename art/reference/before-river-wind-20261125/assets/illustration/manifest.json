@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "art_source": "code",
+  "disclosure": "code-drawn, no image model",
+  "viewport": [
+    480,
+    800
+  ],
+  "raster_scale": 3,
+  "background": "res://assets/illustration/arena.png",
+  "foreground": "res://assets/illustration/canopy.png",
+  "characters": {
+    "hunter": {
+      "canvas": [
+        160,
+        192
+      ],
+      "pivot": [
+        80,
+        108
+      ],
+      "display_scale": 0.55,
+      "feet": [
+        80,
+        174
+      ],
+      "frames": {
+        "idle": "res://assets/illustration/hero_idle.png",
+        "draw_half": "res://assets/illustration/hero_draw_half.png",
+        "draw": "res://assets/illustration/hero_draw.png",
+        "release": "res://assets/illustration/hero_release.png"
+      }
+    },
+    "slime": {
+      "canvas": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "frames": {
+        "idle": "res://assets/illustration/slime.png",
+        "blink": "res://assets/illustration/slime_blink.png"
+      }
+    },
+    "golem": {
+      "canvas": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "frames": {
+        "idle": "res://assets/illustration/golem.png",
+        "blink": "res://assets/illustration/golem_blink.png"
+      }
+    },
+    "boss": {
+      "canvas": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "frames": {
+        "idle": "res://assets/illustration/boss.png",
+        "blink": "res://assets/illustration/boss_blink.png"
+      }
+    },
+    "barrel": {
+      "canvas": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "frames": {
+        "idle": "res://assets/illustration/barrel.png"
+      }
+    }
+  },
+  "wall": {
+    "path": "res://assets/illustration/pillar.png",
+    "canvas": [
+      64,
+      128
+    ],
+    "raster_scale": 1
+  },
+  "sprig": {
+    "path": "res://assets/illustration/sprig.png",
+    "pivot": [
+      24,
+      58
+    ]
+  },
+  "leaf": {
+    "path": "res://assets/illustration/drifting_leaf.png",
+    "pivot": [
+      12,
+      8
+    ]
+  },
+  "sprigs": [
+    [
+      15,
+      287,
+      0.52
+    ],
+    [
+      465,
+      344,
+      0.52
+    ],
+    [
+      12,
+      536,
+      0.55
+    ],
+    [
+      469,
+      607,
+      0.55
+    ],
+    [
+      30,
+      708,
+      0.7
+    ],
+    [
+      447,
+      704,
+      0.7
+    ]
+  ],
+  "assets": [
+    {
+      "name": "arena",
+      "source": "art/source/storybook/arena.svg",
+      "runtime": "assets/illustration/arena.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 3,
+      "bytes": 290243,
+      "alpha_bbox": [
+        0,
+        0,
+        1440,
+        2400
+      ]
+    },
+    {
+      "name": "canopy",
+      "source": "art/source/storybook/canopy.svg",
+      "runtime": "assets/illustration/canopy.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 3,
+      "bytes": 156409,
+      "alpha_bbox": [
+        0,
+        0,
+        1440,
+        2211
+      ]
+    },
+    {
+      "name": "sprig",
+      "source": "art/source/storybook/sprig.svg",
+      "runtime": "assets/illustration/sprig.png",
+      "canvas": [
+        48,
+        64
+      ],
+      "raster_scale": 3,
+      "bytes": 8533,
+      "alpha_bbox": [
+        6,
+        85,
+        127,
+        185
+      ]
+    },
+    {
+      "name": "drifting_leaf",
+      "source": "art/source/storybook/drifting_leaf.svg",
+      "runtime": "assets/illustration/drifting_leaf.png",
+      "canvas": [
+        24,
+        16
+      ],
+      "raster_scale": 3,
+      "bytes": 1748,
+      "alpha_bbox": [
+        5,
+        5,
+        67,
+        38
+      ]
+    },
+    {
+      "name": "hero_idle",
+      "source": "art/source/storybook/hero_idle.svg",
+      "runtime": "assets/illustration/hero_idle.png",
+      "canvas": [
+        160,
+        192
+      ],
+      "raster_scale": 3,
+      "bytes": 54476,
+      "alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ]
+    },
+    {
+      "name": "hero_draw_half",
+      "source": "art/source/storybook/hero_draw_half.svg",
+      "runtime": "assets/illustration/hero_draw_half.png",
+      "canvas": [
+        160,
+        192
+      ],
+      "raster_scale": 3,
+      "bytes": 57469,
+      "alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ]
+    },
+    {
+      "name": "hero_draw",
+      "source": "art/source/storybook/hero_draw.svg",
+      "runtime": "assets/illustration/hero_draw.png",
+      "canvas": [
+        160,
+        192
+      ],
+      "raster_scale": 3,
+      "bytes": 59320,
+      "alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ]
+    },
+    {
+      "name": "hero_release",
+      "source": "art/source/storybook/hero_release.svg",
+      "runtime": "assets/illustration/hero_release.png",
+      "canvas": [
+        160,
+        192
+      ],
+      "raster_scale": 3,
+      "bytes": 56842,
+      "alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ]
+    },
+    {
+      "name": "slime",
+      "source": "art/source/storybook/slime.svg",
+      "runtime": "assets/illustration/slime.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "bytes": 37754,
+      "alpha_bbox": [
+        28,
+        24,
+        355,
+        349
+      ]
+    },
+    {
+      "name": "slime_blink",
+      "source": "art/source/storybook/slime_blink.svg",
+      "runtime": "assets/illustration/slime_blink.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "bytes": 36646,
+      "alpha_bbox": [
+        28,
+        24,
+        355,
+        349
+      ]
+    },
+    {
+      "name": "golem",
+      "source": "art/source/storybook/golem.svg",
+      "runtime": "assets/illustration/golem.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "bytes": 36492,
+      "alpha_bbox": [
+        44,
+        22,
+        340,
+        343
+      ]
+    },
+    {
+      "name": "golem_blink",
+      "source": "art/source/storybook/golem_blink.svg",
+      "runtime": "assets/illustration/golem_blink.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "bytes": 35847,
+      "alpha_bbox": [
+        44,
+        22,
+        340,
+        343
+      ]
+    },
+    {
+      "name": "boss",
+      "source": "art/source/storybook/boss.svg",
+      "runtime": "assets/illustration/boss.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "bytes": 47627,
+      "alpha_bbox": [
+        24,
+        21,
+        364,
+        354
+      ]
+    },
+    {
+      "name": "boss_blink",
+      "source": "art/source/storybook/boss_blink.svg",
+      "runtime": "assets/illustration/boss_blink.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "bytes": 46510,
+      "alpha_bbox": [
+        24,
+        21,
+        364,
+        354
+      ]
+    },
+    {
+      "name": "barrel",
+      "source": "art/source/storybook/barrel.svg",
+      "runtime": "assets/illustration/barrel.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "bytes": 33008,
+      "alpha_bbox": [
+        56,
+        19,
+        328,
+        345
+      ]
+    },
+    {
+      "name": "pillar",
+      "source": "art/source/storybook/pillar.svg",
+      "runtime": "assets/illustration/pillar.png",
+      "canvas": [
+        64,
+        128
+      ],
+      "raster_scale": 1,
+      "bytes": 6112,
+      "alpha_bbox": [
+        0,
+        0,
+        64,
+        128
+      ]
+    },
+    {
+      "name": "fx_fire",
+      "source": "art/source/storybook/fx_fire.svg",
+      "runtime": "assets/illustration/fx_fire.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "raster_scale": 3,
+      "bytes": 12018,
+      "alpha_bbox": [
+        44,
+        26,
+        261,
+        271
+      ]
+    },
+    {
+      "name": "fx_ice",
+      "source": "art/source/storybook/fx_ice.svg",
+      "runtime": "assets/illustration/fx_ice.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "raster_scale": 3,
+      "bytes": 7750,
+      "alpha_bbox": [
+        56,
+        17,
+        232,
+        271
+      ]
+    },
+    {
+      "name": "fx_storm",
+      "source": "art/source/storybook/fx_storm.svg",
+      "runtime": "assets/illustration/fx_storm.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "raster_scale": 3,
+      "bytes": 9687,
+      "alpha_bbox": [
+        24,
+        14,
+        276,
+        277
+      ]
+    },
+    {
+      "name": "fx_spark",
+      "source": "art/source/storybook/fx_spark.svg",
+      "runtime": "assets/illustration/fx_spark.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "raster_scale": 3,
+      "bytes": 6266,
+      "alpha_bbox": [
+        21,
+        24,
+        267,
+        264
+      ]
+    }
+  ]
+}

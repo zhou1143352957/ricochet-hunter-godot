@@ -1,0 +1,923 @@
+{
+  "status": "authored",
+  "bounds": {
+    "left": 22,
+    "right": 458,
+    "top": 96,
+    "danger_y": 644
+  },
+  "themes": [
+    "forest",
+    "bamboo",
+    "meadow",
+    "ruins",
+    "autumn",
+    "canyon",
+    "marsh",
+    "cavern",
+    "snow",
+    "sanctuary"
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "theme": "forest",
+      "monster_count": 5,
+      "total_hp": 24,
+      "advance": 14,
+      "wall_count": 1,
+      "par_shots": 3
+    },
+    {
+      "id": 2,
+      "theme": "forest",
+      "monster_count": 6,
+      "total_hp": 28,
+      "advance": 15,
+      "wall_count": 2,
+      "par_shots": 3
+    },
+    {
+      "id": 3,
+      "theme": "forest",
+      "monster_count": 5,
+      "total_hp": 27,
+      "advance": 16,
+      "wall_count": 1,
+      "par_shots": 3
+    },
+    {
+      "id": 4,
+      "theme": "forest",
+      "monster_count": 6,
+      "total_hp": 34,
+      "advance": 17,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 5,
+      "theme": "forest",
+      "monster_count": 7,
+      "total_hp": 41,
+      "advance": 18,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 6,
+      "theme": "forest",
+      "monster_count": 7,
+      "total_hp": 46,
+      "advance": 19,
+      "wall_count": 1,
+      "par_shots": 4
+    },
+    {
+      "id": 7,
+      "theme": "forest",
+      "monster_count": 8,
+      "total_hp": 54,
+      "advance": 20,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 8,
+      "theme": "forest",
+      "monster_count": 9,
+      "total_hp": 60,
+      "advance": 21,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 9,
+      "theme": "forest",
+      "monster_count": 9,
+      "total_hp": 69,
+      "advance": 22,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 10,
+      "theme": "forest",
+      "monster_count": 5,
+      "total_hp": 68,
+      "advance": 23,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 11,
+      "theme": "bamboo",
+      "monster_count": 5,
+      "total_hp": 29,
+      "advance": 15,
+      "wall_count": 1,
+      "par_shots": 3
+    },
+    {
+      "id": 12,
+      "theme": "bamboo",
+      "monster_count": 6,
+      "total_hp": 34,
+      "advance": 16,
+      "wall_count": 2,
+      "par_shots": 3
+    },
+    {
+      "id": 13,
+      "theme": "bamboo",
+      "monster_count": 5,
+      "total_hp": 34,
+      "advance": 17,
+      "wall_count": 1,
+      "par_shots": 3
+    },
+    {
+      "id": 14,
+      "theme": "bamboo",
+      "monster_count": 6,
+      "total_hp": 40,
+      "advance": 18,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 15,
+      "theme": "bamboo",
+      "monster_count": 7,
+      "total_hp": 46,
+      "advance": 19,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 16,
+      "theme": "bamboo",
+      "monster_count": 7,
+      "total_hp": 53,
+      "advance": 20,
+      "wall_count": 1,
+      "par_shots": 4
+    },
+    {
+      "id": 17,
+      "theme": "bamboo",
+      "monster_count": 8,
+      "total_hp": 62,
+      "advance": 21,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 18,
+      "theme": "bamboo",
+      "monster_count": 9,
+      "total_hp": 69,
+      "advance": 22,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 19,
+      "theme": "bamboo",
+      "monster_count": 9,
+      "total_hp": 78,
+      "advance": 23,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 20,
+      "theme": "bamboo",
+      "monster_count": 5,
+      "total_hp": 78,
+      "advance": 24,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 21,
+      "theme": "meadow",
+      "monster_count": 5,
+      "total_hp": 32,
+      "advance": 16,
+      "wall_count": 1,
+      "par_shots": 3
+    },
+    {
+      "id": 22,
+      "theme": "meadow",
+      "monster_count": 6,
+      "total_hp": 40,
+      "advance": 17,
+      "wall_count": 2,
+      "par_shots": 3
+    },
+    {
+      "id": 23,
+      "theme": "meadow",
+      "monster_count": 5,
+      "total_hp": 39,
+      "advance": 18,
+      "wall_count": 1,
+      "par_shots": 3
+    },
+    {
+      "id": 24,
+      "theme": "meadow",
+      "monster_count": 6,
+      "total_hp": 46,
+      "advance": 19,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 25,
+      "theme": "meadow",
+      "monster_count": 7,
+      "total_hp": 53,
+      "advance": 20,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 26,
+      "theme": "meadow",
+      "monster_count": 7,
+      "total_hp": 62,
+      "advance": 21,
+      "wall_count": 1,
+      "par_shots": 4
+    },
+    {
+      "id": 27,
+      "theme": "meadow",
+      "monster_count": 8,
+      "total_hp": 68,
+      "advance": 22,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 28,
+      "theme": "meadow",
+      "monster_count": 9,
+      "total_hp": 78,
+      "advance": 23,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 29,
+      "theme": "meadow",
+      "monster_count": 9,
+      "total_hp": 87,
+      "advance": 24,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 30,
+      "theme": "meadow",
+      "monster_count": 5,
+      "total_hp": 84,
+      "advance": 25,
+      "wall_count": 2,
+      "par_shots": 7
+    },
+    {
+      "id": 31,
+      "theme": "ruins",
+      "monster_count": 6,
+      "total_hp": 46,
+      "advance": 17,
+      "wall_count": 1,
+      "par_shots": 4
+    },
+    {
+      "id": 32,
+      "theme": "ruins",
+      "monster_count": 7,
+      "total_hp": 53,
+      "advance": 18,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 33,
+      "theme": "ruins",
+      "monster_count": 6,
+      "total_hp": 50,
+      "advance": 19,
+      "wall_count": 1,
+      "par_shots": 4
+    },
+    {
+      "id": 34,
+      "theme": "ruins",
+      "monster_count": 7,
+      "total_hp": 60,
+      "advance": 20,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 35,
+      "theme": "ruins",
+      "monster_count": 8,
+      "total_hp": 70,
+      "advance": 21,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 36,
+      "theme": "ruins",
+      "monster_count": 8,
+      "total_hp": 76,
+      "advance": 22,
+      "wall_count": 1,
+      "par_shots": 5
+    },
+    {
+      "id": 37,
+      "theme": "ruins",
+      "monster_count": 9,
+      "total_hp": 87,
+      "advance": 23,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 38,
+      "theme": "ruins",
+      "monster_count": 10,
+      "total_hp": 96,
+      "advance": 24,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 39,
+      "theme": "ruins",
+      "monster_count": 10,
+      "total_hp": 106,
+      "advance": 25,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 40,
+      "theme": "ruins",
+      "monster_count": 6,
+      "total_hp": 102,
+      "advance": 26,
+      "wall_count": 2,
+      "par_shots": 7
+    },
+    {
+      "id": 41,
+      "theme": "autumn",
+      "monster_count": 6,
+      "total_hp": 52,
+      "advance": 18,
+      "wall_count": 1,
+      "par_shots": 4
+    },
+    {
+      "id": 42,
+      "theme": "autumn",
+      "monster_count": 7,
+      "total_hp": 60,
+      "advance": 19,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 43,
+      "theme": "autumn",
+      "monster_count": 6,
+      "total_hp": 58,
+      "advance": 20,
+      "wall_count": 1,
+      "par_shots": 4
+    },
+    {
+      "id": 44,
+      "theme": "autumn",
+      "monster_count": 7,
+      "total_hp": 67,
+      "advance": 21,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 45,
+      "theme": "autumn",
+      "monster_count": 8,
+      "total_hp": 76,
+      "advance": 22,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 46,
+      "theme": "autumn",
+      "monster_count": 8,
+      "total_hp": 84,
+      "advance": 23,
+      "wall_count": 1,
+      "par_shots": 5
+    },
+    {
+      "id": 47,
+      "theme": "autumn",
+      "monster_count": 9,
+      "total_hp": 96,
+      "advance": 24,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 48,
+      "theme": "autumn",
+      "monster_count": 10,
+      "total_hp": 106,
+      "advance": 25,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 49,
+      "theme": "autumn",
+      "monster_count": 10,
+      "total_hp": 116,
+      "advance": 26,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 50,
+      "theme": "autumn",
+      "monster_count": 6,
+      "total_hp": 113,
+      "advance": 27,
+      "wall_count": 2,
+      "par_shots": 8
+    },
+    {
+      "id": 51,
+      "theme": "canyon",
+      "monster_count": 6,
+      "total_hp": 56,
+      "advance": 19,
+      "wall_count": 1,
+      "par_shots": 4
+    },
+    {
+      "id": 52,
+      "theme": "canyon",
+      "monster_count": 7,
+      "total_hp": 67,
+      "advance": 20,
+      "wall_count": 2,
+      "par_shots": 4
+    },
+    {
+      "id": 53,
+      "theme": "canyon",
+      "monster_count": 6,
+      "total_hp": 64,
+      "advance": 21,
+      "wall_count": 1,
+      "par_shots": 4
+    },
+    {
+      "id": 54,
+      "theme": "canyon",
+      "monster_count": 7,
+      "total_hp": 74,
+      "advance": 22,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 55,
+      "theme": "canyon",
+      "monster_count": 8,
+      "total_hp": 84,
+      "advance": 23,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 56,
+      "theme": "canyon",
+      "monster_count": 8,
+      "total_hp": 94,
+      "advance": 24,
+      "wall_count": 1,
+      "par_shots": 5
+    },
+    {
+      "id": 57,
+      "theme": "canyon",
+      "monster_count": 9,
+      "total_hp": 103,
+      "advance": 25,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 58,
+      "theme": "canyon",
+      "monster_count": 10,
+      "total_hp": 116,
+      "advance": 26,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 59,
+      "theme": "canyon",
+      "monster_count": 10,
+      "total_hp": 126,
+      "advance": 27,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 60,
+      "theme": "canyon",
+      "monster_count": 6,
+      "total_hp": 120,
+      "advance": 28,
+      "wall_count": 2,
+      "par_shots": 8
+    },
+    {
+      "id": 61,
+      "theme": "marsh",
+      "monster_count": 7,
+      "total_hp": 74,
+      "advance": 20,
+      "wall_count": 1,
+      "par_shots": 5
+    },
+    {
+      "id": 62,
+      "theme": "marsh",
+      "monster_count": 8,
+      "total_hp": 84,
+      "advance": 21,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 63,
+      "theme": "marsh",
+      "monster_count": 7,
+      "total_hp": 79,
+      "advance": 22,
+      "wall_count": 1,
+      "par_shots": 5
+    },
+    {
+      "id": 64,
+      "theme": "marsh",
+      "monster_count": 8,
+      "total_hp": 92,
+      "advance": 23,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 65,
+      "theme": "marsh",
+      "monster_count": 9,
+      "total_hp": 105,
+      "advance": 24,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 66,
+      "theme": "marsh",
+      "monster_count": 9,
+      "total_hp": 112,
+      "advance": 25,
+      "wall_count": 1,
+      "par_shots": 6
+    },
+    {
+      "id": 67,
+      "theme": "marsh",
+      "monster_count": 10,
+      "total_hp": 126,
+      "advance": 26,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 68,
+      "theme": "marsh",
+      "monster_count": 10,
+      "total_hp": 126,
+      "advance": 27,
+      "wall_count": 2,
+      "par_shots": 7
+    },
+    {
+      "id": 69,
+      "theme": "marsh",
+      "monster_count": 10,
+      "total_hp": 136,
+      "advance": 28,
+      "wall_count": 2,
+      "par_shots": 7
+    },
+    {
+      "id": 70,
+      "theme": "marsh",
+      "monster_count": 7,
+      "total_hp": 142,
+      "advance": 29,
+      "wall_count": 2,
+      "par_shots": 9
+    },
+    {
+      "id": 71,
+      "theme": "cavern",
+      "monster_count": 7,
+      "total_hp": 81,
+      "advance": 21,
+      "wall_count": 1,
+      "par_shots": 5
+    },
+    {
+      "id": 72,
+      "theme": "cavern",
+      "monster_count": 8,
+      "total_hp": 92,
+      "advance": 22,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 73,
+      "theme": "cavern",
+      "monster_count": 7,
+      "total_hp": 88,
+      "advance": 23,
+      "wall_count": 1,
+      "par_shots": 5
+    },
+    {
+      "id": 74,
+      "theme": "cavern",
+      "monster_count": 8,
+      "total_hp": 100,
+      "advance": 24,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 75,
+      "theme": "cavern",
+      "monster_count": 9,
+      "total_hp": 112,
+      "advance": 25,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 76,
+      "theme": "cavern",
+      "monster_count": 9,
+      "total_hp": 121,
+      "advance": 26,
+      "wall_count": 1,
+      "par_shots": 6
+    },
+    {
+      "id": 77,
+      "theme": "cavern",
+      "monster_count": 10,
+      "total_hp": 136,
+      "advance": 27,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 78,
+      "theme": "cavern",
+      "monster_count": 10,
+      "total_hp": 136,
+      "advance": 28,
+      "wall_count": 2,
+      "par_shots": 7
+    },
+    {
+      "id": 79,
+      "theme": "cavern",
+      "monster_count": 10,
+      "total_hp": 146,
+      "advance": 29,
+      "wall_count": 2,
+      "par_shots": 7
+    },
+    {
+      "id": 80,
+      "theme": "cavern",
+      "monster_count": 7,
+      "total_hp": 154,
+      "advance": 30,
+      "wall_count": 2,
+      "par_shots": 9
+    },
+    {
+      "id": 81,
+      "theme": "snow",
+      "monster_count": 7,
+      "total_hp": 86,
+      "advance": 22,
+      "wall_count": 1,
+      "par_shots": 5
+    },
+    {
+      "id": 82,
+      "theme": "snow",
+      "monster_count": 8,
+      "total_hp": 100,
+      "advance": 23,
+      "wall_count": 2,
+      "par_shots": 5
+    },
+    {
+      "id": 83,
+      "theme": "snow",
+      "monster_count": 7,
+      "total_hp": 95,
+      "advance": 24,
+      "wall_count": 1,
+      "par_shots": 5
+    },
+    {
+      "id": 84,
+      "theme": "snow",
+      "monster_count": 8,
+      "total_hp": 108,
+      "advance": 25,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 85,
+      "theme": "snow",
+      "monster_count": 9,
+      "total_hp": 121,
+      "advance": 26,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 86,
+      "theme": "snow",
+      "monster_count": 9,
+      "total_hp": 132,
+      "advance": 27,
+      "wall_count": 1,
+      "par_shots": 6
+    },
+    {
+      "id": 87,
+      "theme": "snow",
+      "monster_count": 10,
+      "total_hp": 144,
+      "advance": 28,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 88,
+      "theme": "snow",
+      "monster_count": 10,
+      "total_hp": 146,
+      "advance": 29,
+      "wall_count": 2,
+      "par_shots": 7
+    },
+    {
+      "id": 89,
+      "theme": "snow",
+      "monster_count": 10,
+      "total_hp": 156,
+      "advance": 30,
+      "wall_count": 2,
+      "par_shots": 7
+    },
+    {
+      "id": 90,
+      "theme": "snow",
+      "monster_count": 7,
+      "total_hp": 162,
+      "advance": 31,
+      "wall_count": 2,
+      "par_shots": 10
+    },
+    {
+      "id": 91,
+      "theme": "sanctuary",
+      "monster_count": 7,
+      "total_hp": 95,
+      "advance": 23,
+      "wall_count": 1,
+      "par_shots": 6
+    },
+    {
+      "id": 92,
+      "theme": "sanctuary",
+      "monster_count": 8,
+      "total_hp": 108,
+      "advance": 24,
+      "wall_count": 2,
+      "par_shots": 6
+    },
+    {
+      "id": 93,
+      "theme": "sanctuary",
+      "monster_count": 7,
+      "total_hp": 100,
+      "advance": 25,
+      "wall_count": 1,
+      "par_shots": 6
+    },
+    {
+      "id": 94,
+      "theme": "sanctuary",
+      "monster_count": 8,
+      "total_hp": 116,
+      "advance": 26,
+      "wall_count": 2,
+      "par_shots": 7
+    },
+    {
+      "id": 95,
+      "theme": "sanctuary",
+      "monster_count": 9,
+      "total_hp": 132,
+      "advance": 27,
+      "wall_count": 2,
+      "par_shots": 7
+    },
+    {
+      "id": 96,
+      "theme": "sanctuary",
+      "monster_count": 9,
+      "total_hp": 139,
+      "advance": 28,
+      "wall_count": 1,
+      "par_shots": 7
+    },
+    {
+      "id": 97,
+      "theme": "sanctuary",
+      "monster_count": 10,
+      "total_hp": 156,
+      "advance": 29,
+      "wall_count": 2,
+      "par_shots": 7
+    },
+    {
+      "id": 98,
+      "theme": "sanctuary",
+      "monster_count": 10,
+      "total_hp": 156,
+      "advance": 30,
+      "wall_count": 2,
+      "par_shots": 8
+    },
+    {
+      "id": 99,
+      "theme": "sanctuary",
+      "monster_count": 10,
+      "total_hp": 166,
+      "advance": 31,
+      "wall_count": 2,
+      "par_shots": 8
+    },
+    {
+      "id": 100,
+      "theme": "sanctuary",
+      "monster_count": 7,
+      "total_hp": 172,
+      "advance": 32,
+      "wall_count": 2,
+      "par_shots": 10
+    }
+  ]
+}

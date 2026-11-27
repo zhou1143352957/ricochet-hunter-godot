@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "name": "反弹清场",
+    "description": "借两侧墙壁反弹，绕开石柱清除全部怪物。",
+    "hint": "中央石柱会挡住直射；试着瞄准两侧墙壁。",
+    "parShots": 5,
+    "advance": 24,
+    "enemies": [
+      {
+        "id": "l01-slime-left",
+        "kind": "slime",
+        "x": 140,
+        "y": 350,
+        "radius": 25,
+        "hp": 6
+      },
+      {
+        "id": "l01-slime-right",
+        "kind": "slime",
+        "x": 340,
+        "y": 350,
+        "radius": 25,
+        "hp": 6
+      },
+      {
+        "id": "l01-golem-left",
+        "kind": "golem",
+        "x": 112,
+        "y": 250,
+        "radius": 27,
+        "hp": 8
+      },
+      {
+        "id": "l01-golem-right",
+        "kind": "golem",
+        "x": 368,
+        "y": 250,
+        "radius": 27,
+        "hp": 8
+      },
+      {
+        "id": "l01-slime-top",
+        "kind": "slime",
+        "x": 194,
+        "y": 205,
+        "radius": 25,
+        "hp": 10
+      }
+    ],
+    "walls": [
+      {
+        "id": "l01-center-pillar",
+        "x": 224,
+        "y": 276,
+        "width": 32,
+        "height": 170
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "元素连锁",
+    "description": "冰冻敌群，再用雷电触发碎冰与连锁伤害。",
+    "hint": "冰接雷能触发碎冰；木桶爆炸可以削弱附近敌群。",
+    "parShots": 6,
+    "advance": 20,
+    "enemies": [
+      {
+        "id": "l02-slime-lower-left",
+        "kind": "slime",
+        "x": 150,
+        "y": 400,
+        "radius": 25,
+        "hp": 12
+      },
+      {
+        "id": "l02-slime-lower-right",
+        "kind": "slime",
+        "x": 274,
+        "y": 400,
+        "radius": 25,
+        "hp": 12
+      },
+      {
+        "id": "l02-golem-middle-left",
+        "kind": "golem",
+        "x": 112,
+        "y": 300,
+        "radius": 27,
+        "hp": 14
+      },
+      {
+        "id": "l02-golem-middle-right",
+        "kind": "golem",
+        "x": 352,
+        "y": 300,
+        "radius": 27,
+        "hp": 14
+      },
+      {
+        "id": "l02-slime-upper-left",
+        "kind": "slime",
+        "x": 174,
+        "y": 220,
+        "radius": 25,
+        "hp": 12
+      },
+      {
+        "id": "l02-slime-upper-right",
+        "kind": "slime",
+        "x": 290,
+        "y": 220,
+        "radius": 25,
+        "hp": 12
+      },
+      {
+        "id": "l02-barrel",
+        "kind": "barrel",
+        "x": 230,
+        "y": 330,
+        "radius": 23,
+        "hp": 3
+      }
+    ],
+    "walls": [
+      {
+        "id": "l02-left-pillar",
+        "x": 36,
+        "y": 352,
+        "width": 28,
+        "height": 112
+      },
+      {
+        "id": "l02-right-pillar",
+        "x": 416,
+        "y": 352,
+        "width": 28,
+        "height": 112
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "岩王决战",
+    "description": "冰冻打断岩王蓄力，在反击到来前清理援兵。",
+    "hint": "岩王半血后反击更快；用冰暂停蓄力，再接火或雷。",
+    "parShots": 8,
+    "advance": 18,
+    "enemies": [
+      {
+        "id": "l03-boss",
+        "kind": "boss",
+        "x": 240,
+        "y": 228,
+        "radius": 46,
+        "hp": 54
+      },
+      {
+        "id": "l03-golem-upper-left",
+        "kind": "golem",
+        "x": 150,
+        "y": 312,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l03-golem-upper-right",
+        "kind": "golem",
+        "x": 330,
+        "y": 312,
+        "radius": 24,
+        "hp": 8
+      },
+      {
+        "id": "l03-slime-lower-left",
+        "kind": "slime",
+        "x": 150,
+        "y": 424,
+        "radius": 25,
+        "hp": 8
+      },
+      {
+        "id": "l03-slime-lower-right",
+        "kind": "slime",
+        "x": 330,
+        "y": 424,
+        "radius": 25,
+        "hp": 8
+      }
+    ],
+    "walls": []
+  }
+]

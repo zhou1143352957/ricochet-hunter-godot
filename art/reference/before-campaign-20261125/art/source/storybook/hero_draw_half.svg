@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="192" viewBox="0 0 160 192" data-anchor="80 108" data-muzzle="80 108" data-facing="front" data-codeart="storybook-hero" stroke-linecap="round" stroke-linejoin="round">
+<title>Forest slingshot adventurer: draw_half</title>
+<desc>Authored vector pose. Shared root 80,108; planted soles at 174. No image model.</desc>
+<style>.c-outline{fill:#354f49;}
+.c-deep{fill:#395e55;}
+.c-cream{fill:#fff4d7;}
+.c-paper{fill:#f2e9cc;}
+.c-skin{fill:#f2cba0;}
+.c-skinShade{fill:#dba77f;}
+.c-blush{fill:#dfab88;}
+.c-teal{fill:#668f99;}
+.c-tealLight{fill:#8bb0b1;}
+.c-tealShade{fill:#426d79;}
+.c-tealDeep{fill:#365764;}
+.c-amber{fill:#e9b66d;}
+.c-amberLight{fill:#f4d092;}
+.c-terracotta{fill:#c97853;}
+.c-rust{fill:#925445;}
+.c-leather{fill:#ae7957;}
+.c-leatherShade{fill:#79523f;}
+.c-leatherLight{fill:#cf9a6b;}
+.c-hair{fill:#765345;}
+.c-hairLight{fill:#a27351;}
+.c-jade{fill:#5c9276;}
+.c-mint{fill:#c3d7ae;}</style>
+<g id="planted-legs">
+<path class="c-tealDeep" d="M58 133 Q65 131 77 137 L77 159 Q73 165 61 161 L55 153Z" stroke="#354f49" stroke-width="2.4"/>
+<path class="c-tealShade" d="M81 134 Q90 131 102 137 L103 158 Q98 165 88 161 L84 153Z" stroke="#354f49" stroke-width="2.4"/>
+<path class="c-tealLight" d="M57 146 Q67 151 76 147 L77 155 Q66 159 59 155Z"/>
+<path class="c-teal" d="M85 147 Q95 151 102 147 L103 155 Q96 159 87 156Z"/>
+<path fill="none" stroke="#8bb0b1" stroke-width="1.9" d="M65 142 L65 148 M93 141 L94 149"/>
+<path class="c-leatherShade" d="M58 155 Q65 158 76 156 L78 166 Q78 172 71 174 L53 173 Q47 171 51 167Z" stroke="#354f49" stroke-width="2.7"/>
+<path class="c-leather" d="M54 162 Q63 165 75 163 L75 168 Q63 170 52 168Z"/>
+<path fill="none" stroke="#e9b66d" stroke-width="1.6" d="M52 170 Q63 172 76 169"/>
+<path class="c-leather" d="M87 156 Q93 159 103 155 L107 165 Q119 168 114 173 L92 174 Q85 172 85 166Z" stroke="#354f49" stroke-width="2.7"/>
+<path class="c-leatherLight" d="M88 158 Q95 162 103 159 L105 166 L92 167Z"/>
+<path fill="none" stroke="#f4d092" stroke-width="1.6" d="M89 170 Q102 171 114 171"/>
+<path fill="none" stroke="#f2e9cc" stroke-width="1.5" d="M64 159 L67 165 M93 160 L96 166"/>
+</g>
+<g id="upper-body" data-pivot="80 140">
+<g id="cape" data-pivot="79 91">
+<path class="c-rust" d="M58 86 Q43 93 39 116 Q36 132 29 140 Q48 144 64 134 L84 103Z" stroke="#354f49" stroke-width="2.6"/>
+<path class="c-terracotta" d="M56 92 Q47 102 44 120 Q41 130 37 135 Q47 137 56 130 L65 98Z"/>
+<path fill="none" stroke="#e9b66d" stroke-width="1.4" d="M49 112 Q49 126 43 133"/>
+<path class="c-rust" d="M101 88 Q115 92 124 105 Q119 117 108 122 L98 101Z" stroke="#354f49" stroke-width="2.4"/>
+</g>
+<g id="coat">
+<path class="c-teal" d="M61 86 Q77 90 98 86 Q108 94 108 108 L101 140 Q88 149 69 145 L51 138 Q53 120 49 106 Q48 95 61 86Z" stroke="#354f49" stroke-width="2.7"/>
+<path class="c-tealShade" d="M92 90 Q104 94 104 105 L99 136 Q86 143 80 142 L79 105Z"/>
+<path class="c-tealLight" d="M60 94 Q68 94 73 101 L68 131 Q59 135 54 130 L57 109Z"/>
+<path class="c-tealDeep" d="M51 131 Q69 140 83 138 Q94 137 103 133 L101 142 Q79 149 51 140Z"/>
+<path fill="none" stroke="#365764" stroke-width="1.6" d="M72 105 Q75 124 72 136 M87 125 L94 124"/>
+<path fill="none" stroke="#8bb0b1" stroke-width="1.4" d="M57 111 L61 109 M96 133 L98 129 M58 137 Q77 142 98 137"/>
+<path class="c-cream" d="M68 93 L96 93 L82 107Z"/>
+<path class="c-tealLight" d="M61 88 L76 94 L70 105 L55 94Z" stroke="#354f49" stroke-width="1.5"/>
+<path class="c-tealShade" d="M96 87 L82 95 L89 104 L105 94Z" stroke="#354f49" stroke-width="1.5"/>
+<path class="c-leatherShade" d="M53 128 Q74 134 101 128 L101 134 Q73 139 53 135Z" stroke="#354f49" stroke-width="1.6"/>
+<path class="c-amber" d="M74 129 L86 129 L87 136 L75 137Z" stroke="#354f49" stroke-width="1.5"/>
+<path class="c-leatherShade" d="M77 131 L83 131 L83 134 L78 135Z"/>
+<path class="c-leatherShade" d="M98 93 L103 97 L57 140 L52 135Z" stroke="#354f49" stroke-width="1.2"/>
+<path fill="none" stroke="#cf9a6b" stroke-width="1.4" d="M98 97 L56 136"/>
+</g>
+<g id="satchel">
+<path class="c-leather" d="M43 123 Q49 119 60 122 L63 141 Q53 148 42 142 L38 132Z" stroke="#354f49" stroke-width="2.5"/>
+<path class="c-leatherShade" d="M40 126 Q50 128 59 124 L61 133 Q50 138 42 133Z" stroke="#354f49" stroke-width="1.7"/>
+<path class="c-leatherLight" d="M43 126 Q49 125 54 126 L58 130 Q49 133 43 130Z"/>
+<path class="c-amber" d="M48 128 L52 128 L53 137 L49 138Z" stroke="#354f49" stroke-width="1.3"/>
+<path fill="none" stroke="#f4d092" stroke-width="1.3" d="M45 140 Q52 142 58 138"/>
+</g>
+<g id="arms">
+<path class="c-tealShade" d="M103 100 Q115 101 114 113 L106 128 Q94 136 83 134 L78 127 L84 120 L98 120 L101 109Z" stroke="#354f49" stroke-width="2.5"/>
+<path class="c-teal" d="M109 108 Q111 116 102 125 L88 128 L86 123 L100 121 L105 112Z"/>
+<path fill="none" stroke="#8bb0b1" stroke-width="1.6" d="M107 107 L109 112 M99 126 L93 128"/>
+<path class="c-paper" d="M81 122 L90 121 L93 130 L83 135 L78 130Z" stroke="#354f49" stroke-width="1.7"/>
+<path class="c-teal" d="M56 102 Q44 104 47 116 Q51 125 62 126 L76 129 L83 122 L69 117 L61 115 L61 108Z" stroke="#354f49" stroke-width="2.5"/>
+<path class="c-tealShade" d="M49 112 Q50 121 62 123 L75 127 L78 123 L65 119 L57 116Z"/>
+<path class="c-paper" d="M73 119 L81 120 L85 128 L77 132 L71 125Z" stroke="#354f49" stroke-width="1.6"/>
+<path fill="none" stroke="#8bb0b1" stroke-width="1.7" d="M52 108 L56 112 M60 122 L66 123"/>
+</g>
+<g id="head" data-pivot="81 91">
+<path class="c-skin" d="M52 45 Q47 54 44 61 Q38 64 44 76 L48 80 L58 74Z" stroke="#354f49" stroke-width="2.0"/>
+<path class="c-skinShade" d="M106 55 Q115 51 120 61 Q122 70 116 77 L109 77Z" stroke="#354f49" stroke-width="2.0"/>
+<path class="c-terracotta" d="M44 59 Q41 38 59 28 Q72 21 91 23 Q109 25 119 35 L136 32 Q130 46 119 49 Q124 65 117 84 L105 96 L52 91 Q44 83 43 73Z" stroke="#354f49" stroke-width="2.8"/>
+<path class="c-rust" d="M105 34 Q118 48 116 68 L111 85 L101 91 L86 86 L90 54Z"/>
+<path class="c-amber" d="M50 54 Q48 37 63 30 Q77 24 96 28 Q105 29 113 36 Q82 32 65 46Z"/>
+<path fill="none" stroke="#f4d092" stroke-width="2.1" d="M57 38 Q68 30 88 31 M99 31 L105 34"/>
+<path class="c-skin" d="M56 52 Q70 42 85 47 Q101 45 113 58 L110 79 Q101 96 81 97 Q61 96 51 83 L49 66Z" stroke="#354f49" stroke-width="2.6"/>
+<path class="c-cream" d="M54 57 Q74 46 90 54 Q78 53 76 66 Q65 73 57 71 L53 82 Q47 72 54 57Z"/>
+<path class="c-skinShade" d="M101 58 Q110 64 107 81 Q97 91 82 92 L79 97 Q99 97 110 81 L113 60Z"/>
+<path class="c-hair" d="M51 58 Q54 43 66 43 Q71 43 77 47 Q83 41 92 44 L111 53 L112 63 Q102 60 97 54 L91 60 L83 53 L76 58 L66 53 L60 63Z" stroke="#354f49" stroke-width="2.0"/>
+<path class="c-hairLight" d="M55 53 Q58 45 68 47 L73 52 L66 49 L61 56Z"/>
+<path class="c-hairLight" d="M82 47 Q87 45 93 48 L102 55 L94 52Z"/>
+<path class="c-cream" d="M63 71 Q69 68 74 71 Q76 76 71 79 Q63 78 63 71Z"/>
+<path class="c-cream" d="M91 71 Q97 68 102 71 Q104 76 98 79 Q91 78 91 71Z"/>
+<path class="c-outline" d="M67 70 Q73 69 73 75 Q72 81 67 79 Q64 75 67 70Z"/>
+<path class="c-outline" d="M96 70 Q102 69 102 75 Q101 81 96 79 Q93 75 96 70Z"/>
+<path class="c-cream" d="M67 71 Q70 70 70 73 Q68 75 67 73Z"/>
+<path class="c-cream" d="M96 71 Q99 70 99 73 Q97 75 96 73Z"/>
+<path fill="none" stroke="#765345" stroke-width="2.5" d="M63 66 L72 69 M91 69 L100 66"/>
+<path fill="none" stroke="#dba77f" stroke-width="1.8" d="M84 75 Q88 80 84 81"/>
+<path class="c-blush" d="M57 79 Q62 77 66 81 Q63 84 58 83Z"/>
+<path class="c-blush" d="M100 81 Q104 77 108 79 L107 83 Q102 84 100 81Z"/>
+<path fill="none" stroke="#925445" stroke-width="1.9" d="M77 86 Q84 87 88 84"/>
+<path class="c-amber" d="M43 54 Q70 34 91 39 Q107 40 119 51 L116 58 Q104 47 90 46 Q67 43 49 61Z" stroke="#354f49" stroke-width="2.1"/>
+<path class="c-amberLight" d="M49 53 Q75 37 98 44"/>
+<path fill="none" stroke="#f4d092" stroke-width="1.7" d="M52 54 Q76 41 98 45 M104 46 L112 50"/>
+<path class="c-jade" d="M111 39 Q117 32 125 37 Q124 45 116 48 Q111 47 111 39Z" stroke="#354f49" stroke-width="1.5"/>
+<path fill="none" stroke="#c3d7ae" stroke-width="1.3" d="M115 44 L121 38 M117 42 L116 38"/>
+</g>
+<g id="scarf" data-pivot="103 101">
+<path class="c-terracotta" d="M54 84 Q68 95 86 93 L104 85 L110 92 Q97 104 81 104 Q62 102 50 93Z" stroke="#354f49" stroke-width="2.5"/>
+<path class="c-rust" d="M53 89 Q75 104 105 90 L106 97 Q89 109 72 103 L54 97Z"/>
+<path fill="none" stroke="#e9b66d" stroke-width="1.8" d="M58 91 Q79 101 100 94"/>
+<path class="c-amber" d="M100 94 Q111 93 115 101 L107 110 L98 107Z" stroke="#354f49" stroke-width="1.7"/>
+<path class="c-terracotta" d="M108 104 Q120 105 128 116 L140 119 Q127 130 115 122 L105 112Z" stroke="#354f49" stroke-width="2.2"/>
+<path class="c-rust" d="M112 108 L126 120 L134 121 Q125 126 117 120Z"/>
+<path fill="none" stroke="#f4d092" stroke-width="1.5" d="M116 111 L128 119"/>
+</g>
+<g id="slingshot" data-pivot="80 130" data-muzzle="80 108" data-fork-left="66 108" data-fork-right="94 108" data-pouch="80 125" data-pull-distance="17">
+<path class="c-leather" d="M78 142 L78 123 Q68 120 64 112 L61 103 Q60 98 65 98 Q69 98 71 108 L74 113 L80 117 L86 113 L89 108 L91 101 Q92 96 97 99 L98 109 Q94 120 84 124 L84 141 Q82 147 78 142Z" stroke="#354f49" stroke-width="2.6"/>
+<path class="c-leatherLight" d="M81 141 L81 122 Q71 118 68 110 L65 103 L66 102 L72 114 L80 120 L89 115 L94 103 L96 102 L94 110 Q91 120 83 123 L82 141Z"/>
+<path fill="none" stroke="#925445" stroke-width="1.3" d="M78 130 L84 130 M78 135 L84 135 M79 140 L83 140"/>
+<path class="c-amber" d="M62 105 L69 104 L71 110 L63 112Z" stroke="#354f49" stroke-width="1.2"/>
+<path class="c-amber" d="M91 104 L98 106 L97 112 L89 110Z" stroke="#354f49" stroke-width="1.2"/>
+<path fill="none" stroke="#f4d092" stroke-width="1.3" d="M64 107 L68 106 M92 106 L96 107"/>
+<path fill="none" stroke="#925445" stroke-width="2.1" d="M66 108 Q71 119 80 125 Q89 118 94 108"/>
+<path fill="none" stroke="#f4d092" stroke-width="0.75" d="M66 107.4 Q71 118.4 80 124.4 Q89 117.4 94 107.4"/>
+<path class="c-skinShade" d="M76 126 Q79 123 84 125 L88 130 Q87 136 82 136 L77 133 L74 130Z" stroke="#354f49" stroke-width="2.0"/>
+<path fill="none" stroke="#f2cba0" stroke-width="1.3" d="M79 127 L84 129 M78 130 L84 132"/>
+<path class="c-leatherShade" d="M75 122 Q80 118 85 122 L85 128 Q80 132 75 128Z" stroke="#354f49" stroke-width="1.6"/>
+<path class="c-amber" d="M77 122 Q80 120 83 124 L82 127 L77 126Z"/>
+<path class="c-skin" d="M73 123 Q76 120 79 121 L78 125 L84 126 Q87 127 85 130 L77 131 Q72 130 72 126Z" stroke="#354f49" stroke-width="1.8"/>
+<path fill="none" stroke="#dba77f" stroke-width="1.2" d="M75 126 L78 128 M79 128 L83 128"/>
+</g>
+</g>
+</svg>

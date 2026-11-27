@@ -1,0 +1,40 @@
+{
+  "stage": "production_ground_camera_lighting",
+  "verified_client_date": "2026-11-27",
+  "method": "Independent read-only inspection of exported GLB binary geometry, UVs, normals, embedded images, and camera transforms",
+  "asset": "../plaza-structure-v3.glb",
+  "passed": true,
+  "file_bytes": 6894820,
+  "triangles": 55940,
+  "paving_triangles": 55928,
+  "foundation_triangles": 12,
+  "thresholds": {
+    "geometry_cross_squared_below": 1e-16,
+    "uv_triangle_area_below": 1e-10
+  },
+  "issues": {
+    "degenerate_geometry_triangles": 0,
+    "degenerate_uv_triangles": 0,
+    "reversed_normals": 0,
+    "zero_length_normals": 0,
+    "non_finite_values": 0
+  },
+  "embedded_textures": {
+    "base_color_dimensions": [1254, 1254],
+    "normal_dimensions": [1024, 1024]
+  },
+  "rounded_observed_material_values": {
+    "normal_strength": 0.55,
+    "roughness": 0.88
+  },
+  "camera": {
+    "canvas": [1600, 900],
+    "elevation_degrees_approx": 55.0,
+    "actor_height_metres": 1.7,
+    "actor_projected_height_pixels_approx": 82.0,
+    "checked_ground_anchors": 6,
+    "maximum_anchor_error_pixels": 0.0001447016512197554
+  },
+  "tripo_models_included": false,
+  "runtime_integrated": false
+}

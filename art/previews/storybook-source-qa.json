@@ -1,0 +1,1859 @@
+{
+  "status": "pass",
+  "renderer": "resvg-py 0.5.0",
+  "art_source": "code",
+  "asset_count": 58,
+  "illustration_count": 57,
+  "still_illustration_count": 54,
+  "animation_atlas_count": 3,
+  "animation_frame_count": 36,
+  "coordinate_map_count": 1,
+  "files": [
+    {
+      "name": "drifting_leaf",
+      "source": "art/source/storybook/drifting_leaf.svg",
+      "runtime": "assets/illustration/drifting_leaf.png",
+      "canvas": [
+        24,
+        16
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        72,
+        48
+      ],
+      "bytes": 1748,
+      "source_alpha_bbox": [
+        5,
+        5,
+        67,
+        38
+      ],
+      "alpha_bbox": [
+        5,
+        5,
+        67,
+        38
+      ]
+    },
+    {
+      "name": "hero_idle",
+      "source": "art/source/storybook/hero_idle.svg",
+      "runtime": "assets/illustration/hero_idle.png",
+      "canvas": [
+        160,
+        192
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        480,
+        576
+      ],
+      "bytes": 54476,
+      "source_alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ],
+      "alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ]
+    },
+    {
+      "name": "hero_draw_half",
+      "source": "art/source/storybook/hero_draw_half.svg",
+      "runtime": "assets/illustration/hero_draw_half.png",
+      "canvas": [
+        160,
+        192
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        480,
+        576
+      ],
+      "bytes": 57469,
+      "source_alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ],
+      "alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ]
+    },
+    {
+      "name": "hero_draw",
+      "source": "art/source/storybook/hero_draw.svg",
+      "runtime": "assets/illustration/hero_draw.png",
+      "canvas": [
+        160,
+        192
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        480,
+        576
+      ],
+      "bytes": 59320,
+      "source_alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ],
+      "alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ]
+    },
+    {
+      "name": "hero_release",
+      "source": "art/source/storybook/hero_release.svg",
+      "runtime": "assets/illustration/hero_release.png",
+      "canvas": [
+        160,
+        192
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        480,
+        576
+      ],
+      "bytes": 56842,
+      "source_alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ],
+      "alpha_bbox": [
+        83,
+        63,
+        424,
+        526
+      ]
+    },
+    {
+      "name": "slime",
+      "source": "art/source/storybook/slime.svg",
+      "runtime": "assets/illustration/slime.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        384,
+        384
+      ],
+      "bytes": 37754,
+      "source_alpha_bbox": [
+        28,
+        24,
+        355,
+        349
+      ],
+      "alpha_bbox": [
+        28,
+        24,
+        355,
+        349
+      ]
+    },
+    {
+      "name": "slime_blink",
+      "source": "art/source/storybook/slime_blink.svg",
+      "runtime": "assets/illustration/slime_blink.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        384,
+        384
+      ],
+      "bytes": 36646,
+      "source_alpha_bbox": [
+        28,
+        24,
+        355,
+        349
+      ],
+      "alpha_bbox": [
+        28,
+        24,
+        355,
+        349
+      ]
+    },
+    {
+      "name": "golem",
+      "source": "art/source/storybook/golem.svg",
+      "runtime": "assets/illustration/golem.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        384,
+        384
+      ],
+      "bytes": 36492,
+      "source_alpha_bbox": [
+        44,
+        22,
+        340,
+        343
+      ],
+      "alpha_bbox": [
+        44,
+        22,
+        340,
+        343
+      ]
+    },
+    {
+      "name": "golem_blink",
+      "source": "art/source/storybook/golem_blink.svg",
+      "runtime": "assets/illustration/golem_blink.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        384,
+        384
+      ],
+      "bytes": 35847,
+      "source_alpha_bbox": [
+        44,
+        22,
+        340,
+        343
+      ],
+      "alpha_bbox": [
+        44,
+        22,
+        340,
+        343
+      ]
+    },
+    {
+      "name": "boss",
+      "source": "art/source/storybook/boss.svg",
+      "runtime": "assets/illustration/boss.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        384,
+        384
+      ],
+      "bytes": 47627,
+      "source_alpha_bbox": [
+        24,
+        21,
+        364,
+        354
+      ],
+      "alpha_bbox": [
+        24,
+        21,
+        364,
+        354
+      ]
+    },
+    {
+      "name": "boss_blink",
+      "source": "art/source/storybook/boss_blink.svg",
+      "runtime": "assets/illustration/boss_blink.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        384,
+        384
+      ],
+      "bytes": 46510,
+      "source_alpha_bbox": [
+        24,
+        21,
+        364,
+        354
+      ],
+      "alpha_bbox": [
+        24,
+        21,
+        364,
+        354
+      ]
+    },
+    {
+      "name": "barrel",
+      "source": "art/source/storybook/barrel.svg",
+      "runtime": "assets/illustration/barrel.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        384,
+        384
+      ],
+      "bytes": 33008,
+      "source_alpha_bbox": [
+        56,
+        19,
+        328,
+        345
+      ],
+      "alpha_bbox": [
+        56,
+        19,
+        328,
+        345
+      ]
+    },
+    {
+      "name": "fx_fire",
+      "source": "art/source/storybook/fx_fire.svg",
+      "runtime": "assets/illustration/fx_fire.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        288,
+        288
+      ],
+      "bytes": 21728,
+      "source_alpha_bbox": [
+        25,
+        20,
+        263,
+        275
+      ],
+      "alpha_bbox": [
+        25,
+        20,
+        263,
+        275
+      ]
+    },
+    {
+      "name": "fx_ice",
+      "source": "art/source/storybook/fx_ice.svg",
+      "runtime": "assets/illustration/fx_ice.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        288,
+        288
+      ],
+      "bytes": 21910,
+      "source_alpha_bbox": [
+        24,
+        17,
+        264,
+        268
+      ],
+      "alpha_bbox": [
+        24,
+        17,
+        264,
+        268
+      ]
+    },
+    {
+      "name": "fx_storm",
+      "source": "art/source/storybook/fx_storm.svg",
+      "runtime": "assets/illustration/fx_storm.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        288,
+        288
+      ],
+      "bytes": 24369,
+      "source_alpha_bbox": [
+        16,
+        28,
+        275,
+        266
+      ],
+      "alpha_bbox": [
+        16,
+        28,
+        275,
+        266
+      ]
+    },
+    {
+      "name": "fx_spark",
+      "source": "art/source/storybook/fx_spark.svg",
+      "runtime": "assets/illustration/fx_spark.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        288,
+        288
+      ],
+      "bytes": 6841,
+      "source_alpha_bbox": [
+        21,
+        21,
+        267,
+        267
+      ],
+      "alpha_bbox": [
+        21,
+        21,
+        267,
+        267
+      ]
+    },
+    {
+      "name": "river",
+      "source": "art/source/storybook/river.svg",
+      "runtime": "assets/illustration/river.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        1440,
+        2400
+      ],
+      "bytes": 75266,
+      "source_alpha_bbox": [
+        0,
+        0,
+        1440,
+        2265
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1440,
+        2265
+      ]
+    },
+    {
+      "name": "bridge",
+      "source": "art/source/storybook/bridge.svg",
+      "runtime": "assets/illustration/bridge.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        1175,
+        328
+      ],
+      "bytes": 39617,
+      "source_alpha_bbox": [
+        143,
+        1930,
+        1318,
+        2258
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1175,
+        328
+      ]
+    },
+    {
+      "name": "water_flow",
+      "source": "art/source/storybook/water_flow.svg",
+      "runtime": "assets/illustration/water_flow.png",
+      "canvas": [
+        256,
+        96
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        768,
+        288
+      ],
+      "bytes": 14399,
+      "source_alpha_bbox": [
+        0,
+        31,
+        768,
+        259
+      ],
+      "alpha_bbox": [
+        0,
+        31,
+        768,
+        259
+      ]
+    },
+    {
+      "name": "fx_impact",
+      "source": "art/source/storybook/fx_impact.svg",
+      "runtime": "assets/illustration/fx_impact.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        384,
+        384
+      ],
+      "bytes": 47108,
+      "source_alpha_bbox": [
+        32,
+        35,
+        345,
+        349
+      ],
+      "alpha_bbox": [
+        32,
+        35,
+        345,
+        349
+      ]
+    },
+    {
+      "name": "stone_cap",
+      "source": "art/source/storybook/stone_cap.svg",
+      "runtime": "assets/illustration/stone_cap.png",
+      "canvas": [
+        64,
+        28
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        178,
+        70
+      ],
+      "bytes": 7780,
+      "source_alpha_bbox": [
+        7,
+        7,
+        185,
+        77
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        178,
+        70
+      ]
+    },
+    {
+      "name": "stone_course",
+      "source": "art/source/storybook/stone_course.svg",
+      "runtime": "assets/illustration/stone_course.png",
+      "canvas": [
+        64,
+        32
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        178,
+        85
+      ],
+      "bytes": 8579,
+      "source_alpha_bbox": [
+        7,
+        4,
+        185,
+        89
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        178,
+        85
+      ]
+    },
+    {
+      "name": "stone_base",
+      "source": "art/source/storybook/stone_base.svg",
+      "runtime": "assets/illustration/stone_base.png",
+      "canvas": [
+        64,
+        28
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        178,
+        70
+      ],
+      "bytes": 7978,
+      "source_alpha_bbox": [
+        7,
+        10,
+        185,
+        80
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        178,
+        70
+      ]
+    },
+    {
+      "name": "stone_chip",
+      "source": "art/source/storybook/stone_chip.svg",
+      "runtime": "assets/illustration/stone_chip.png",
+      "canvas": [
+        48,
+        32
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        144,
+        96
+      ],
+      "bytes": 7373,
+      "source_alpha_bbox": [
+        7,
+        7,
+        137,
+        89
+      ],
+      "alpha_bbox": [
+        7,
+        7,
+        137,
+        89
+      ]
+    },
+    {
+      "name": "arena_forest",
+      "source": "art/source/storybook/arena_forest.svg",
+      "runtime": "assets/illustration/arena_forest.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 481277,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "arena_bamboo",
+      "source": "art/source/storybook/arena_bamboo.svg",
+      "runtime": "assets/illustration/arena_bamboo.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 523489,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "arena_meadow",
+      "source": "art/source/storybook/arena_meadow.svg",
+      "runtime": "assets/illustration/arena_meadow.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 266323,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "arena_ruins",
+      "source": "art/source/storybook/arena_ruins.svg",
+      "runtime": "assets/illustration/arena_ruins.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 287390,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "arena_autumn",
+      "source": "art/source/storybook/arena_autumn.svg",
+      "runtime": "assets/illustration/arena_autumn.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 343523,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "arena_canyon",
+      "source": "art/source/storybook/arena_canyon.svg",
+      "runtime": "assets/illustration/arena_canyon.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 259038,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "arena_marsh",
+      "source": "art/source/storybook/arena_marsh.svg",
+      "runtime": "assets/illustration/arena_marsh.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 349078,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "arena_cavern",
+      "source": "art/source/storybook/arena_cavern.svg",
+      "runtime": "assets/illustration/arena_cavern.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 315132,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "arena_snow",
+      "source": "art/source/storybook/arena_snow.svg",
+      "runtime": "assets/illustration/arena_snow.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 260302,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "arena_sanctuary",
+      "source": "art/source/storybook/arena_sanctuary.svg",
+      "runtime": "assets/illustration/arena_sanctuary.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 269595,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "foreground_forest",
+      "source": "art/source/storybook/foreground_forest.svg",
+      "runtime": "assets/illustration/foreground_forest.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 124707,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "foreground_bamboo",
+      "source": "art/source/storybook/foreground_bamboo.svg",
+      "runtime": "assets/illustration/foreground_bamboo.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 123115,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1597
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1597
+      ]
+    },
+    {
+      "name": "foreground_meadow",
+      "source": "art/source/storybook/foreground_meadow.svg",
+      "runtime": "assets/illustration/foreground_meadow.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 131923,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "foreground_ruins",
+      "source": "art/source/storybook/foreground_ruins.svg",
+      "runtime": "assets/illustration/foreground_ruins.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 122968,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "foreground_autumn",
+      "source": "art/source/storybook/foreground_autumn.svg",
+      "runtime": "assets/illustration/foreground_autumn.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 109194,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "foreground_canyon",
+      "source": "art/source/storybook/foreground_canyon.svg",
+      "runtime": "assets/illustration/foreground_canyon.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 70924,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "foreground_marsh",
+      "source": "art/source/storybook/foreground_marsh.svg",
+      "runtime": "assets/illustration/foreground_marsh.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 64663,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1449
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1449
+      ]
+    },
+    {
+      "name": "foreground_cavern",
+      "source": "art/source/storybook/foreground_cavern.svg",
+      "runtime": "assets/illustration/foreground_cavern.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 77413,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1563
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1563
+      ]
+    },
+    {
+      "name": "foreground_snow",
+      "source": "art/source/storybook/foreground_snow.svg",
+      "runtime": "assets/illustration/foreground_snow.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 70433,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1600
+      ]
+    },
+    {
+      "name": "foreground_sanctuary",
+      "source": "art/source/storybook/foreground_sanctuary.svg",
+      "runtime": "assets/illustration/foreground_sanctuary.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 2,
+      "runtime_size": [
+        960,
+        1600
+      ],
+      "bytes": 90219,
+      "source_alpha_bbox": [
+        0,
+        0,
+        960,
+        1589
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        960,
+        1589
+      ]
+    },
+    {
+      "name": "stone_cluster",
+      "source": "art/source/storybook/stone_cluster.svg",
+      "runtime": "assets/illustration/stone_cluster.png",
+      "canvas": [
+        72,
+        48
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        216,
+        144
+      ],
+      "bytes": 9100,
+      "source_alpha_bbox": [
+        21,
+        31,
+        206,
+        136
+      ],
+      "alpha_bbox": [
+        21,
+        31,
+        206,
+        136
+      ]
+    },
+    {
+      "name": "flower_clump",
+      "source": "art/source/storybook/flower_clump.svg",
+      "runtime": "assets/illustration/flower_clump.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        192,
+        192
+      ],
+      "bytes": 16596,
+      "source_alpha_bbox": [
+        18,
+        23,
+        168,
+        188
+      ],
+      "alpha_bbox": [
+        18,
+        23,
+        168,
+        188
+      ]
+    },
+    {
+      "name": "fern",
+      "source": "art/source/storybook/fern.svg",
+      "runtime": "assets/illustration/fern.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        192,
+        192
+      ],
+      "bytes": 18107,
+      "source_alpha_bbox": [
+        7,
+        72,
+        190,
+        186
+      ],
+      "alpha_bbox": [
+        7,
+        72,
+        190,
+        186
+      ]
+    },
+    {
+      "name": "mushroom",
+      "source": "art/source/storybook/mushroom.svg",
+      "runtime": "assets/illustration/mushroom.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        192,
+        192
+      ],
+      "bytes": 12190,
+      "source_alpha_bbox": [
+        10,
+        37,
+        174,
+        187
+      ],
+      "alpha_bbox": [
+        10,
+        37,
+        174,
+        187
+      ]
+    },
+    {
+      "name": "crystal",
+      "source": "art/source/storybook/crystal.svg",
+      "runtime": "assets/illustration/crystal.png",
+      "canvas": [
+        64,
+        80
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        192,
+        240
+      ],
+      "bytes": 6462,
+      "source_alpha_bbox": [
+        25,
+        13,
+        163,
+        234
+      ],
+      "alpha_bbox": [
+        25,
+        13,
+        163,
+        234
+      ]
+    },
+    {
+      "name": "lantern",
+      "source": "art/source/storybook/lantern.svg",
+      "runtime": "assets/illustration/lantern.png",
+      "canvas": [
+        64,
+        80
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        192,
+        240
+      ],
+      "bytes": 4670,
+      "source_alpha_bbox": [
+        36,
+        13,
+        184,
+        231
+      ],
+      "alpha_bbox": [
+        36,
+        13,
+        184,
+        231
+      ]
+    },
+    {
+      "name": "bough_left",
+      "source": "art/source/storybook/bough_left.svg",
+      "runtime": "assets/illustration/bough_left.png",
+      "canvas": [
+        216,
+        144
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        648,
+        432
+      ],
+      "bytes": 125200,
+      "source_alpha_bbox": [
+        24,
+        32,
+        614,
+        386
+      ],
+      "alpha_bbox": [
+        24,
+        32,
+        614,
+        386
+      ]
+    },
+    {
+      "name": "bough_right",
+      "source": "art/source/storybook/bough_right.svg",
+      "runtime": "assets/illustration/bough_right.png",
+      "canvas": [
+        216,
+        144
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        648,
+        432
+      ],
+      "bytes": 115462,
+      "source_alpha_bbox": [
+        70,
+        27,
+        620,
+        389
+      ],
+      "alpha_bbox": [
+        70,
+        27,
+        620,
+        389
+      ]
+    },
+    {
+      "name": "reed_clump",
+      "source": "art/source/storybook/reed_clump.svg",
+      "runtime": "assets/illustration/reed_clump.png",
+      "canvas": [
+        64,
+        112
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        192,
+        336
+      ],
+      "bytes": 25889,
+      "source_alpha_bbox": [
+        35,
+        41,
+        160,
+        311
+      ],
+      "alpha_bbox": [
+        35,
+        41,
+        160,
+        311
+      ]
+    },
+    {
+      "name": "sprig",
+      "source": "art/source/storybook/sprig.svg",
+      "runtime": "assets/illustration/sprig.png",
+      "canvas": [
+        48,
+        64
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        144,
+        192
+      ],
+      "bytes": 8488,
+      "source_alpha_bbox": [
+        6,
+        85,
+        127,
+        185
+      ],
+      "alpha_bbox": [
+        6,
+        85,
+        127,
+        185
+      ]
+    },
+    {
+      "name": "flight_fire",
+      "source": "art/source/storybook/flight_animation.json",
+      "runtime": "assets/illustration/flight_fire.png",
+      "kind": "flight-animation-atlas",
+      "canvas": [
+        128,
+        80
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        1536,
+        720
+      ],
+      "frame_count": 12,
+      "columns": 4,
+      "pivot": [
+        96,
+        40
+      ],
+      "bytes": 152552,
+      "frame_alpha_bboxes": [
+        [
+          18,
+          48,
+          369,
+          192
+        ],
+        [
+          18,
+          48,
+          369,
+          192
+        ],
+        [
+          18,
+          48,
+          369,
+          192
+        ],
+        [
+          18,
+          48,
+          369,
+          192
+        ],
+        [
+          18,
+          48,
+          369,
+          192
+        ],
+        [
+          18,
+          48,
+          369,
+          192
+        ],
+        [
+          18,
+          48,
+          369,
+          192
+        ],
+        [
+          18,
+          48,
+          369,
+          192
+        ],
+        [
+          18,
+          48,
+          369,
+          192
+        ],
+        [
+          18,
+          48,
+          369,
+          192
+        ],
+        [
+          18,
+          48,
+          369,
+          192
+        ],
+        [
+          18,
+          48,
+          369,
+          192
+        ]
+      ],
+      "consecutive_changed_pixels": [
+        9741,
+        10260,
+        9894,
+        9759,
+        9603,
+        9817,
+        9601,
+        8694,
+        8030,
+        8044,
+        8488,
+        9065
+      ],
+      "consecutive_core_changed_pixels": [
+        3043,
+        2972,
+        2931,
+        2836,
+        2874,
+        2873,
+        2733,
+        2524,
+        2464,
+        2459,
+        2768,
+        3056
+      ]
+    },
+    {
+      "name": "flight_ice",
+      "source": "art/source/storybook/flight_animation.json",
+      "runtime": "assets/illustration/flight_ice.png",
+      "kind": "flight-animation-atlas",
+      "canvas": [
+        128,
+        80
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        1536,
+        720
+      ],
+      "frame_count": 12,
+      "columns": 4,
+      "pivot": [
+        96,
+        40
+      ],
+      "bytes": 173167,
+      "frame_alpha_bboxes": [
+        [
+          32,
+          54,
+          354,
+          186
+        ],
+        [
+          32,
+          54,
+          354,
+          186
+        ],
+        [
+          32,
+          54,
+          354,
+          186
+        ],
+        [
+          32,
+          54,
+          354,
+          186
+        ],
+        [
+          32,
+          54,
+          354,
+          186
+        ],
+        [
+          32,
+          54,
+          354,
+          186
+        ],
+        [
+          32,
+          54,
+          354,
+          186
+        ],
+        [
+          32,
+          54,
+          354,
+          186
+        ],
+        [
+          32,
+          54,
+          354,
+          186
+        ],
+        [
+          32,
+          54,
+          354,
+          186
+        ],
+        [
+          32,
+          54,
+          354,
+          186
+        ],
+        [
+          32,
+          54,
+          354,
+          186
+        ]
+      ],
+      "consecutive_changed_pixels": [
+        9481,
+        8770,
+        9312,
+        9192,
+        9091,
+        10080,
+        9273,
+        8456,
+        8562,
+        9179,
+        8687,
+        9640
+      ],
+      "consecutive_core_changed_pixels": [
+        4196,
+        3810,
+        3958,
+        3856,
+        4207,
+        4462,
+        3990,
+        3914,
+        3371,
+        3935,
+        3795,
+        4385
+      ]
+    },
+    {
+      "name": "flight_storm",
+      "source": "art/source/storybook/flight_animation.json",
+      "runtime": "assets/illustration/flight_storm.png",
+      "kind": "flight-animation-atlas",
+      "canvas": [
+        128,
+        80
+      ],
+      "raster_scale": 3,
+      "runtime_size": [
+        1536,
+        720
+      ],
+      "frame_count": 12,
+      "columns": 4,
+      "pivot": [
+        96,
+        40
+      ],
+      "bytes": 336902,
+      "frame_alpha_bboxes": [
+        [
+          27,
+          43,
+          362,
+          192
+        ],
+        [
+          27,
+          43,
+          362,
+          194
+        ],
+        [
+          27,
+          43,
+          362,
+          194
+        ],
+        [
+          27,
+          43,
+          361,
+          193
+        ],
+        [
+          27,
+          44,
+          360,
+          192
+        ],
+        [
+          27,
+          44,
+          361,
+          192
+        ],
+        [
+          27,
+          43,
+          361,
+          192
+        ],
+        [
+          27,
+          43,
+          361,
+          194
+        ],
+        [
+          27,
+          43,
+          360,
+          194
+        ],
+        [
+          27,
+          43,
+          360,
+          193
+        ],
+        [
+          27,
+          44,
+          360,
+          192
+        ],
+        [
+          27,
+          44,
+          361,
+          192
+        ]
+      ],
+      "consecutive_changed_pixels": [
+        13330,
+        12907,
+        12120,
+        13258,
+        12060,
+        12329,
+        12282,
+        11600,
+        11070,
+        12491,
+        11879,
+        12555
+      ],
+      "consecutive_core_changed_pixels": [
+        6704,
+        6529,
+        6139,
+        6517,
+        5997,
+        5751,
+        6022,
+        6129,
+        5791,
+        6384,
+        6551,
+        6371
+      ]
+    },
+    {
+      "name": "river_coordinates",
+      "source": "art/source/storybook/environment_layers.json",
+      "runtime": "assets/illustration/river_coordinates.png",
+      "canvas": [
+        480,
+        800
+      ],
+      "raster_scale": 1,
+      "runtime_size": [
+        480,
+        800
+      ],
+      "bytes": 30738,
+      "kind": "flow-coordinate-data"
+    }
+  ]
+}

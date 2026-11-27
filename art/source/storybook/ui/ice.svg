@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" data-codeart="storybook-element-ice" data-anchor="48 48"><defs><radialGradient id="ice-halo"><stop stop-color="#c8eced" stop-opacity="0.43"/><stop offset="0.56" stop-color="#c8eced" stop-opacity="0.18"/><stop offset="1" stop-color="#83b5cb" stop-opacity="0"/></radialGradient></defs><g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="48" cy="48" r="40" fill="url(#ice-halo)"/>
+<path d="M14 57 C17 48 25 48 28 54 C34 50 42 53 42 61 C47 65 44 74 34 74 C25 78 14 72 14 66 C10 63 11 59 14 57Z M64 28 C70 23 77 27 77 32 C85 31 89 38 84 44 C83 51 72 53 67 46 C58 48 57 35 64 28Z" fill="#c6e4e5" fill-opacity="0.42"/>
+<path d="M47 7 L73 30 L69 63 L49 88 L25 66 L21 34Z" fill="#7cbfce" stroke="#527d91" stroke-width="2.1"/>
+<path d="M47 7 L45 43 L21 34Z" fill="#def3eb"/>
+<path d="M47 7 L73 30 L45 43Z" fill="#f7f9e6"/>
+<path d="M21 34 L45 43 L49 88 L25 66Z" fill="#a5dce0"/>
+<path d="M45 43 L73 30 L69 63 L49 88Z" fill="#5f9db9"/>
+<path d="M45 43 L62 63 L49 88Z" fill="#c4e8e4"/>
+<path d="M47 14 L46 35 M28 40 L30 60 M49 51 L50 75" fill="none" stroke="#fffbed" stroke-width="2.8"/>
+<path d="M47 7 L73 30 L69 63 L49 88 L25 66 L21 34Z" fill="none" stroke="#527d91" stroke-width="2.1"/>
+<path d="M14 27 L20 33 L17 44 L10 37Z M79 57 L86 64 L82 76 L75 67Z" fill="#bee6e6" stroke="#78acbf" stroke-width="1.4"/>
+<path d="M14 28 L13 36 L20 33 M79 59 L78 65 L85 64" fill="none" stroke="#f2f8e5" stroke-width="1.4"/>
+<path d="M9 62 L15 62 M12 59 L12 65 M80 15 L87 15 M83.5 11.5 L83.5 18.5" fill="none" stroke="#dceee6" stroke-width="1.6"/>
+</g></svg>

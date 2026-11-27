@@ -1,0 +1,48 @@
+{
+  "reviewed_at_utc": "2026-11-27T07:36:52.275623+00:00",
+  "purpose": "Source-image quality review only; not a model or runtime rendering check.",
+  "accepted_sources": [
+    {
+      "asset": "Camp gate",
+      "source": "art/source/nightmarket/raw/camp-gate-v3.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "reviewed": true,
+      "source_status": "ready_for_image_to_model"
+    },
+    {
+      "asset": "Market shop",
+      "source": "art/source/nightmarket/raw/market-shop-v3.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "reviewed": true,
+      "source_status": "ready_for_image_to_model"
+    },
+    {
+      "asset": "Bronze lantern",
+      "source": "art/source/nightmarket/raw/bronze-lantern-v4.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "reviewed": true,
+      "source_status": "ready_for_image_to_model"
+    }
+  ],
+  "rejected_sources": [
+    {
+      "source": "art/source/nightmarket/raw/bronze-lantern-v3.png",
+      "reason": "Dark vignette and amber halo violate the unlit material-reference requirement."
+    }
+  ],
+  "tripo_models_generated": false,
+  "blender_scene_assembled": false,
+  "runtime_background_replaced": false
+}

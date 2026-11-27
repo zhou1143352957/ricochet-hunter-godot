@@ -1,0 +1,15 @@
+{
+  "route": "configured Image Studio MCP",
+  "model": "gpt-image-2.5-flare",
+  "size": "1536x1024",
+  "count": 1,
+  "images": [
+    {
+      "path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/references/riverbank-oak-turnaround.png",
+      "source": "b64_json",
+      "size": "1536x1024",
+      "tier": "2K"
+    }
+  ],
+  "prompt": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/references/riverbank-oak-turnaround.prompt.txt"
+}

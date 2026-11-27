@@ -1,0 +1,40 @@
+{
+  "source": "art/previews/native-runtime.json",
+  "date": "2026-11-26",
+  "engine": "Godot 4.7.2",
+  "renderer": "Apple M4",
+  "resolution": [
+    480,
+    800
+  ],
+  "samples": 6465,
+  "p95_method": "nearest rank",
+  "metrics": {
+    "frame_ms": {
+      "median": 16.6666666666667,
+      "p95": 16.6666666666667,
+      "min": 8.33333333333334,
+      "max": 54.5599999999999
+    },
+    "fps": {
+      "median": 60.0,
+      "p95": 60.0,
+      "min": 57.0,
+      "max": 60.0
+    },
+    "draw_calls": {
+      "median": 103.0,
+      "p95": 131.0,
+      "min": 55.0,
+      "max": 329.0
+    },
+    "primitives": {
+      "median": 3192.0,
+      "p95": 4922.0,
+      "min": 880.0,
+      "max": 22408.0
+    }
+  },
+  "scope": "macOS native projectile-flight samples after flight-animation update, includes PNG capture overhead; process delta is not GPU time or input latency",
+  "mobile_tested": false
+}

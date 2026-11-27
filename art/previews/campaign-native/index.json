@@ -1,0 +1,8422 @@
+{
+	"chapters": [
+		{
+			"background": "res://assets/illustration/arena_forest.png",
+			"drifting_leaves": true,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"bough_left",
+				"bough_right",
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_forest.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 1.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "fern",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "fern",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "fern",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "fern",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "flower_clump",
+					"position": [
+						82.0,
+						729.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "flower_clump",
+					"position": [
+						396.0,
+						733.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-001-forest.png",
+			"theme": "forest",
+			"visible_foliage": [
+				{
+					"index": 0,
+					"instance": 46372226672,
+					"kind": "bough_left"
+				},
+				{
+					"index": 1,
+					"instance": 46422558323,
+					"kind": "bough_right"
+				},
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_bamboo.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_bamboo.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 11.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "fern",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "fern",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "fern",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "fern",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "flower_clump",
+					"position": [
+						82.0,
+						729.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "flower_clump",
+					"position": [
+						396.0,
+						733.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-011-bamboo.png",
+			"theme": "bamboo",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_meadow.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_meadow.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 21.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "flower_clump",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "flower_clump",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "flower_clump",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "flower_clump",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "flower_clump",
+					"position": [
+						82.0,
+						729.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "flower_clump",
+					"position": [
+						396.0,
+						733.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-021-meadow.png",
+			"theme": "meadow",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_ruins.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_ruins.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 31.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "mushroom",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "mushroom",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "mushroom",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "mushroom",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "lantern",
+					"position": [
+						153.0,
+						748.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "lantern",
+					"position": [
+						325.0,
+						750.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-031-ruins.png",
+			"theme": "ruins",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_autumn.png",
+			"drifting_leaves": true,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"bough_left",
+				"bough_right",
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_autumn.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 41.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "mushroom",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "mushroom",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "mushroom",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "mushroom",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "flower_clump",
+					"position": [
+						82.0,
+						729.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "flower_clump",
+					"position": [
+						396.0,
+						733.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-041-autumn.png",
+			"theme": "autumn",
+			"visible_foliage": [
+				{
+					"index": 0,
+					"instance": 46372226672,
+					"kind": "bough_left"
+				},
+				{
+					"index": 1,
+					"instance": 46422558323,
+					"kind": "bough_right"
+				},
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_canyon.png",
+			"drifting_leaves": false,
+			"expected_props": 8,
+			"foliage_kinds": [
+				"reed_clump"
+			],
+			"foreground": "res://assets/illustration/foreground_canyon.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 51.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "stone_cluster",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "stone_cluster",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "stone_cluster",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "stone_cluster",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-051-canyon.png",
+			"theme": "canyon",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				}
+			],
+			"visible_props": 8
+		},
+		{
+			"background": "res://assets/illustration/arena_marsh.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_marsh.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 61.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "fern",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "fern",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "fern",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "fern",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "flower_clump",
+					"position": [
+						82.0,
+						729.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "flower_clump",
+					"position": [
+						396.0,
+						733.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-061-marsh.png",
+			"theme": "marsh",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_cavern.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [],
+			"foreground": "res://assets/illustration/foreground_cavern.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 71.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "crystal",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "crystal",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "crystal",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "crystal",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "lantern",
+					"position": [
+						153.0,
+						748.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "lantern",
+					"position": [
+						325.0,
+						750.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-071-cavern.png",
+			"theme": "cavern",
+			"visible_foliage": [],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_snow.png",
+			"drifting_leaves": false,
+			"expected_props": 8,
+			"foliage_kinds": [
+				"reed_clump"
+			],
+			"foreground": "res://assets/illustration/foreground_snow.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 81.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "crystal",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "crystal",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "crystal",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "crystal",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-081-snow.png",
+			"theme": "snow",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				}
+			],
+			"visible_props": 8
+		},
+		{
+			"background": "res://assets/illustration/arena_sanctuary.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_sanctuary.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 91.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "lantern",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "lantern",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "lantern",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "lantern",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "lantern",
+					"position": [
+						153.0,
+						748.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "lantern",
+					"position": [
+						325.0,
+						750.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-091-sanctuary.png",
+			"theme": "sanctuary",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		}
+	],
+	"flights": [
+		{
+			"charge_screenshot": "res://art/previews/campaign-native/charge-fire.png",
+			"element": "fire",
+			"frames": [
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.0533033333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 1,
+							"position": [
+								240.0,
+								663.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 20,
+						"spark": 0
+					},
+					"presentation_time": 3.272308,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								663.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 1,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-00.png",
+					"simulation_time": 0.05,
+					"trail_points": {
+						"1": 1
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.108161333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 1,
+							"position": [
+								240.0,
+								638.5
+							]
+						},
+						{
+							"age": 0.012727,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 2,
+							"position": [
+								240.0,
+								680.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 22,
+						"spark": 0
+					},
+					"presentation_time": 3.327166,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								638.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								680.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-01.png",
+					"simulation_time": 0.108333333333333,
+					"trail_points": {
+						"1": 4,
+						"2": 1
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.166411333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 1,
+							"position": [
+								240.0,
+								614.0
+							]
+						},
+						{
+							"age": 0.070977,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 2,
+							"position": [
+								240.0,
+								656.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 26,
+						"spark": 0
+					},
+					"presentation_time": 3.385416,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								614.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								656.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-02.png",
+					"simulation_time": 0.166666666666667,
+					"trail_points": {
+						"1": 7,
+						"2": 4
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.225572,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 1,
+							"position": [
+								240.0,
+								589.5
+							]
+						},
+						{
+							"age": 0.130137666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 2,
+							"position": [
+								240.0,
+								631.5
+							]
+						},
+						{
+							"age": 0.015902,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 3,
+							"position": [
+								240.0,
+								677.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 31,
+						"spark": 0
+					},
+					"presentation_time": 3.44457666666666,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								589.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								631.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								677.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 3,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-03.png",
+					"simulation_time": 0.225,
+					"trail_points": {
+						"1": 10,
+						"2": 7,
+						"3": 1
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.278545,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 1,
+							"position": [
+								240.0,
+								565.0
+							]
+						},
+						{
+							"age": 0.183110666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 2,
+							"position": [
+								240.0,
+								607.0
+							]
+						},
+						{
+							"age": 0.068875,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 3,
+							"position": [
+								240.0,
+								652.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 27,
+						"spark": 0
+					},
+					"presentation_time": 3.49754966666666,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								565.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								607.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								652.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 3,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-04.png",
+					"simulation_time": 0.283333333333333,
+					"trail_points": {
+						"1": 13,
+						"2": 10,
+						"3": 4
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.343930333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 1,
+							"position": [
+								240.0,
+								540.5
+							]
+						},
+						{
+							"age": 0.248496,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 2,
+							"position": [
+								240.0,
+								582.5
+							]
+						},
+						{
+							"age": 0.134260333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 3,
+							"position": [
+								240.0,
+								628.0
+							]
+						},
+						{
+							"age": 0.0391296666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 4,
+							"position": [
+								240.0,
+								670.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 33,
+						"spark": 0
+					},
+					"presentation_time": 3.562935,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								540.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								582.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								628.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								670.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 4,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-05.png",
+					"simulation_time": 0.341666666666667,
+					"trail_points": {
+						"1": 16,
+						"2": 14,
+						"3": 8,
+						"4": 3
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.410257333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 1,
+							"position": [
+								240.0,
+								512.5
+							]
+						},
+						{
+							"age": 0.314823,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 2,
+							"position": [
+								240.0,
+								554.5
+							]
+						},
+						{
+							"age": 0.200587333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 3,
+							"position": [
+								240.0,
+								600.0
+							]
+						},
+						{
+							"age": 0.105456666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 4,
+							"position": [
+								240.0,
+								642.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 37,
+						"spark": 0
+					},
+					"presentation_time": 3.629262,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								512.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								554.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								600.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								642.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 4,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-06.png",
+					"simulation_time": 0.408333333333334,
+					"trail_points": {
+						"1": 16,
+						"2": 16,
+						"3": 12,
+						"4": 7
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.477341333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 1,
+							"position": [
+								240.0,
+								484.5
+							]
+						},
+						{
+							"age": 0.381907,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 2,
+							"position": [
+								240.0,
+								526.5
+							]
+						},
+						{
+							"age": 0.267671333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 3,
+							"position": [
+								240.0,
+								572.0
+							]
+						},
+						{
+							"age": 0.172540666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 4,
+							"position": [
+								240.0,
+								614.0
+							]
+						},
+						{
+							"age": 0.067084,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 5,
+							"position": [
+								240.0,
+								659.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 41,
+						"spark": 0
+					},
+					"presentation_time": 3.696346,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								484.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								526.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								572.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								614.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								659.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-07.png",
+					"simulation_time": 0.475000000000001,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 16,
+						"4": 11,
+						"5": 4
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.543903333333334,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 1,
+							"position": [
+								240.0,
+								456.5
+							]
+						},
+						{
+							"age": 0.448469,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 2,
+							"position": [
+								240.0,
+								498.5
+							]
+						},
+						{
+							"age": 0.334233333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 3,
+							"position": [
+								240.0,
+								544.0
+							]
+						},
+						{
+							"age": 0.239102666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 4,
+							"position": [
+								240.0,
+								586.0
+							]
+						},
+						{
+							"age": 0.133646,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 5,
+							"position": [
+								240.0,
+								631.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 44,
+						"spark": 0
+					},
+					"presentation_time": 3.762908,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								456.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								498.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								544.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								586.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								631.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-08.png",
+					"simulation_time": 0.541666666666667,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 15,
+						"5": 8
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.593942333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 1,
+							"position": [
+								240.0,
+								435.5
+							]
+						},
+						{
+							"age": 0.498508,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 2,
+							"position": [
+								240.0,
+								477.5
+							]
+						},
+						{
+							"age": 0.384272333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 3,
+							"position": [
+								240.0,
+								523.0
+							]
+						},
+						{
+							"age": 0.289141666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 4,
+							"position": [
+								240.0,
+								565.0
+							]
+						},
+						{
+							"age": 0.183685,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 5,
+							"position": [
+								240.0,
+								610.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 48,
+						"spark": 0
+					},
+					"presentation_time": 3.812947,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								435.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								477.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								523.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								565.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								610.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-09.png",
+					"simulation_time": 0.591666666666667,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 11
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.653303333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 1,
+							"position": [
+								240.0,
+								422.519989013672
+							]
+						},
+						{
+							"age": 0.557869,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 2,
+							"position": [
+								240.0,
+								449.5
+							]
+						},
+						{
+							"age": 0.443633333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 3,
+							"position": [
+								240.0,
+								495.0
+							]
+						},
+						{
+							"age": 0.348502666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 4,
+							"position": [
+								240.0,
+								537.0
+							]
+						},
+						{
+							"age": 0.243046,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 5,
+							"position": [
+								240.0,
+								582.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 61,
+						"spark": 0
+					},
+					"presentation_time": 3.872308,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								422.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								449.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								495.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								537.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								582.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-10.png",
+					"simulation_time": 0.658333333333333,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 14
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.717301333333334,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 1,
+							"position": [
+								240.0,
+								447.019989013672
+							]
+						},
+						{
+							"age": 0.621867,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 2,
+							"position": [
+								240.0,
+								425.0
+							]
+						},
+						{
+							"age": 0.507631333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 3,
+							"position": [
+								240.0,
+								470.5
+							]
+						},
+						{
+							"age": 0.412500666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 4,
+							"position": [
+								240.0,
+								512.5
+							]
+						},
+						{
+							"age": 0.307044,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 5,
+							"position": [
+								240.0,
+								558.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 62,
+						"spark": 0
+					},
+					"presentation_time": 3.936306,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								447.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								425.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								470.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								512.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								558.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-11.png",
+					"simulation_time": 0.716666666666667,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.770489,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 1,
+							"position": [
+								240.0,
+								471.519989013672
+							]
+						},
+						{
+							"age": 0.675054666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 2,
+							"position": [
+								240.0,
+								429.519989013672
+							]
+						},
+						{
+							"age": 0.560819,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 3,
+							"position": [
+								240.0,
+								446.0
+							]
+						},
+						{
+							"age": 0.465688333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 4,
+							"position": [
+								240.0,
+								488.0
+							]
+						},
+						{
+							"age": 0.360231666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 5,
+							"position": [
+								240.0,
+								533.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 70,
+						"spark": 0
+					},
+					"presentation_time": 3.98949366666666,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								471.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								429.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								446.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								488.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								533.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-12.png",
+					"simulation_time": 0.775,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.824753,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 1,
+							"position": [
+								240.0,
+								492.519989013672
+							]
+						},
+						{
+							"age": 0.729318666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 2,
+							"position": [
+								240.0,
+								450.519989013672
+							]
+						},
+						{
+							"age": 0.615083,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 3,
+							"position": [
+								240.0,
+								425.0
+							]
+						},
+						{
+							"age": 0.519952333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 4,
+							"position": [
+								240.0,
+								467.0
+							]
+						},
+						{
+							"age": 0.414495666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 5,
+							"position": [
+								240.0,
+								512.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 76,
+						"spark": 0
+					},
+					"presentation_time": 4.04375766666666,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								492.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								450.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								425.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								467.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								512.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-13.png",
+					"simulation_time": 0.825,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.875574333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 1,
+							"position": [
+								240.0,
+								513.52001953125
+							]
+						},
+						{
+							"age": 0.78014,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 2,
+							"position": [
+								240.0,
+								471.519989013672
+							]
+						},
+						{
+							"age": 0.665904333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 3,
+							"position": [
+								240.0,
+								426.019989013672
+							]
+						},
+						{
+							"age": 0.570773666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 4,
+							"position": [
+								240.0,
+								446.0
+							]
+						},
+						{
+							"age": 0.465317,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 5,
+							"position": [
+								240.0,
+								491.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 75,
+						"spark": 0
+					},
+					"presentation_time": 4.094579,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								513.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								471.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								426.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								446.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								491.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-14.png",
+					"simulation_time": 0.874999999999999,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.942580333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 1,
+							"position": [
+								240.0,
+								541.52001953125
+							]
+						},
+						{
+							"age": 0.847146,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 2,
+							"position": [
+								240.0,
+								499.519989013672
+							]
+						},
+						{
+							"age": 0.732910333333333,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": 1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 3,
+							"position": [
+								240.0,
+								454.019989013672
+							]
+						},
+						{
+							"age": 0.637779666666667,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 4,
+							"position": [
+								240.0,
+								418.0
+							]
+						},
+						{
+							"age": 0.532323,
+							"atlas": "res://assets/illustration/flight_fire.png",
+							"direction": -1.57079637050629,
+							"element": "fire",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 5,
+							"position": [
+								240.0,
+								463.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 81,
+						"spark": 0
+					},
+					"presentation_time": 4.161585,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								541.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								499.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								454.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								418.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								463.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-15.png",
+					"simulation_time": 0.941666666666666,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				}
+			],
+			"launch_angle": -1.5707963267949,
+			"launch_power": 1.0,
+			"maximum_distinct_body_frames": 12,
+			"observed_reflection": true
+		},
+		{
+			"charge_screenshot": "res://art/previews/campaign-native/charge-ice.png",
+			"element": "ice",
+			"frames": [
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.0567336666666666,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 1,
+							"position": [
+								240.0,
+								659.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 21,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.322308,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								659.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 1,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-00.png",
+					"simulation_time": 0.0583333333333333,
+					"trail_points": {
+						"1": 2
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.112603666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 1,
+							"position": [
+								240.0,
+								638.5
+							]
+						},
+						{
+							"age": 0.0142033333333334,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 2,
+							"position": [
+								240.0,
+								680.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 25,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.378178,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								638.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								680.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-01.png",
+					"simulation_time": 0.108333333333333,
+					"trail_points": {
+						"1": 5,
+						"2": 1
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.164637666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 1,
+							"position": [
+								240.0,
+								617.5
+							]
+						},
+						{
+							"age": 0.0662373333333334,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 2,
+							"position": [
+								240.0,
+								659.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 24,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.430212,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								617.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								659.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-02.png",
+					"simulation_time": 0.158333333333333,
+					"trail_points": {
+						"1": 8,
+						"2": 4
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.231580666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 1,
+							"position": [
+								240.0,
+								589.5
+							]
+						},
+						{
+							"age": 0.133180333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 2,
+							"position": [
+								240.0,
+								631.5
+							]
+						},
+						{
+							"age": 0.017129,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 3,
+							"position": [
+								240.0,
+								677.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 28,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.497155,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								589.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								631.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								677.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 3,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-03.png",
+					"simulation_time": 0.225,
+					"trail_points": {
+						"1": 12,
+						"2": 8,
+						"3": 1
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.298400333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 1,
+							"position": [
+								240.0,
+								561.5
+							]
+						},
+						{
+							"age": 0.2,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 2,
+							"position": [
+								240.0,
+								603.5
+							]
+						},
+						{
+							"age": 0.0839486666666666,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 3,
+							"position": [
+								240.0,
+								649.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 28,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.56397466666666,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								561.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								603.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								649.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 3,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-04.png",
+					"simulation_time": 0.291666666666667,
+					"trail_points": {
+						"1": 16,
+						"2": 12,
+						"3": 5
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.349961333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 1,
+							"position": [
+								240.0,
+								537.0
+							]
+						},
+						{
+							"age": 0.251561,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 2,
+							"position": [
+								240.0,
+								579.0
+							]
+						},
+						{
+							"age": 0.135509666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 3,
+							"position": [
+								240.0,
+								624.5
+							]
+						},
+						{
+							"age": 0.051561,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 4,
+							"position": [
+								240.0,
+								666.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 31,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.61553566666666,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								537.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								579.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								624.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								666.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 4,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-05.png",
+					"simulation_time": 0.35,
+					"trail_points": {
+						"1": 17,
+						"2": 15,
+						"3": 8,
+						"4": 3
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.405058666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 1,
+							"position": [
+								240.0,
+								516.0
+							]
+						},
+						{
+							"age": 0.306658333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 2,
+							"position": [
+								240.0,
+								558.0
+							]
+						},
+						{
+							"age": 0.190607,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 3,
+							"position": [
+								240.0,
+								603.5
+							]
+						},
+						{
+							"age": 0.106658333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 4,
+							"position": [
+								240.0,
+								645.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 33,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.670633,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								516.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								558.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								603.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								645.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 4,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-06.png",
+					"simulation_time": 0.4,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 11,
+						"4": 6
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.471594666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 1,
+							"position": [
+								240.0,
+								488.0
+							]
+						},
+						{
+							"age": 0.373194333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 2,
+							"position": [
+								240.0,
+								530.0
+							]
+						},
+						{
+							"age": 0.257143,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 3,
+							"position": [
+								240.0,
+								575.5
+							]
+						},
+						{
+							"age": 0.173194333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 4,
+							"position": [
+								240.0,
+								617.5
+							]
+						},
+						{
+							"age": 0.066536,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 5,
+							"position": [
+								240.0,
+								663.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 36,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.737169,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								488.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								530.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								575.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								617.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								663.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-07.png",
+					"simulation_time": 0.466666666666667,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 15,
+						"4": 10,
+						"5": 4
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.538834666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 1,
+							"position": [
+								240.0,
+								460.0
+							]
+						},
+						{
+							"age": 0.440434333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 2,
+							"position": [
+								240.0,
+								502.0
+							]
+						},
+						{
+							"age": 0.324383,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 3,
+							"position": [
+								240.0,
+								547.5
+							]
+						},
+						{
+							"age": 0.240434333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 4,
+							"position": [
+								240.0,
+								589.5
+							]
+						},
+						{
+							"age": 0.133776,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 5,
+							"position": [
+								240.0,
+								635.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 44,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.804409,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								460.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								502.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								547.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								589.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								635.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-08.png",
+					"simulation_time": 0.533333333333334,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 14,
+						"5": 8
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.605475666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 1,
+							"position": [
+								240.0,
+								432.0
+							]
+						},
+						{
+							"age": 0.507075333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 2,
+							"position": [
+								240.0,
+								474.0
+							]
+						},
+						{
+							"age": 0.391024,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 3,
+							"position": [
+								240.0,
+								519.5
+							]
+						},
+						{
+							"age": 0.307075333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 4,
+							"position": [
+								240.0,
+								561.5
+							]
+						},
+						{
+							"age": 0.200417,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 5,
+							"position": [
+								240.0,
+								607.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 46,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.87105,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								432.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								474.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								519.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								561.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								607.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-09.png",
+					"simulation_time": 0.6,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 12
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.672196666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 1,
+							"position": [
+								240.0,
+								426.019989013672
+							]
+						},
+						{
+							"age": 0.573796333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 2,
+							"position": [
+								240.0,
+								446.0
+							]
+						},
+						{
+							"age": 0.457745,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 3,
+							"position": [
+								240.0,
+								491.5
+							]
+						},
+						{
+							"age": 0.373796333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 4,
+							"position": [
+								240.0,
+								533.5
+							]
+						},
+						{
+							"age": 0.267138,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 5,
+							"position": [
+								240.0,
+								579.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 59,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.937771,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								426.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								446.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								491.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								533.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								579.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-10.png",
+					"simulation_time": 0.666666666666667,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 16
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.739652666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 1,
+							"position": [
+								240.0,
+								454.019989013672
+							]
+						},
+						{
+							"age": 0.641252333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 2,
+							"position": [
+								240.0,
+								418.0
+							]
+						},
+						{
+							"age": 0.525201,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 3,
+							"position": [
+								240.0,
+								463.5
+							]
+						},
+						{
+							"age": 0.441252333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 4,
+							"position": [
+								240.0,
+								505.5
+							]
+						},
+						{
+							"age": 0.334594,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 5,
+							"position": [
+								240.0,
+								551.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 59,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 6.005227,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								454.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								418.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								463.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								505.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								551.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-11.png",
+					"simulation_time": 0.733333333333333,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.806336666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 1,
+							"position": [
+								240.0,
+								482.019989013672
+							]
+						},
+						{
+							"age": 0.707936333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 2,
+							"position": [
+								240.0,
+								440.019989013672
+							]
+						},
+						{
+							"age": 0.591885,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 3,
+							"position": [
+								240.0,
+								435.5
+							]
+						},
+						{
+							"age": 0.507936333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 4,
+							"position": [
+								240.0,
+								477.5
+							]
+						},
+						{
+							"age": 0.401278,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 5,
+							"position": [
+								240.0,
+								523.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 65,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 6.071911,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								482.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								440.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								435.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								477.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								523.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-12.png",
+					"simulation_time": 0.8,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.872980666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 1,
+							"position": [
+								240.0,
+								510.019989013672
+							]
+						},
+						{
+							"age": 0.774580333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 2,
+							"position": [
+								240.0,
+								468.019989013672
+							]
+						},
+						{
+							"age": 0.658529,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 3,
+							"position": [
+								240.0,
+								422.519989013672
+							]
+						},
+						{
+							"age": 0.574580333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 4,
+							"position": [
+								240.0,
+								449.5
+							]
+						},
+						{
+							"age": 0.467922,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 5,
+							"position": [
+								240.0,
+								495.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 76,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 6.138555,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								510.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								468.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								422.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								449.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								495.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-13.png",
+					"simulation_time": 0.866666666666666,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.939645666666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 1,
+							"position": [
+								240.0,
+								538.02001953125
+							]
+						},
+						{
+							"age": 0.841245333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 2,
+							"position": [
+								240.0,
+								496.019989013672
+							]
+						},
+						{
+							"age": 0.725194,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 3,
+							"position": [
+								240.0,
+								450.519989013672
+							]
+						},
+						{
+							"age": 0.641245333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 4,
+							"position": [
+								240.0,
+								421.5
+							]
+						},
+						{
+							"age": 0.534587,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 5,
+							"position": [
+								240.0,
+								467.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 63,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 6.20522,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								538.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								496.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								450.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								421.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								467.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-14.png",
+					"simulation_time": 0.933333333333332,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 1.00624566666667,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 1,
+							"position": [
+								240.0,
+								566.02001953125
+							]
+						},
+						{
+							"age": 0.907845333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 2,
+							"position": [
+								240.0,
+								524.02001953125
+							]
+						},
+						{
+							"age": 0.791794,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 3,
+							"position": [
+								240.0,
+								478.519989013672
+							]
+						},
+						{
+							"age": 0.707845333333333,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": 1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 4,
+							"position": [
+								240.0,
+								436.519989013672
+							]
+						},
+						{
+							"age": 0.601187,
+							"atlas": "res://assets/illustration/flight_ice.png",
+							"direction": -1.57079637050629,
+							"element": "ice",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 5,
+							"position": [
+								240.0,
+								439.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 64,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 6.27182,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								566.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								524.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								478.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								436.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								439.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-15.png",
+					"simulation_time": 0.999999999999999,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				}
+			],
+			"launch_angle": -1.5707963267949,
+			"launch_power": 1.0,
+			"maximum_distinct_body_frames": 11,
+			"observed_reflection": true
+		},
+		{
+			"charge_screenshot": "res://art/previews/campaign-native/charge-storm.png",
+			"element": "storm",
+			"frames": [
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.0528313333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 1,
+							"position": [
+								240.0,
+								663.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 20
+					},
+					"presentation_time": 7.42682599999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								663.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 1,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-00.png",
+					"simulation_time": 0.05,
+					"trail_points": {
+						"1": 1
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.103356333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 1,
+							"position": [
+								240.0,
+								642.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 20
+					},
+					"presentation_time": 7.47735099999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								642.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 1,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-01.png",
+					"simulation_time": 0.1,
+					"trail_points": {
+						"1": 4
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.165381333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 1,
+							"position": [
+								240.0,
+								614.0
+							]
+						},
+						{
+							"age": 0.062025,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 2,
+							"position": [
+								240.0,
+								656.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 23
+					},
+					"presentation_time": 7.53937599999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								614.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								656.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-02.png",
+					"simulation_time": 0.166666666666667,
+					"trail_points": {
+						"1": 7,
+						"2": 3
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.231646666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 1,
+							"position": [
+								240.0,
+								589.5
+							]
+						},
+						{
+							"age": 0.128290333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 2,
+							"position": [
+								240.0,
+								631.5
+							]
+						},
+						{
+							"age": 0.0174943333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 3,
+							"position": [
+								240.0,
+								677.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 28
+					},
+					"presentation_time": 7.60564133333333,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								589.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								631.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								677.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 3,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-03.png",
+					"simulation_time": 0.225,
+					"trail_points": {
+						"1": 11,
+						"2": 7,
+						"3": 1
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.298313333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 1,
+							"position": [
+								240.0,
+								561.5
+							]
+						},
+						{
+							"age": 0.194957,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 2,
+							"position": [
+								240.0,
+								603.5
+							]
+						},
+						{
+							"age": 0.0841609999999999,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 3,
+							"position": [
+								240.0,
+								649.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 28
+					},
+					"presentation_time": 7.67230799999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								561.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								603.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								649.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 3,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-04.png",
+					"simulation_time": 0.291666666666667,
+					"trail_points": {
+						"1": 15,
+						"2": 11,
+						"3": 5
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.36498,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 1,
+							"position": [
+								240.0,
+								530.0
+							]
+						},
+						{
+							"age": 0.261623666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 2,
+							"position": [
+								240.0,
+								572.0
+							]
+						},
+						{
+							"age": 0.150827666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 3,
+							"position": [
+								240.0,
+								617.5
+							]
+						},
+						{
+							"age": 0.0666666666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 4,
+							"position": [
+								240.0,
+								659.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 31
+					},
+					"presentation_time": 7.73897466666666,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								530.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								572.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								617.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								659.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 4,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-05.png",
+					"simulation_time": 0.366666666666667,
+					"trail_points": {
+						"1": 17,
+						"2": 15,
+						"3": 9,
+						"4": 4
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.431646666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 1,
+							"position": [
+								240.0,
+								502.0
+							]
+						},
+						{
+							"age": 0.328290333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 2,
+							"position": [
+								240.0,
+								544.0
+							]
+						},
+						{
+							"age": 0.217494333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 3,
+							"position": [
+								240.0,
+								589.5
+							]
+						},
+						{
+							"age": 0.133333333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 4,
+							"position": [
+								240.0,
+								631.5
+							]
+						},
+						{
+							"age": 0.0177803333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 5,
+							"position": [
+								240.0,
+								677.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 37
+					},
+					"presentation_time": 7.80564133333333,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								502.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								544.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								589.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								631.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								677.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-06.png",
+					"simulation_time": 0.433333333333334,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 13,
+						"4": 8,
+						"5": 1
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.498313333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 1,
+							"position": [
+								240.0,
+								477.5
+							]
+						},
+						{
+							"age": 0.394957,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 2,
+							"position": [
+								240.0,
+								519.5
+							]
+						},
+						{
+							"age": 0.284161,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 3,
+							"position": [
+								240.0,
+								565.0
+							]
+						},
+						{
+							"age": 0.2,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 4,
+							"position": [
+								240.0,
+								607.0
+							]
+						},
+						{
+							"age": 0.0844469999999999,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 5,
+							"position": [
+								240.0,
+								652.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 43
+					},
+					"presentation_time": 7.872308,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								477.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								519.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								565.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								607.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								652.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-07.png",
+					"simulation_time": 0.491666666666667,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 17,
+						"4": 12,
+						"5": 5
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.56498,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 1,
+							"position": [
+								240.0,
+								449.5
+							]
+						},
+						{
+							"age": 0.461623666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 2,
+							"position": [
+								240.0,
+								491.5
+							]
+						},
+						{
+							"age": 0.350827666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 3,
+							"position": [
+								240.0,
+								537.0
+							]
+						},
+						{
+							"age": 0.266666666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 4,
+							"position": [
+								240.0,
+								579.0
+							]
+						},
+						{
+							"age": 0.151113666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 5,
+							"position": [
+								240.0,
+								624.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 49
+					},
+					"presentation_time": 7.93897466666666,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								449.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								491.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								537.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								579.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								624.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-08.png",
+					"simulation_time": 0.558333333333334,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 16,
+						"5": 9
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.631646666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 1,
+							"position": [
+								240.0,
+								421.5
+							]
+						},
+						{
+							"age": 0.528290333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 2,
+							"position": [
+								240.0,
+								463.5
+							]
+						},
+						{
+							"age": 0.417494333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 3,
+							"position": [
+								240.0,
+								509.0
+							]
+						},
+						{
+							"age": 0.333333333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 4,
+							"position": [
+								240.0,
+								551.0
+							]
+						},
+						{
+							"age": 0.217780333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 5,
+							"position": [
+								240.0,
+								596.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 54
+					},
+					"presentation_time": 8.00564133333333,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								421.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								463.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								509.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								551.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								596.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-09.png",
+					"simulation_time": 0.625,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 13
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.698313333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 1,
+							"position": [
+								240.0,
+								440.019989013672
+							]
+						},
+						{
+							"age": 0.594957,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 2,
+							"position": [
+								240.0,
+								432.0
+							]
+						},
+						{
+							"age": 0.484161,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 3,
+							"position": [
+								240.0,
+								477.5
+							]
+						},
+						{
+							"age": 0.4,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 4,
+							"position": [
+								240.0,
+								519.5
+							]
+						},
+						{
+							"age": 0.284447,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 5,
+							"position": [
+								240.0,
+								565.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 60
+					},
+					"presentation_time": 8.072308,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								440.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								432.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								477.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								519.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								565.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-10.png",
+					"simulation_time": 0.7,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 17
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.76498,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 1,
+							"position": [
+								240.0,
+								464.519989013672
+							]
+						},
+						{
+							"age": 0.661623666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 2,
+							"position": [
+								240.0,
+								422.519989013672
+							]
+						},
+						{
+							"age": 0.550827666666666,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 3,
+							"position": [
+								240.0,
+								453.0
+							]
+						},
+						{
+							"age": 0.466666666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 4,
+							"position": [
+								240.0,
+								495.0
+							]
+						},
+						{
+							"age": 0.351113666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 5,
+							"position": [
+								240.0,
+								540.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 60
+					},
+					"presentation_time": 8.13897466666666,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								464.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								422.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								453.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								495.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								540.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-11.png",
+					"simulation_time": 0.758333333333333,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.831646666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 1,
+							"position": [
+								240.0,
+								496.019989013672
+							]
+						},
+						{
+							"age": 0.728290333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 2,
+							"position": [
+								240.0,
+								454.019989013672
+							]
+						},
+						{
+							"age": 0.617494333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 3,
+							"position": [
+								240.0,
+								421.5
+							]
+						},
+						{
+							"age": 0.533333333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 4,
+							"position": [
+								240.0,
+								463.5
+							]
+						},
+						{
+							"age": 0.417780333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 8,
+							"id": 5,
+							"position": [
+								240.0,
+								509.0
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 60
+					},
+					"presentation_time": 8.20564133333333,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								496.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								454.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								421.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								463.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								509.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-12.png",
+					"simulation_time": 0.833333333333333,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.898313333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 1,
+							"position": [
+								240.0,
+								520.52001953125
+							]
+						},
+						{
+							"age": 0.794957,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 2,
+							"position": [
+								240.0,
+								478.519989013672
+							]
+						},
+						{
+							"age": 0.684161,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 3,
+							"id": 3,
+							"position": [
+								240.0,
+								433.019989013672
+							]
+						},
+						{
+							"age": 0.6,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 6,
+							"id": 4,
+							"position": [
+								240.0,
+								439.0
+							]
+						},
+						{
+							"age": 0.484447,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 5,
+							"position": [
+								240.0,
+								484.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 54
+					},
+					"presentation_time": 8.272308,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								520.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								478.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								433.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								439.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								484.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-13.png",
+					"simulation_time": 0.891666666666666,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 0.96498,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 1,
+							"position": [
+								240.0,
+								548.52001953125
+							]
+						},
+						{
+							"age": 0.861623666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 1,
+							"id": 2,
+							"position": [
+								240.0,
+								506.519989013672
+							]
+						},
+						{
+							"age": 0.750827666666666,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 4,
+							"id": 3,
+							"position": [
+								240.0,
+								461.019989013672
+							]
+						},
+						{
+							"age": 0.666666666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 7,
+							"id": 4,
+							"position": [
+								240.0,
+								419.019989013672
+							]
+						},
+						{
+							"age": 0.551113666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 10,
+							"id": 5,
+							"position": [
+								240.0,
+								456.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 62
+					},
+					"presentation_time": 8.33897466666666,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								548.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								506.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								461.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								419.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								456.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-14.png",
+					"simulation_time": 0.958333333333332,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				},
+				{
+					"animated_projectiles": [
+						{
+							"age": 1.03164666666667,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 11,
+							"id": 1,
+							"position": [
+								240.0,
+								576.52001953125
+							]
+						},
+						{
+							"age": 0.928290333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 2,
+							"id": 2,
+							"position": [
+								240.0,
+								534.52001953125
+							]
+						},
+						{
+							"age": 0.817494333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 5,
+							"id": 3,
+							"position": [
+								240.0,
+								489.019989013672
+							]
+						},
+						{
+							"age": 0.733333333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": 1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 9,
+							"id": 4,
+							"position": [
+								240.0,
+								447.019989013672
+							]
+						},
+						{
+							"age": 0.617780333333333,
+							"atlas": "res://assets/illustration/flight_storm.png",
+							"direction": -1.57079637050629,
+							"element": "storm",
+							"fps": 18.0,
+							"frame_count": 12.0,
+							"frame_index": 0,
+							"id": 5,
+							"position": [
+								240.0,
+								428.5
+							]
+						}
+					],
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 56
+					},
+					"presentation_time": 8.40564133333333,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								576.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								534.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								489.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								447.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								428.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-15.png",
+					"simulation_time": 1.025,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				}
+			],
+			"launch_angle": -1.5707963267949,
+			"launch_power": 1.0,
+			"maximum_distinct_body_frames": 10,
+			"observed_reflection": true
+		}
+	]
+}

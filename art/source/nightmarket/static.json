@@ -1,0 +1,471 @@
+{
+  "actors": {
+    "guard": {
+      "path": "res://assets/nightmarket/masters/guard.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 100,
+      "visible_bounds": [
+        67,
+        16,
+        220,
+        233
+      ],
+      "source_crop": [
+        0,
+        0,
+        362,
+        367
+      ],
+      "source_bounds": [
+        66,
+        10,
+        313,
+        360
+      ],
+      "source_contact": [
+        165,
+        359
+      ],
+      "scale": 0.6189111747851003
+    },
+    "spear": {
+      "path": "res://assets/nightmarket/masters/spear.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 102,
+      "visible_bounds": [
+        37,
+        30,
+        244,
+        232
+      ],
+      "source_crop": [
+        355,
+        0,
+        724,
+        367
+      ],
+      "source_bounds": [
+        7,
+        8,
+        368,
+        360
+      ],
+      "source_contact": [
+        166,
+        359
+      ],
+      "scale": 0.5742574257425742
+    },
+    "gunner": {
+      "path": "res://assets/nightmarket/masters/gunner.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 100,
+      "visible_bounds": [
+        68,
+        16,
+        235,
+        233
+      ],
+      "source_crop": [
+        724,
+        0,
+        1086,
+        367
+      ],
+      "source_bounds": [
+        56,
+        8,
+        327,
+        360
+      ],
+      "source_contact": [
+        154,
+        358
+      ],
+      "scale": 0.6171428571428571
+    },
+    "fox": {
+      "path": "res://assets/nightmarket/masters/fox.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 100,
+      "visible_bounds": [
+        31,
+        16,
+        202,
+        233
+      ],
+      "source_crop": [
+        1086,
+        0,
+        1448,
+        367
+      ],
+      "source_bounds": [
+        27,
+        7,
+        304,
+        358
+      ],
+      "source_contact": [
+        184,
+        357
+      ],
+      "scale": 0.6171428571428571
+    },
+    "bomber": {
+      "path": "res://assets/nightmarket/masters/bomber.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 98,
+      "visible_bounds": [
+        34,
+        16,
+        231,
+        233
+      ],
+      "source_crop": [
+        0,
+        367,
+        362,
+        710
+      ],
+      "source_bounds": [
+        29,
+        5,
+        325,
+        330
+      ],
+      "source_contact": [
+        170,
+        329
+      ],
+      "scale": 0.6666666666666666
+    },
+    "raider": {
+      "path": "res://assets/nightmarket/masters/raider.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 113,
+      "visible_bounds": [
+        73,
+        52,
+        244,
+        233
+      ],
+      "source_crop": [
+        362,
+        367,
+        724,
+        710
+      ],
+      "source_bounds": [
+        49,
+        10,
+        352,
+        329
+      ],
+      "source_contact": [
+        147,
+        328
+      ],
+      "scale": 0.5658536585365853
+    },
+    "imp": {
+      "path": "res://assets/nightmarket/masters/imp.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 77,
+      "visible_bounds": [
+        59,
+        16,
+        212,
+        231
+      ],
+      "source_crop": [
+        724,
+        367,
+        1086,
+        710
+      ],
+      "source_bounds": [
+        45,
+        18,
+        263,
+        324
+      ],
+      "source_contact": [
+        144,
+        326
+      ],
+      "scale": 0.7012987012987013
+    },
+    "brute": {
+      "path": "res://assets/nightmarket/masters/brute.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 140,
+      "visible_bounds": [
+        63,
+        66,
+        244,
+        232
+      ],
+      "source_crop": [
+        1086,
+        367,
+        1448,
+        710
+      ],
+      "source_bounds": [
+        0,
+        0,
+        359,
+        330
+      ],
+      "source_contact": [
+        129,
+        329
+      ],
+      "scale": 0.5043478260869565
+    },
+    "shaman": {
+      "path": "res://assets/nightmarket/masters/shaman.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 103,
+      "visible_bounds": [
+        23,
+        16,
+        210,
+        233
+      ],
+      "source_crop": [
+        0,
+        710,
+        362,
+        1086
+      ],
+      "source_bounds": [
+        16,
+        3,
+        326,
+        362
+      ],
+      "source_contact": [
+        190,
+        361
+      ],
+      "scale": 0.6033519553072626
+    },
+    "bulwark": {
+      "path": "res://assets/nightmarket/masters/bulwark.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 106,
+      "visible_bounds": [
+        50,
+        22,
+        244,
+        234
+      ],
+      "source_crop": [
+        362,
+        710,
+        724,
+        1086
+      ],
+      "source_bounds": [
+        28,
+        41,
+        314,
+        353
+      ],
+      "source_contact": [
+        143,
+        351
+      ],
+      "scale": 0.6783625730994152
+    },
+    "sapper": {
+      "path": "res://assets/nightmarket/masters/sapper.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 106,
+      "visible_bounds": [
+        60,
+        36,
+        244,
+        232
+      ],
+      "source_crop": [
+        724,
+        710,
+        1048,
+        1086
+      ],
+      "source_bounds": [
+        20,
+        30,
+        323,
+        352
+      ],
+      "source_contact": [
+        132,
+        352
+      ],
+      "scale": 0.6073298429319371
+    },
+    "boss": {
+      "path": "res://assets/nightmarket/masters/boss.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 156,
+      "visible_bounds": [
+        40,
+        41,
+        244,
+        232
+      ],
+      "source_crop": [
+        1048,
+        710,
+        1448,
+        1086
+      ],
+      "source_bounds": [
+        7,
+        2,
+        394,
+        365
+      ],
+      "source_contact": [
+        174,
+        365
+      ],
+      "scale": 0.5272727272727272
+    }
+  },
+  "machine": {
+    "path": "res://assets/nightmarket/machine_frame.png",
+    "size": [
+      480,
+      320
+    ],
+    "reels": [
+      [
+        96,
+        150,
+        71,
+        76
+      ],
+      [
+        179,
+        150,
+        71,
+        76
+      ],
+      [
+        262,
+        150,
+        71,
+        76
+      ]
+    ],
+    "lever": [
+      415,
+      133,
+      50,
+      144
+    ]
+  },
+  "card_frame": {
+    "path": "res://assets/nightmarket/card_frame.png",
+    "size": [
+      160,
+      190
+    ]
+  },
+  "portraits": {
+    "guard": "res://assets/nightmarket/portraits/guard.png",
+    "spear": "res://assets/nightmarket/portraits/spear.png",
+    "gunner": "res://assets/nightmarket/portraits/gunner.png",
+    "fox": "res://assets/nightmarket/portraits/fox.png",
+    "bomber": "res://assets/nightmarket/portraits/bomber.png"
+  }
+}

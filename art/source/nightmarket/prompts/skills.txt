@@ -1,0 +1,13 @@
+Paint one production sheet of six distinct magic skill illustrations for a mature hand-painted 2.5D Chinese yokai night-market battle game. All six illustrations must share the same artist, brush treatment, material rendering, camera and light. They will be used as transparent card portraits inside a worn bronze and red lacquer fortune machine. Render exquisite engraved aged bronze, flaked cinnabar lacquer, warm ivory handmade paper, jade ornaments, crisp silhouettes, restrained warm upper-left highlights and deep indigo shadows. Rounded sculptural volume, fine painted texture, no modern vector or flat icon appearance, no black cartoon stroke.
+
+Arrange exactly THREE columns and TWO rows, with equal cells, ample empty space between each illustration and every object entirely inside its own cell. Each illustration is an isolated single still. The whole sheet background is flat solid pure #FF00FF with no gradients, no contact shadows, no paper sheet behind the icons, no labels, no numbers, no border, no UI. Include no magenta in the subjects.
+
+Reading order is fixed, left to right:
+TOP LEFT ICE: a folded ivory spell talisman embedded within a cluster of translucent glacial blue ice crystals and small frosty shards. Cool blue internal refraction, warm highlights on the parchment.
+TOP MIDDLE LIGHTNING: one unmistakable angular golden lightning bolt suspended between two small engraved bronze end caps and jade beads, with three tiny sharp electric sparks. The lightning silhouette is broad and readable, not a circle or sun.
+TOP RIGHT BLAST: a compact tied bundle of three deep red lacquer firecrackers, a bronze fastening, and one curling ignited fuse with a warm orange flame. Dark indigo underside.
+BOTTOM LEFT HEAL: a small rounded translucent jade-green medicine bottle with a carved bronze stopper and ivory paper label bearing a simple gold leaf glyph, surrounded by exactly two soft jade leaf wisps. No writing or cross symbol.
+BOTTOM MIDDLE BARRIER: a face-on aged golden bronze shield with carved curling cloud motifs and a central jade medallion, enclosed by a faint circular jade-green protective aura. Compact upright symmetrical silhouette, no character holding it.
+BOTTOM RIGHT REPEL: an old engraved bronze gust horn with red lacquer grip and ivory wrap, blowing one bold curled jade-and-ivory spiral shockwave towards the right. The horn and shockwave remain one compact coherent isolated illustration.
+
+Balance the visual weight of all six icons. Keep the mature painted metallic and parchment treatment completely consistent. No characters, extra objects, duplicate icons, repeated cells or animations. Fine edges at game card size.

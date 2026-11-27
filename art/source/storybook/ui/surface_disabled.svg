@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="128" viewBox="0 0 256 128" data-codeart="storybook"><g stroke-linecap="round" stroke-linejoin="round"><path d="M23 8 Q11 8 8 22 L7 102 Q9 119 24 121 L231 120 Q249 117 249 101 L249 25 Q248 10 232 8Z" fill="#b8c2ac" stroke="#99aa96" stroke-width="1.8"/>
+<g transform="translate(0 0)"><path d="M23 6 Q12 5 8 20 L7 93 Q8 111 25 113 L231 112 Q246 110 249 92 L248 23 Q246 7 232 6Z" fill="#d7dac5" stroke="#99aa96" stroke-width="2"/>
+<path d="M24 13 Q15 13 15 24 M16 29 L15 79 M28 15 L224 15 Q239 15 240 28" fill="none" stroke="#fff4d7" stroke-opacity="0.38" stroke-width="1.6"/>
+<path d="M21 101 Q95 105 151 101 L229 102" fill="none" stroke="#b8c2ac" stroke-opacity="0.55" stroke-width="1.4"/>
+<path d="M22 25 Q26 20 32 22 Q28 29 22 25Z M229 90 Q234 88 236 94 Q231 98 229 90Z" fill="#fff4d7" fill-opacity="0.12"/></g></g></svg>

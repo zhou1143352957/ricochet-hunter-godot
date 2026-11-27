@@ -1,0 +1,16 @@
+Use case: stylized-concept
+Asset type: one isolated hanging-lantern reference for image-to-3D reconstruction in Tripo, followed by Blender material and geometry cleanup.
+
+Input images: Image 1 is the approved open-battle-v4.png and defines the supernatural East Asian night-market proportions and painterly finish. Image 2 is the approved slot-machine-v1.png and defines the carved aged-bronze, worn cinnabar-lacquer, and restrained-jade material quality. Use these images only as visual references. Replace their contents with the single lantern described below; do not reproduce the battle, slot machine, interface, or reference-sheet layout.
+
+Primary request: design one compact hanging lantern suitable for a few repeated copies beneath night-market eaves. It is one complete, connected object: a substantial bronze top hanging ring, an octagonal bronze cap, eight sturdy vertical frame ribs, warm ivory paper panels, and a compact bronze bottom cap. The connected ring and frame must be easy to reconstruct. Add a shallow guardian-mask relief on the cap and a small jade clasp, borrowing the approved machine's carved metal character without copying the machine itself. No suspension cord, tassels, mounting post, wall bracket, or additional decorations.
+
+Geometry and proportions: approximately 0.44 metres wide, 0.44 metres deep, and 0.78 metres high including the hanging ring. Show the near side, cap thickness, panel recesses, ring aperture, and bottom cap with actual volume. Bronze rims and ribs have meaningful thickness, restrained bevels, and joined connections. Paper occupies distinct inset panels rather than a painted box. The object has no supporting pedestal, terrain, floor patch, or surrounding architecture.
+
+Materials: aged bronze with dark carved recesses, selective soft warm reflections, and restrained patina; narrow worn cinnabar-red bands on the caps; unlit warm ivory paper with subtle fibres; one small muted jade inset. Keep the paper light and neutral enough for Blender to add the actual amber emission and local lantern light later. Do not paint a glowing orange halo, spill light, or hard cast shadows into the reference.
+
+Composition: a single complete front-right three-quarter view from a slight elevation, showing the whole hanging ring, frame, paper body, and bottom cap. Use a long-lens perspective with little distortion. Center the lantern against a seamless very pale neutral-gray background with ample clear margin. No split views, inset views, contact sheet, cutaway, crop, or additional objects.
+
+Lighting and finish: soft, broad, near-neutral studio illumination with a mild upper-left key and gentle cool fill. Retain readable material-specific form shading and restrained occlusion within carved recesses. Mature hand-painted fantasy-game finish, controlled brushwork, clear silhouette, and medium-scale relief that remains readable when the lantern is small on screen.
+
+Constraints: no people, monsters, slot machine, architecture, ground scenery, mounting scene, extra lanterns, detached parts, text, inscriptions, letter-like symbols, dimension labels, logos, watermark, white outline, cast-shadow patch on the background, bloom, fog, emissive halo, dramatic rim light, photographic texture collage, or uniformly glossy toy plastic.

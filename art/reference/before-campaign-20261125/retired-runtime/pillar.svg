@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="128"
+ viewBox="0 0 64 128" data-anchor="32 64"
+ data-codeart="woodland-courtyard-pillar" data-facing="front-three-quarter">
+ <defs>
+  <style>.c-outline{fill:#354f49;}.c-deep{fill:#395e55;}.c-jade{fill:#5c9276;}.c-sage{fill:#90b58e;}.c-mint{fill:#c3d7ae;}.c-paper{fill:#f2e9cc;}.c-cream{fill:#fff4d7;}.c-stone{fill:#bbc3a6;}.c-stone-shadow{fill:#879d8f;}.c-teal{fill:#668f99;}.c-teal-shade{fill:#426d79;}.c-amber{fill:#e9b66d;}.c-terracotta{fill:#c97853;}.c-rust{fill:#925445;}.c-leaf-light{fill:#b8cf8c;}.c-leaf-dark{fill:#4b8064;}.c-wood-light{fill:#f2d293;}.c-wood{fill:#cb965d;}.c-wood-shadow{fill:#a56e4d;}.c-stone-light{fill:#d9d9bd;}.c-stone-deep{fill:#63867e;}.c-eye{fill:#2e4843;}</style>
+  <linearGradient id="jade-wash" x1="0" y1="0" x2="0.86" y2="1">
+   <stop stop-color="#afca90"/><stop offset="0.55" stop-color="#90b58e"/>
+   <stop offset="1" stop-color="#65977c"/>
+  </linearGradient>
+  <linearGradient id="stone-wash" x1="0" y1="0" x2="0.85" y2="1">
+   <stop stop-color="#d9d9bd"/><stop offset="0.56" stop-color="#bbc3a6"/>
+   <stop offset="1" stop-color="#879d8f"/>
+  </linearGradient>
+  <linearGradient id="blue-stone" x1="0" y1="0" x2="0.82" y2="1">
+   <stop stop-color="#a9c2b1"/><stop offset="0.51" stop-color="#84aaa1"/>
+   <stop offset="1" stop-color="#63867e"/>
+  </linearGradient>
+  <linearGradient id="honey-wood" x1="0" y1="0" x2="1" y2="0.65">
+   <stop stop-color="#e9b66d"/><stop offset="0.45" stop-color="#cb965d"/>
+   <stop offset="1" stop-color="#a56e4d"/>
+  </linearGradient>
+ </defs>
+ <g stroke="#354f49" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+ 
+    <path d="M9 1 L54 1 Q63 1 63 10 L63 119 Q63 127 54 127
+     L9 127 Q1 127 1 119 L1 10 Q1 1 9 1Z" fill="url(#stone-wash)" stroke-width="1.7"/>
+    <path class="c-stone-shadow" d="M54 3 Q61 4 61 11 L61 118 Q61 124 55 125
+     L52 117 L53 14Z" stroke="none"/>
+    <path class="c-paper" d="M9 4 L48 4 L49 10 L13 11 L8 16 L5 111
+     L3 115 L3 12 Q3 5 9 4Z" stroke="none"/>
+    <path class="c-stone-light" d="M10 12 L50 12 L51 25 L9 27Z" stroke="none"/>
+    <path d="M4 28 L14 30 L18 27 L56 27 M7 62 L19 64 L28 61 L60 64
+     M4 99 L14 96 L21 99 L59 97" fill="none" stroke="#879d8f" stroke-width="1.1"/>
+    <path d="M21 30 L22 44 L18 48 M43 64 L41 78 L46 81
+     M20 101 L23 110 L20 118" fill="none" stroke="#879d8f" stroke-width="1.1"/>
+    <path class="c-mint" d="M8 111 C15 109 17 112 22 110 L24 115 L19 118 L12 117 L7 121Z" stroke="none"/>
+    <path class="c-sage" d="M5 114 L11 111 L16 114 L21 113 L21 116 L12 116 L6 120Z" stroke="none"/>
+    <path class="c-mint" d="M45 9 Q49 5 55 7 L57 11 L50 11Z" stroke="none"/>
+    <path d="M31 33 C28 44 31 52 35 56 C40 61 37 72 32 75
+     C25 81 27 89 30 93" fill="none" stroke="#90b58e" stroke-width="1.6"/>
+    <path class="c-mint" d="M31 44 Q37 37 42 41 Q40 48 34 49Z
+     M33 61 Q26 54 22 58 Q22 65 30 66Z
+     M32 79 Q38 73 42 77 Q40 83 33 85Z" stroke="none"/>
+    <path d="M8 5 L54 5 M8 123 L53 123" fill="none" stroke="#d9d9bd" stroke-width="1.2"/>
+    
+ </g>
+</svg>

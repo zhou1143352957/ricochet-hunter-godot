@@ -1,0 +1,395 @@
+{
+  "status": "pass",
+  "art_source": "code",
+  "disclosure": "code-drawn, no image model",
+  "viewport": [
+    480,
+    800
+  ],
+  "battle": [
+    22,
+    96,
+    458,
+    644
+  ],
+  "battle_area_increase_percent": 25.13,
+  "hero_body": [
+    240,
+    684
+  ],
+  "hero_feet": [
+    240,
+    720.3
+  ],
+  "hero_feet_on_bridge": true,
+  "hero_canvas": [
+    196,
+    624.6,
+    284,
+    730.2
+  ],
+  "source_count": 32,
+  "river_centerline_points": 261,
+  "minimum_visible_lower_water_area_logical_pixels": 24057.75,
+  "battle_water_or_foreground_overlap": 0,
+  "battle_or_hero_foliage_overlap_at_max_motion": 0,
+  "shader_author_displacement_maximum": [
+    3.7,
+    0.42
+  ],
+  "wind_angles_per_placement": 33,
+  "motion_placements": [
+    {
+      "index": 0,
+      "kind": "bough_left",
+      "full_motion_bbox": [
+        0.0,
+        12.5,
+        118.5,
+        87.5
+      ]
+    },
+    {
+      "index": 1,
+      "kind": "bough_right",
+      "full_motion_bbox": [
+        368.5,
+        12.5,
+        480.0,
+        87.5
+      ]
+    },
+    {
+      "index": 2,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        0.0,
+        214.0,
+        15.0,
+        243.5
+      ]
+    },
+    {
+      "index": 3,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        0.0,
+        336.0,
+        17.0,
+        368.0
+      ]
+    },
+    {
+      "index": 4,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        0.0,
+        463.0,
+        16.0,
+        493.5
+      ]
+    },
+    {
+      "index": 5,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        0.0,
+        570.5,
+        17.5,
+        602.0
+      ]
+    },
+    {
+      "index": 6,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        465.5,
+        224.5,
+        480.0,
+        255.0
+      ]
+    },
+    {
+      "index": 7,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        463.0,
+        345.0,
+        480.0,
+        376.5
+      ]
+    },
+    {
+      "index": 8,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        465.0,
+        468.5,
+        480.0,
+        498.5
+      ]
+    },
+    {
+      "index": 9,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        463.0,
+        579.0,
+        480.0,
+        608.5
+      ]
+    },
+    {
+      "index": 10,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        0.0,
+        675.5,
+        29.0,
+        731.0
+      ]
+    },
+    {
+      "index": 11,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        452.0,
+        676.0,
+        480.0,
+        732.5
+      ]
+    },
+    {
+      "index": 12,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        76.0,
+        715.5,
+        103.5,
+        759.0
+      ]
+    },
+    {
+      "index": 13,
+      "kind": "reed_clump",
+      "full_motion_bbox": [
+        376.0,
+        714.0,
+        403.0,
+        759.5
+      ]
+    },
+    {
+      "index": 14,
+      "kind": "sprig",
+      "full_motion_bbox": [
+        25.0,
+        734.5,
+        59.5,
+        761.5
+      ]
+    },
+    {
+      "index": 15,
+      "kind": "sprig",
+      "full_motion_bbox": [
+        119.5,
+        737.5,
+        152.5,
+        762.0
+      ]
+    },
+    {
+      "index": 16,
+      "kind": "sprig",
+      "full_motion_bbox": [
+        328.5,
+        738.0,
+        359.5,
+        761.5
+      ]
+    },
+    {
+      "index": 17,
+      "kind": "sprig",
+      "full_motion_bbox": [
+        421.0,
+        734.5,
+        455.0,
+        760.5
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "forest",
+      "background_alpha": "opaque",
+      "path_count": 2185,
+      "foreground": "foreground_forest.svg",
+      "foreground_battle_or_actor_overlap": 0,
+      "foliage_kinds": [
+        "bough_left",
+        "bough_right",
+        "reed_clump",
+        "sprig"
+      ],
+      "visible_foliage": 18,
+      "drifting_leaves": true,
+      "visible_lower_water_area_logical_pixels": 24153.5,
+      "visible_water_above_lower_river": 87.75,
+      "props": 10,
+      "actor_or_battle_prop_overlap": 0
+    },
+    {
+      "id": "bamboo",
+      "background_alpha": "opaque",
+      "path_count": 1598,
+      "foreground": "foreground_bamboo.svg",
+      "foreground_battle_or_actor_overlap": 0,
+      "foliage_kinds": [
+        "reed_clump",
+        "sprig"
+      ],
+      "visible_foliage": 16,
+      "drifting_leaves": false,
+      "visible_lower_water_area_logical_pixels": 24808.5,
+      "visible_water_above_lower_river": 91.5,
+      "props": 10,
+      "actor_or_battle_prop_overlap": 0
+    },
+    {
+      "id": "meadow",
+      "background_alpha": "opaque",
+      "path_count": 324,
+      "foreground": "foreground_meadow.svg",
+      "foreground_battle_or_actor_overlap": 0,
+      "foliage_kinds": [
+        "reed_clump",
+        "sprig"
+      ],
+      "visible_foliage": 16,
+      "drifting_leaves": false,
+      "visible_lower_water_area_logical_pixels": 25244.25,
+      "visible_water_above_lower_river": 91.5,
+      "props": 10,
+      "actor_or_battle_prop_overlap": 0
+    },
+    {
+      "id": "ruins",
+      "background_alpha": "opaque",
+      "path_count": 393,
+      "foreground": "foreground_ruins.svg",
+      "foreground_battle_or_actor_overlap": 0,
+      "foliage_kinds": [
+        "reed_clump",
+        "sprig"
+      ],
+      "visible_foliage": 16,
+      "drifting_leaves": false,
+      "visible_lower_water_area_logical_pixels": 24218.0,
+      "visible_water_above_lower_river": 91.5,
+      "props": 10,
+      "actor_or_battle_prop_overlap": 0
+    },
+    {
+      "id": "autumn",
+      "background_alpha": "opaque",
+      "path_count": 519,
+      "foreground": "foreground_autumn.svg",
+      "foreground_battle_or_actor_overlap": 0,
+      "foliage_kinds": [
+        "bough_left",
+        "bough_right",
+        "reed_clump",
+        "sprig"
+      ],
+      "visible_foliage": 18,
+      "drifting_leaves": true,
+      "visible_lower_water_area_logical_pixels": 24308.75,
+      "visible_water_above_lower_river": 91.5,
+      "props": 10,
+      "actor_or_battle_prop_overlap": 0
+    },
+    {
+      "id": "canyon",
+      "background_alpha": "opaque",
+      "path_count": 175,
+      "foreground": "foreground_canyon.svg",
+      "foreground_battle_or_actor_overlap": 0,
+      "foliage_kinds": [
+        "reed_clump"
+      ],
+      "visible_foliage": 12,
+      "drifting_leaves": false,
+      "visible_lower_water_area_logical_pixels": 24080.0,
+      "visible_water_above_lower_river": 72.25,
+      "props": 8,
+      "actor_or_battle_prop_overlap": 0
+    },
+    {
+      "id": "marsh",
+      "background_alpha": "opaque",
+      "path_count": 824,
+      "foreground": "foreground_marsh.svg",
+      "foreground_battle_or_actor_overlap": 0,
+      "foliage_kinds": [
+        "reed_clump",
+        "sprig"
+      ],
+      "visible_foliage": 16,
+      "drifting_leaves": false,
+      "visible_lower_water_area_logical_pixels": 24700.0,
+      "visible_water_above_lower_river": 92.25,
+      "props": 10,
+      "actor_or_battle_prop_overlap": 0
+    },
+    {
+      "id": "cavern",
+      "background_alpha": "opaque",
+      "path_count": 173,
+      "foreground": "foreground_cavern.svg",
+      "foreground_battle_or_actor_overlap": 0,
+      "foliage_kinds": [],
+      "visible_foliage": 0,
+      "drifting_leaves": false,
+      "visible_lower_water_area_logical_pixels": 24348.5,
+      "visible_water_above_lower_river": 63.0,
+      "props": 10,
+      "actor_or_battle_prop_overlap": 0
+    },
+    {
+      "id": "snow",
+      "background_alpha": "opaque",
+      "path_count": 430,
+      "foreground": "foreground_snow.svg",
+      "foreground_battle_or_actor_overlap": 0,
+      "foliage_kinds": [
+        "reed_clump"
+      ],
+      "visible_foliage": 12,
+      "drifting_leaves": false,
+      "visible_lower_water_area_logical_pixels": 24057.75,
+      "visible_water_above_lower_river": 54.5,
+      "props": 8,
+      "actor_or_battle_prop_overlap": 0
+    },
+    {
+      "id": "sanctuary",
+      "background_alpha": "opaque",
+      "path_count": 144,
+      "foreground": "foreground_sanctuary.svg",
+      "foreground_battle_or_actor_overlap": 0,
+      "foliage_kinds": [
+        "reed_clump",
+        "sprig"
+      ],
+      "visible_foliage": 16,
+      "drifting_leaves": false,
+      "visible_lower_water_area_logical_pixels": 24390.25,
+      "visible_water_above_lower_river": 60.75,
+      "props": 10,
+      "actor_or_battle_prop_overlap": 0
+    }
+  ],
+  "failures": []
+}

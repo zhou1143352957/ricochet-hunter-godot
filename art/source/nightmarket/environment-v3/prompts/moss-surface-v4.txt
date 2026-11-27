@@ -1,0 +1,10 @@
+Use case: stylized-concept
+Asset type: flat, opaque moss base-color surface texture for solid three-dimensional moss clumps placed inside stone joints in Blender.
+
+Reference-image roles: use Image 1, the approved open-battle-v4.png, for the restrained moss color family among the old stone paving and the mature hand-painted finish. Use Image 2, the approved slot-machine-v1.png, only for the care and subtlety of painted material handling. Ignore its machine, bronze, lacquer, jade, and gemstones. The intended material is organic matte moss, without polished jade or jewel-like translucency.
+
+Primary request: create one continuous 1024x1024 square of moss albedo, filling every pixel with moss surface color. Use dark olive green and muted gray-green as the dominant colors, with a few restrained yellow-green granules. Paint small irregular moss grains and fine soft fibre patterns with quiet, natural color variation. Keep the mature painterly treatment tactile, subdued, and readable at small gameplay size. Distribute detail naturally, without obvious repeated symbols, large isolated motifs, or bright speckle noise.
+
+Material contract: output unlit base color only. All variation expresses moss pigmentation rather than illumination or implied directional depth. The resulting Blender material is opaque, non-metallic, and highly rough. Geometry provides the actual clump thickness and surface relief; this image does not depict individual detached clumps or flat cutout silhouettes. Keep brightness free of lighting gradients, highlights, cast shadows, ambient-occlusion darkening, and emission.
+
+Output: one full-bleed reusable square surface with compatible opposite edges. No transparency, alpha cutout, empty background, white border, white fringe, stone slabs, stone outlines, grout pattern, muddy trench, paving layout, scene, ground preview, architecture, grass blades, flowers, gemstones, perspective, horizon, glow, bloom, wet sheen, reflections, text, labels, logos, or watermark.

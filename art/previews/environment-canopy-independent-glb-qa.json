@@ -1,0 +1,512 @@
+{
+  "pass": true,
+  "scope": "Independent raw GLB comparison; no engine or file hashes",
+  "acceptance": "Exact vertex attributes and winding-preserving triangle attribute tuples; raw index order separately reported",
+  "before": "/tmp/ricochet-canopy-before.glb",
+  "current_path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/assets/models/environment.glb",
+  "baseline": {
+    "triangles": 19562,
+    "meshes": 14,
+    "mesh_nodes": 14,
+    "surfaces": 20,
+    "materials": 16,
+    "images": 1,
+    "embedded_png_bytes": 3827856,
+    "image_size": [
+      2048,
+      2048
+    ],
+    "bytes": 5309316,
+    "texture_info_count": 16,
+    "all_required_attributes": true,
+    "only_uv0": true,
+    "all_material_textures_texcoord0": true,
+    "nodes": {
+      "BrokenForestColumns": {
+        "triangles": 480,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Architecture_BrokenColumn"
+        ]
+      },
+      "DistantForestPainting": {
+        "triangles": 2,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Distant_ForestBackdrop"
+        ]
+      },
+      "EchoRuinsSharedGround": {
+        "triangles": 158,
+        "surfaces": 3,
+        "materials": [
+          "ENV_Stone_HandPaintFloor",
+          "ENV_Ground_PaintedForest",
+          "ENV_Ground_StoneThreshold"
+        ]
+      },
+      "ForestEdgeSoil": {
+        "triangles": 8,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Ground_PaintedForest"
+        ]
+      },
+      "ForestSideWater": {
+        "triangles": 208,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Water_PaintedStream"
+        ]
+      },
+      "ForestSlantLight": {
+        "triangles": 2,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Light_WarmForestRay"
+        ]
+      },
+      "ForestWarmWood": {
+        "triangles": 2352,
+        "surfaces": 2,
+        "materials": [
+          "ENV_Foliage_PaintedBark",
+          "ENV_Architecture_WoodEndgrain"
+        ]
+      },
+      "MossBoundaryRocks": {
+        "triangles": 800,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Rock_MossSurface"
+        ]
+      },
+      "RuinLowStoneFrame": {
+        "triangles": 2112,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Frame_SoftStone"
+        ]
+      },
+      "ForestPaintedCrowns": {
+        "triangles": 5824,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Foliage_PaintedCanopy"
+        ]
+      },
+      "OverheadCanopyShadowLeaves": {
+        "triangles": 200,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Foliage_PaintedLeaf"
+        ]
+      },
+      "FernLeafClusters": {
+        "triangles": 5040,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Foliage_PaintedLeaf"
+        ]
+      },
+      "FlowerHeads": {
+        "triangles": 768,
+        "surfaces": 3,
+        "materials": [
+          "ENV_Foliage_PaintedLeaf",
+          "ENV_Flower_Gold",
+          "ENV_Flower_Cream"
+        ]
+      },
+      "WoodlandMushrooms": {
+        "triangles": 1608,
+        "surfaces": 2,
+        "materials": [
+          "ENV_Flower_Cream",
+          "ENV_Fungi_WarmCaps"
+        ]
+      }
+    }
+  },
+  "current": {
+    "triangles": 19954,
+    "meshes": 14,
+    "mesh_nodes": 14,
+    "surfaces": 22,
+    "materials": 17,
+    "images": 1,
+    "embedded_png_bytes": 3856191,
+    "image_size": [
+      2048,
+      2048
+    ],
+    "bytes": 5365792,
+    "texture_info_count": 17,
+    "all_required_attributes": true,
+    "only_uv0": true,
+    "all_material_textures_texcoord0": true,
+    "nodes": {
+      "BrokenForestColumns": {
+        "triangles": 480,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Architecture_BrokenColumn"
+        ]
+      },
+      "DistantForestPainting": {
+        "triangles": 2,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Distant_ForestBackdrop"
+        ]
+      },
+      "EchoRuinsSharedGround": {
+        "triangles": 158,
+        "surfaces": 3,
+        "materials": [
+          "ENV_Stone_HandPaintFloor",
+          "ENV_Ground_PaintedForest",
+          "ENV_Ground_StoneThreshold"
+        ]
+      },
+      "ForestEdgeSoil": {
+        "triangles": 8,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Ground_PaintedForest"
+        ]
+      },
+      "ForestSideWater": {
+        "triangles": 208,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Water_PaintedStream"
+        ]
+      },
+      "ForestSlantLight": {
+        "triangles": 2,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Light_WarmForestRay"
+        ]
+      },
+      "ForestWarmWood": {
+        "triangles": 2352,
+        "surfaces": 2,
+        "materials": [
+          "ENV_Foliage_PaintedBark",
+          "ENV_Architecture_WoodEndgrain"
+        ]
+      },
+      "MossBoundaryRocks": {
+        "triangles": 800,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Rock_MossSurface"
+        ]
+      },
+      "RuinLowStoneFrame": {
+        "triangles": 2112,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Frame_SoftStone"
+        ]
+      },
+      "ForestPaintedCrowns": {
+        "triangles": 6216,
+        "surfaces": 3,
+        "materials": [
+          "ENV_Foliage_PaintedCanopy",
+          "ENV_Foliage_WarmFramingCanopy",
+          "ENV_Foliage_PaintedLeaf"
+        ]
+      },
+      "OverheadCanopyShadowLeaves": {
+        "triangles": 200,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Foliage_PaintedLeaf"
+        ]
+      },
+      "FernLeafClusters": {
+        "triangles": 5040,
+        "surfaces": 1,
+        "materials": [
+          "ENV_Foliage_PaintedLeaf"
+        ]
+      },
+      "FlowerHeads": {
+        "triangles": 768,
+        "surfaces": 3,
+        "materials": [
+          "ENV_Foliage_PaintedLeaf",
+          "ENV_Flower_Gold",
+          "ENV_Flower_Cream"
+        ]
+      },
+      "WoodlandMushrooms": {
+        "triangles": 1608,
+        "surfaces": 2,
+        "materials": [
+          "ENV_Flower_Cream",
+          "ENV_Fungi_WarmCaps"
+        ]
+      }
+    }
+  },
+  "unchanged_node_transforms_and_hierarchy": 18,
+  "unchanged_mesh_data": {
+    "exactly_matching_meshes": [
+      "BrokenForestColumns",
+      "DistantForestPainting",
+      "EchoRuinsSharedGround",
+      "ForestEdgeSoil",
+      "ForestSideWater",
+      "ForestSlantLight",
+      "ForestWarmWood",
+      "MossBoundaryRocks",
+      "RuinLowStoneFrame",
+      "OverheadCanopyShadowLeaves",
+      "FernLeafClusters",
+      "WoodlandMushrooms"
+    ],
+    "mesh_count": 12,
+    "exact_attribute_meshes": [
+      "BrokenForestColumns",
+      "DistantForestPainting",
+      "EchoRuinsSharedGround",
+      "ForestEdgeSoil",
+      "ForestSideWater",
+      "ForestSlantLight",
+      "ForestWarmWood",
+      "MossBoundaryRocks",
+      "RuinLowStoneFrame",
+      "OverheadCanopyShadowLeaves",
+      "FernLeafClusters",
+      "FlowerHeads",
+      "WoodlandMushrooms"
+    ],
+    "exact_attribute_mesh_count": 13,
+    "attribute_streams": 76,
+    "index_streams": 19,
+    "numeric_components_compared": 396006,
+    "index_order_changes": [
+      {
+        "node": "FlowerHeads",
+        "material": "ENV_Flower_Gold",
+        "index_count": 864,
+        "triangle_count": 288,
+        "different_index_scalar_positions": 648,
+        "different_triangle_row_positions": 216,
+        "sorted_exact_index_triangles_equal": true
+      }
+    ],
+    "strict_raw_stream_equality": false,
+    "all_winding_preserving_triangle_attribute_tuples_equal": true
+  },
+  "water_uv_bounds_unchanged": true,
+  "water_uv_bounds": {
+    "ENV_Water_PaintedStream": {
+      "min": [
+        0.30517578125,
+        0.71923828125
+      ],
+      "max": [
+        0.44482421875,
+        0.92138671875
+      ]
+    }
+  },
+  "new_canopy_uv_bounds": {
+    "min": [
+      0.61767578125,
+      0.93798828125
+    ],
+    "max": [
+      0.99169921875,
+      0.99169921875
+    ]
+  },
+  "uv_convention": "Raw glTF TEXCOORD_0 uses image-top origin; Blender V is flipped during export",
+  "crown_surface_triangles": {
+    "ENV_Foliage_PaintedCanopy": 5376,
+    "ENV_Foliage_WarmFramingCanopy": 720,
+    "ENV_Foliage_PaintedLeaf": 120
+  },
+  "new_canopy_white_vertex_multiplier_and_factor": true,
+  "budget_headroom": {
+    "triangles": 46,
+    "meshes": 0,
+    "surfaces": 2
+  },
+  "atlas_pixel_qa": {
+    "pass": true,
+    "provenance": {
+      "executed_by": "/root/forest_art_animation/final_glb_check/canopy_pixel_review",
+      "command": "/Users/zhoujie/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 /tmp/ricochet-canopy-pixel-review.py",
+      "reported_exit_code": 0,
+      "reported_warnings": []
+    },
+    "scope": "Pillow pixel equality; no file hashes",
+    "before": "/tmp/ricochet-canopy-before-atlas.png",
+    "current": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/environment_atlas.png",
+    "image_size": [
+      2048,
+      2048
+    ],
+    "image_mode": "RGB",
+    "image_format": "PNG",
+    "different_pixels": 86016,
+    "difference_bbox": [
+      1264,
+      1920,
+      2032,
+      2032
+    ],
+    "different_pixels_outside_canopy": 0,
+    "old_regions": {
+      "paving": {
+        "rect": [
+          16,
+          16,
+          1232,
+          1448
+        ],
+        "different_pixels": 0
+      },
+      "threshold": {
+        "rect": [
+          16,
+          1472,
+          608,
+          1888
+        ],
+        "different_pixels": 0
+      },
+      "frame": {
+        "rect": [
+          1264,
+          16,
+          1648,
+          272
+        ],
+        "different_pixels": 0
+      },
+      "column": {
+        "rect": [
+          1664,
+          16,
+          2032,
+          272
+        ],
+        "different_pixels": 0
+      },
+      "forest": {
+        "rect": [
+          16,
+          1904,
+          1232,
+          2032
+        ],
+        "different_pixels": 0
+      },
+      "distant": {
+        "rect": [
+          1264,
+          288,
+          2032,
+          704
+        ],
+        "different_pixels": 0
+      },
+      "crown": {
+        "rect": [
+          1264,
+          720,
+          1648,
+          1120
+        ],
+        "different_pixels": 0
+      },
+      "bark": {
+        "rect": [
+          1664,
+          720,
+          2032,
+          1120
+        ],
+        "different_pixels": 0
+      },
+      "leaf": {
+        "rect": [
+          1264,
+          1136,
+          1648,
+          1520
+        ],
+        "different_pixels": 0
+      },
+      "rock": {
+        "rect": [
+          1664,
+          1136,
+          2032,
+          1520
+        ],
+        "different_pixels": 0
+      },
+      "water": {
+        "rect": [
+          624,
+          1472,
+          912,
+          1888
+        ],
+        "different_pixels": 0
+      },
+      "gold": {
+        "rect": [
+          928,
+          1472,
+          1232,
+          1680
+        ],
+        "different_pixels": 0
+      },
+      "petal": {
+        "rect": [
+          928,
+          1696,
+          1232,
+          1888
+        ],
+        "different_pixels": 0
+      },
+      "endgrain": {
+        "rect": [
+          1264,
+          1536,
+          1648,
+          1904
+        ],
+        "different_pixels": 0
+      },
+      "mushroom": {
+        "rect": [
+          1664,
+          1536,
+          2032,
+          1904
+        ],
+        "different_pixels": 0
+      }
+    },
+    "embedded_png": {
+      "name": "environment_atlas",
+      "buffer_view": 5,
+      "bytes": 3856191,
+      "different_pixels_from_current_source_atlas": 0
+    }
+  },
+  "atlas_pixel_qa_path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/environment-canopy-independent-atlas-qa.json"
+}

@@ -1,0 +1,230 @@
+{
+  "status": "research-sample-rendered-needs-art-review",
+  "production_integration": false,
+  "local_blender": {
+    "version": "5.3.0",
+    "executable": "/Applications/Blender.app/Contents/MacOS/Blender",
+    "mcp_available": true
+  },
+  "forest": {
+    "blend": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/forest-study.blend",
+    "rendered_image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/forest-study.png",
+    "image_resolution": [
+      960,
+      1600
+    ],
+    "engine": "CYCLES",
+    "samples": 40,
+    "png_bytes": 1651632,
+    "blend_bytes": 1759749,
+    "source_scene_mcp_counts": {
+      "objects": 2420,
+      "meshes": 2001,
+      "materials": 30,
+      "images": 0,
+      "triangles": 201922,
+      "vertices": 116355,
+      "texture_bytes": 0,
+      "armatures": 0,
+      "actions": 0
+    },
+    "build_material_data_blocks": 34,
+    "material_count_note": "The build metadata counts 34 material data blocks at creation. Reopening the saved scene retains 30 used material data blocks.",
+    "triangle_count_note": "The source MCP count is the reported mesh total. Curves have not been converted into the source scene's export budget.",
+    "bridge_anchor": {
+      "object": "HunterFootPlacement",
+      "world": [
+        0,
+        -6.252420425415039,
+        0.5099999904632568
+      ],
+      "projection_resolution": [
+        480,
+        800
+      ],
+      "projected_pixel": [
+        240,
+        720.3000903129578
+      ]
+    }
+  },
+  "turnaround": {
+    "blend": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/tree-turnaround.blend",
+    "contact_sheet": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/tree-turnaround-contact.png",
+    "contact_sheet_resolution": [
+      1092,
+      1276
+    ],
+    "source_collection": "GrandOakLeft",
+    "model_objects": 202,
+    "evaluated_model_triangles": 15820,
+    "model_bounds": {
+      "min": [
+        -9.83588695526123,
+        1.5430405139923096,
+        0.03308767080307007
+      ],
+      "max": [
+        -2.9110634326934814,
+        6.0526628494262695,
+        7.465674877166748
+      ]
+    },
+    "studio_floor_z": 0.025087670803070068,
+    "engine": "CYCLES",
+    "samples": 32,
+    "views": [
+      {
+        "view": "front",
+        "image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/tree-views/oak-front.png",
+        "resolution": [
+          512,
+          512
+        ],
+        "camera": "Oak_front",
+        "position": [
+          -6.373475074768066,
+          -20.822341918945312,
+          8.090585708618164
+        ],
+        "target": [
+          -6.373475074768066,
+          3.7978515625,
+          3.7493813037872314
+        ],
+        "elevation_degrees": 10,
+        "horizontal_direction": [
+          0,
+          -1
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 11.504654787890612
+      },
+      {
+        "view": "side",
+        "image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/tree-views/oak-side.png",
+        "resolution": [
+          512,
+          512
+        ],
+        "camera": "Oak_side",
+        "position": [
+          18.246719360351562,
+          3.7978515625,
+          8.090585708618164
+        ],
+        "target": [
+          -6.373475074768066,
+          3.7978515625,
+          3.7493813037872314
+        ],
+        "elevation_degrees": 10,
+        "horizontal_direction": [
+          1,
+          0
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 11.504654787890612
+      },
+      {
+        "view": "back",
+        "image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/tree-views/oak-back.png",
+        "resolution": [
+          512,
+          512
+        ],
+        "camera": "Oak_back",
+        "position": [
+          -6.373475074768066,
+          28.418045043945312,
+          8.090585708618164
+        ],
+        "target": [
+          -6.373475074768066,
+          3.7978515625,
+          3.7493813037872314
+        ],
+        "elevation_degrees": 10,
+        "horizontal_direction": [
+          0,
+          1
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 11.504654787890612
+      },
+      {
+        "view": "three-quarter",
+        "image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/tree-views/oak-three-quarter.png",
+        "resolution": [
+          512,
+          512
+        ],
+        "camera": "Oak_three-quarter",
+        "position": [
+          10.238099098205566,
+          -12.813722610473633,
+          12.299884796142578
+        ],
+        "target": [
+          -6.373475074768066,
+          3.7978515625,
+          3.7493813037872314
+        ],
+        "elevation_degrees": 20,
+        "horizontal_direction": [
+          1,
+          -1
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 11.504654787890612
+      }
+    ],
+    "method": "Orbit four orthographic cameras around one unchanged model; no geometry is regenerated between views.",
+    "axis_convention": "Front is -Y, side is +X, back is +Y; front/side/back use a 10 degree elevated model-study camera.",
+    "geometry_note": "15,820 triangles includes evaluated curve meshes. The 7,182 MCP mesh count includes the paper studio floor and excludes curve meshes.",
+    "texture_inspection": {
+      "images": [
+        {
+          "name": "Render Result",
+          "source": "VIEWER",
+          "filepath": "",
+          "size": [
+            0,
+            0
+          ]
+        }
+      ],
+      "image_texture_nodes": []
+    }
+  },
+  "reference": {
+    "image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/references/riverbank-oak-turnaround.png",
+    "model": "gpt-image-2.5-flare",
+    "service": "Configured image generation service; no claim of on-device model inference.",
+    "use": "Upper-left reference guides crown layers, bark and roots. No image pixels are applied to model textures.",
+    "limitation": "Generated panels are similar frontal views and do not constitute consistent engineering turnarounds."
+  },
+  "completed_checks": [
+    "Blender MCP confirmed local Blender 5.3.0.",
+    "Forest PNG was rendered with Blender and opened for visual inspection; Pillow confirmed 960 x 1600.",
+    "All four tree PNG files were rendered from one model and Pillow confirmed 512 x 512.",
+    "Saved forest and tree .blend files were reopened using Blender scene inspection.",
+    "Tree material inspection found no image texture nodes; the only image data block is the empty Render Result viewer.",
+    "Tree contact-sheet ground gap was reproduced and corrected using actual evaluated mesh vertex heights.",
+    "Revised four-view contact sheet was opened and visually inspected."
+  ],
+  "visual_review": {
+    "forest_visible": [
+      "Individual wooden bridge planks, grain grooves and pegs",
+      "Continuous bottom river strip and bank stones",
+      "Geometric leaves, ferns, grasses and warm shadows"
+    ],
+    "remaining_art_issues": [
+      "The central clearing has sparse detail",
+      "Far tree silhouettes are simplified",
+      "Layered tree crowns are too flat to qualify as the intended finished foliage",
+      "Back and side bark detail is sparse"
+    ],
+    "scope_limit": "This directory contains a still environment and tree study. It does not deliver animated water, wind animation, characters, skills, audio or runtime assets."
+  }
+}

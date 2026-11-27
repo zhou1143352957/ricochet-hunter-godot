@@ -1,0 +1,310 @@
+{
+  "status": "pass",
+  "renderer": "resvg-py",
+  "art_source": "authored SVG paths",
+  "asset_count": 12,
+  "checks": [
+    "Python AST",
+    "SVG XML",
+    "canvas and anchor",
+    "transparent edges",
+    "prohibited nodes",
+    "3x raster"
+  ],
+  "stone_display_widths": [
+    26,
+    34,
+    42
+  ],
+  "stone_rendering": "alpha-cropped modules with alternating row orientation",
+  "files": [
+    {
+      "name": "fx_fire",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "preview_size": [
+        288,
+        288
+      ],
+      "alpha_bbox": [
+        25,
+        20,
+        263,
+        275
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 7,
+      "independent_rocks": 0
+    },
+    {
+      "name": "fx_ice",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "preview_size": [
+        288,
+        288
+      ],
+      "alpha_bbox": [
+        24,
+        17,
+        264,
+        268
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 12,
+      "independent_rocks": 0
+    },
+    {
+      "name": "fx_storm",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "preview_size": [
+        288,
+        288
+      ],
+      "alpha_bbox": [
+        16,
+        28,
+        275,
+        266
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 9,
+      "independent_rocks": 0
+    },
+    {
+      "name": "fx_spark",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "preview_size": [
+        288,
+        288
+      ],
+      "alpha_bbox": [
+        21,
+        21,
+        267,
+        267
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 3,
+      "independent_rocks": 0
+    },
+    {
+      "name": "fx_fire_trail",
+      "canvas": [
+        144,
+        56
+      ],
+      "anchor": [
+        126,
+        28
+      ],
+      "preview_size": [
+        432,
+        168
+      ],
+      "alpha_bbox": [
+        21,
+        33,
+        414,
+        141
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 6,
+      "independent_rocks": 0
+    },
+    {
+      "name": "fx_ice_trail",
+      "canvas": [
+        144,
+        56
+      ],
+      "anchor": [
+        126,
+        28
+      ],
+      "preview_size": [
+        432,
+        168
+      ],
+      "alpha_bbox": [
+        21,
+        22,
+        417,
+        138
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 7,
+      "independent_rocks": 0
+    },
+    {
+      "name": "fx_storm_arc",
+      "canvas": [
+        128,
+        96
+      ],
+      "anchor": [
+        64,
+        48
+      ],
+      "preview_size": [
+        384,
+        288
+      ],
+      "alpha_bbox": [
+        12,
+        9,
+        362,
+        266
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 4,
+      "independent_rocks": 0
+    },
+    {
+      "name": "fx_impact",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "preview_size": [
+        384,
+        384
+      ],
+      "alpha_bbox": [
+        32,
+        35,
+        345,
+        349
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 5,
+      "independent_rocks": 0
+    },
+    {
+      "name": "stone_cap",
+      "canvas": [
+        64,
+        28
+      ],
+      "anchor": [
+        32,
+        14
+      ],
+      "preview_size": [
+        192,
+        84
+      ],
+      "alpha_bbox": [
+        7,
+        7,
+        185,
+        77
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 20,
+      "independent_rocks": 3
+    },
+    {
+      "name": "stone_course",
+      "canvas": [
+        64,
+        32
+      ],
+      "anchor": [
+        32,
+        16
+      ],
+      "preview_size": [
+        192,
+        96
+      ],
+      "alpha_bbox": [
+        7,
+        4,
+        185,
+        89
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 20,
+      "independent_rocks": 3
+    },
+    {
+      "name": "stone_base",
+      "canvas": [
+        64,
+        28
+      ],
+      "anchor": [
+        32,
+        14
+      ],
+      "preview_size": [
+        192,
+        84
+      ],
+      "alpha_bbox": [
+        7,
+        10,
+        185,
+        80
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 22,
+      "independent_rocks": 4
+    },
+    {
+      "name": "stone_chip",
+      "canvas": [
+        48,
+        32
+      ],
+      "anchor": [
+        24,
+        16
+      ],
+      "preview_size": [
+        144,
+        96
+      ],
+      "alpha_bbox": [
+        7,
+        7,
+        137,
+        89
+      ],
+      "transparent_outer_edge": true,
+      "path_count": 16,
+      "independent_rocks": 4
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "courtyard": {
+    "size": [
+      1216,
+      1432
+    ],
+    "mode": "RGB",
+    "viewBox": "0 0 408 468",
+    "preserveAspectRatio": "none",
+    "paths": 131
+  },
+  "threshold": {
+    "size": [
+      592,
+      416
+    ],
+    "mode": "RGB",
+    "viewBox": "0 0 105 100",
+    "preserveAspectRatio": "none",
+    "paths": 17
+  },
+  "junction": {
+    "courtyard_design_x": [
+      151.5,
+      256.5
+    ],
+    "entrance_design_size": [
+      105,
+      100.46148
+    ],
+    "shared_rgb": [
+      203,
+      210,
+      183
+    ],
+    "sampled_courtyard_strip": [
+      452,
+      1402,
+      765,
+      1432
+    ],
+    "sampled_entrance_strip": [
+      0,
+      0,
+      592,
+      41
+    ],
+    "uninterrupted_color": true
+  }
+}

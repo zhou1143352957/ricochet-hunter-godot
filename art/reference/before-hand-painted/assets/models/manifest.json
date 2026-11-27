@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "units": "metres",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "authored_in": "5.1.1",
+  "assets": [
+    {
+      "asset": "hunter",
+      "path": "res://assets/models/hunter.glb",
+      "root": "Hunter",
+      "bounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.3210024833679199
+        ],
+        "max": [
+          0.5,
+          1.7302948236465454,
+          0.3210024833679199
+        ]
+      },
+      "center_y": 0.8764389225839357,
+      "height": 1.730294719178059,
+      "width": 1.0,
+      "triangles": 1872,
+      "mesh_nodes": 6,
+      "material_count": 7,
+      "materials": [
+        "Hunter_DetailInk",
+        "Hunter_EyeSurface",
+        "Hunter_FaceSkin",
+        "Hunter_ToonFabric",
+        "Hunter_ToonLeather",
+        "Hunter_ToonMetal",
+        "Hunter_ToonWood"
+      ],
+      "parts": [
+        "Body",
+        "Cape",
+        "Charm",
+        "Head",
+        "LeftArm",
+        "RightArm"
+      ],
+      "bytes": 251904,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        512,
+        512
+      ],
+      "texture_path": "res://assets/textures/characters/hunter-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art",
+      "surface_count": 17
+    },
+    {
+      "asset": "slime",
+      "path": "res://assets/models/slime.glb",
+      "root": "Slime",
+      "bounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.3487587869167328
+        ],
+        "max": [
+          0.5,
+          1.0813277959823608,
+          0.3487587869167328
+        ]
+      },
+      "center_y": 0.43010752357379706,
+      "height": 1.0813277171658364,
+      "width": 1.0,
+      "triangles": 464,
+      "mesh_nodes": 3,
+      "material_count": 3,
+      "materials": [
+        "Slime_DetailInk",
+        "Slime_EyeSurface",
+        "Slime_ToonLeaf"
+      ],
+      "parts": [
+        "Body",
+        "Crown",
+        "Head"
+      ],
+      "bytes": 57984,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        256,
+        256
+      ],
+      "texture_path": "res://assets/textures/characters/slime-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art",
+      "surface_count": 4
+    },
+    {
+      "asset": "golem",
+      "path": "res://assets/models/golem.glb",
+      "root": "Golem",
+      "bounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.2246192842721939
+        ],
+        "max": [
+          0.5,
+          1.0416243076324463,
+          0.2246192842721939
+        ]
+      },
+      "center_y": 0.4964467063684022,
+      "height": 1.0416244341038288,
+      "width": 1.0,
+      "triangles": 1200,
+      "mesh_nodes": 6,
+      "material_count": 5,
+      "materials": [
+        "Golem_AmberCore",
+        "Golem_DetailInk",
+        "Golem_EyeSurface",
+        "Golem_ToonFabric",
+        "Golem_ToonStone"
+      ],
+      "parts": [
+        "Body",
+        "Head",
+        "LeftArm",
+        "LeftShoulder",
+        "RightArm",
+        "RightShoulder"
+      ],
+      "bytes": 151652,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        256,
+        256
+      ],
+      "texture_path": "res://assets/textures/characters/golem-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art",
+      "surface_count": 13
+    },
+    {
+      "asset": "boss",
+      "path": "res://assets/models/boss.glb",
+      "root": "Boss",
+      "bounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.18129117786884308
+        ],
+        "max": [
+          0.5,
+          1.0191302299499512,
+          0.18129117786884308
+        ]
+      },
+      "center_y": 0.5272129833611053,
+      "height": 1.019130303681544,
+      "width": 1.0,
+      "triangles": 1552,
+      "mesh_nodes": 6,
+      "material_count": 5,
+      "materials": [
+        "Boss_AmberCore",
+        "Boss_DetailInk",
+        "Boss_EyeSurface",
+        "Boss_ToonFabric",
+        "Boss_ToonStone"
+      ],
+      "parts": [
+        "Body",
+        "Head",
+        "LeftArm",
+        "LeftShoulder",
+        "RightArm",
+        "RightShoulder"
+      ],
+      "bytes": 211240,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        512,
+        512
+      ],
+      "texture_path": "res://assets/textures/characters/boss-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art",
+      "surface_count": 14
+    },
+    {
+      "asset": "barrel",
+      "path": "res://assets/models/barrel.glb",
+      "root": "Barrel",
+      "bounds": {
+        "min": [
+          -0.4999999701976776,
+          0.0,
+          -0.5178570747375488
+        ],
+        "max": [
+          0.4999999701976776,
+          1.1510988473892212,
+          0.5178570747375488
+        ]
+      },
+      "center_y": 0.4464285444684637,
+      "height": 1.1510989238168294,
+      "width": 1.0,
+      "triangles": 814,
+      "mesh_nodes": 1,
+      "material_count": 5,
+      "materials": [
+        "Barrel_AmberCore",
+        "Barrel_DetailInk",
+        "Barrel_ToonFabric",
+        "Barrel_ToonMetal",
+        "Barrel_ToonWood"
+      ],
+      "parts": [
+        "Body"
+      ],
+      "bytes": 110392,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        256,
+        256
+      ],
+      "texture_path": "res://assets/textures/characters/barrel-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art",
+      "surface_count": 5
+    },
+    {
+      "asset": "pillar",
+      "path": "res://assets/models/pillar.glb",
+      "root": "Pillar",
+      "bounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.4999999701976776
+        ],
+        "max": [
+          0.5,
+          0.46999993920326233,
+          0.4999999701976776
+        ]
+      },
+      "center_y": 0.2399999776482582,
+      "height": 0.4699999466538429,
+      "width": 1.0,
+      "triangles": 248,
+      "mesh_nodes": 1,
+      "material_count": 2,
+      "materials": [
+        "Pillar_DetailInk",
+        "Pillar_ToonStone"
+      ],
+      "parts": [
+        "Body"
+      ],
+      "bytes": 31532,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        256,
+        256
+      ],
+      "texture_path": "res://assets/textures/characters/pillar-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art",
+      "surface_count": 2
+    }
+  ],
+  "total_bytes": 814704,
+  "total_triangles": 6150,
+  "note": "Original faceted low-poly geometry with restrained albedo atlases. COLOR_0 is a white multiplier. Runtime collision remains in the battle simulation."
+}

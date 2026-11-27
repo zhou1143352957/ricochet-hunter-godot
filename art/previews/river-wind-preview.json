@@ -1,0 +1,13 @@
+{
+  "source": "native Godot production render",
+  "frames": 96,
+  "resolution": [
+    480,
+    800
+  ],
+  "duration_ms": 7860,
+  "palette_colors": 256,
+  "dither": "none",
+  "bytes": 10800040,
+  "output": "art/previews/river-wind-native.gif"
+}

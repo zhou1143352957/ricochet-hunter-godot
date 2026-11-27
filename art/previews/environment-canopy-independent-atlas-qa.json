@@ -1,0 +1,169 @@
+{
+  "pass": true,
+  "provenance": {
+    "executed_by": "/root/forest_art_animation/final_glb_check/canopy_pixel_review",
+    "command": "/Users/zhoujie/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 /tmp/ricochet-canopy-pixel-review.py",
+    "reported_exit_code": 0,
+    "reported_warnings": []
+  },
+  "scope": "Pillow pixel equality; no file hashes",
+  "before": "/tmp/ricochet-canopy-before-atlas.png",
+  "current": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/environment_atlas.png",
+  "image_size": [
+    2048,
+    2048
+  ],
+  "image_mode": "RGB",
+  "image_format": "PNG",
+  "different_pixels": 86016,
+  "difference_bbox": [
+    1264,
+    1920,
+    2032,
+    2032
+  ],
+  "different_pixels_outside_canopy": 0,
+  "old_regions": {
+    "paving": {
+      "rect": [
+        16,
+        16,
+        1232,
+        1448
+      ],
+      "different_pixels": 0
+    },
+    "threshold": {
+      "rect": [
+        16,
+        1472,
+        608,
+        1888
+      ],
+      "different_pixels": 0
+    },
+    "frame": {
+      "rect": [
+        1264,
+        16,
+        1648,
+        272
+      ],
+      "different_pixels": 0
+    },
+    "column": {
+      "rect": [
+        1664,
+        16,
+        2032,
+        272
+      ],
+      "different_pixels": 0
+    },
+    "forest": {
+      "rect": [
+        16,
+        1904,
+        1232,
+        2032
+      ],
+      "different_pixels": 0
+    },
+    "distant": {
+      "rect": [
+        1264,
+        288,
+        2032,
+        704
+      ],
+      "different_pixels": 0
+    },
+    "crown": {
+      "rect": [
+        1264,
+        720,
+        1648,
+        1120
+      ],
+      "different_pixels": 0
+    },
+    "bark": {
+      "rect": [
+        1664,
+        720,
+        2032,
+        1120
+      ],
+      "different_pixels": 0
+    },
+    "leaf": {
+      "rect": [
+        1264,
+        1136,
+        1648,
+        1520
+      ],
+      "different_pixels": 0
+    },
+    "rock": {
+      "rect": [
+        1664,
+        1136,
+        2032,
+        1520
+      ],
+      "different_pixels": 0
+    },
+    "water": {
+      "rect": [
+        624,
+        1472,
+        912,
+        1888
+      ],
+      "different_pixels": 0
+    },
+    "gold": {
+      "rect": [
+        928,
+        1472,
+        1232,
+        1680
+      ],
+      "different_pixels": 0
+    },
+    "petal": {
+      "rect": [
+        928,
+        1696,
+        1232,
+        1888
+      ],
+      "different_pixels": 0
+    },
+    "endgrain": {
+      "rect": [
+        1264,
+        1536,
+        1648,
+        1904
+      ],
+      "different_pixels": 0
+    },
+    "mushroom": {
+      "rect": [
+        1664,
+        1536,
+        2032,
+        1904
+      ],
+      "different_pixels": 0
+    }
+  },
+  "embedded_png": {
+    "name": "environment_atlas",
+    "buffer_view": 5,
+    "bytes": 3856191,
+    "different_pixels_from_current_source_atlas": 0
+  }
+}

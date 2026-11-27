@@ -1,0 +1,14 @@
+Use case: stylized-concept
+Asset type: flat, opaque base-color surface texture for weathered bluestone geometry in Blender.
+
+Input images: Image 1 is the approved open-battle-v4.png and is the primary reference for the paving color, age, and hand-painted finish. Image 2 is the approved slot-machine-v1.png and is a supporting reference for material craft and painted wear. Use their surface treatment, without copying their composition or lighting.
+
+Art direction: match the old blue-gray paving material and mature hand-painted surface treatment in the approved open-battle-v4.png. Use the careful, tactile painted wear of slot-machine-v1.png as a finish reference while keeping the stone cool and muted. Reference names define the intended visual direction; the output is only a material surface, with no reference composition, architecture, objects, lettering, copper-red palette, or painted scene lighting.
+
+Primary request: create one continuous 1024x1024 square of aged bluestone albedo, filling the entire canvas. Use subdued slate blue-gray, dusty gray-blue, and gray-violet mineral color variations. Preserve broad quiet stone color areas with uneven hand-painted mottling, faint granular porosity, worn pale mineral flecks, and occasional darker mineral inclusions. Give the surface the character of an old walked-on market paving stone, with gentle abrasion and irregular weathering. Keep detail legible and controlled rather than smooth uniform plastic or dense photographic noise.
+
+Wear: add only a few fine, short, broken surface fracture marks and subtle mineral veins. Their color is muted gray, without black contouring, bevel highlights, or implied directional depth. Include sparse desaturated olive-gray moss-colored staining and faint brown-gray dirt discoloration, covering only small isolated areas. Wear varies naturally across the surface, without a central stain, a large crack network, bright speckles, saturated green patches, or obvious repeated motifs.
+
+Material contract: this is unlit base color only. All variation represents surface pigmentation, mineral color, abrasion, and staining. Keep brightness free of any directional lighting gradient. Slab outlines, uneven angular paving arrangements, chipped corners, physical cracks, bevels, thickness, recessed joints, normal relief, roughness, and contact shadows are authored separately in Blender. Do not draw individual stones, grout, joints, polygon boundaries, hexagonal cells, bricks, tile patterns, or a paving layout into this texture.
+
+Output: one full-bleed reusable square surface, with compatible opposite edges and no border or transparency. No perspective, scene, horizon, floor preview, object silhouette, decorative frame, text, dimension labels, watermark, bloom, glow, reflections, specular highlights, baked ambient occlusion, cast shadows, rim lighting, or vignette.

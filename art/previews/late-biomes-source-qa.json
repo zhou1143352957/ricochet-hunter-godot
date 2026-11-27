@@ -1,0 +1,90 @@
+{
+  "status": "pass",
+  "source": "SVG author studies",
+  "themes": [
+    {
+      "theme": "marsh",
+      "background_size": [
+        960,
+        1600
+      ],
+      "foreground_size": [
+        960,
+        1600
+      ],
+      "background_opaque": true,
+      "protected_regions_clear": [
+        "battle",
+        "hunter"
+      ],
+      "game_anchor": [
+        240,
+        684
+      ],
+      "hunter_feet": [
+        240,
+        720.3
+      ],
+      "source_study": "art/previews/late-biomes-marsh-study.png",
+      "lower_water_area": 24700.0,
+      "minimum_lower_water_area": 24000,
+      "occlusion": "bridge + chapter foreground + real props + visible foliage"
+    },
+    {
+      "theme": "cavern",
+      "background_size": [
+        960,
+        1600
+      ],
+      "foreground_size": [
+        960,
+        1600
+      ],
+      "background_opaque": true,
+      "protected_regions_clear": [
+        "battle",
+        "hunter"
+      ],
+      "game_anchor": [
+        240,
+        684
+      ],
+      "hunter_feet": [
+        240,
+        720.3
+      ],
+      "source_study": "art/previews/late-biomes-cavern-study.png",
+      "lower_water_area": 24348.5,
+      "minimum_lower_water_area": 24000,
+      "occlusion": "bridge + chapter foreground + real props + visible foliage"
+    },
+    {
+      "theme": "sanctuary",
+      "background_size": [
+        960,
+        1600
+      ],
+      "foreground_size": [
+        960,
+        1600
+      ],
+      "background_opaque": true,
+      "protected_regions_clear": [
+        "battle",
+        "hunter"
+      ],
+      "game_anchor": [
+        240,
+        684
+      ],
+      "hunter_feet": [
+        240,
+        720.3
+      ],
+      "source_study": "art/previews/late-biomes-sanctuary-study.png",
+      "lower_water_area": 24390.25,
+      "minimum_lower_water_area": 24000,
+      "occlusion": "bridge + chapter foreground + real props + visible foliage"
+    }
+  ]
+}

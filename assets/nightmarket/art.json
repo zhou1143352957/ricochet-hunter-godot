@@ -1,0 +1,221 @@
+{
+  "background": {
+    "path": "res://assets/nightmarket/plaza.png",
+    "size": [
+      1600,
+      900
+    ]
+  },
+  "machine": {
+    "path": "res://assets/nightmarket/machine_frame.png",
+    "size": [
+      480,
+      320
+    ],
+    "reels": [
+      [
+        96,
+        150,
+        71,
+        76
+      ],
+      [
+        179,
+        150,
+        71,
+        76
+      ],
+      [
+        262,
+        150,
+        71,
+        76
+      ]
+    ],
+    "lever": [
+      415,
+      133,
+      50,
+      144
+    ],
+    "ledger": [
+      104,
+      268,
+      218,
+      25
+    ]
+  },
+  "card_frame": {
+    "path": "res://assets/nightmarket/card_frame.png",
+    "size": [
+      160,
+      190
+    ]
+  },
+  "portraits": {
+    "guard": "res://assets/nightmarket/portraits/guard.png",
+    "spear": "res://assets/nightmarket/portraits/spear.png",
+    "gunner": "res://assets/nightmarket/portraits/gunner.png",
+    "fox": "res://assets/nightmarket/portraits/fox.png",
+    "bomber": "res://assets/nightmarket/portraits/bomber.png",
+    "ice": "res://assets/nightmarket/portraits/ice.png",
+    "lightning": "res://assets/nightmarket/portraits/lightning.png",
+    "blast": "res://assets/nightmarket/portraits/blast.png",
+    "heal": "res://assets/nightmarket/portraits/heal.png",
+    "barrier": "res://assets/nightmarket/portraits/barrier.png",
+    "repel": "res://assets/nightmarket/portraits/repel.png"
+  },
+  "actors": {
+    "guard": {
+      "path": "res://assets/nightmarket/masters/guard.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 100
+    },
+    "spear": {
+      "path": "res://assets/nightmarket/masters/spear.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 102
+    },
+    "gunner": {
+      "path": "res://assets/nightmarket/masters/gunner.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 100
+    },
+    "fox": {
+      "path": "res://assets/nightmarket/masters/fox.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 100
+    },
+    "bomber": {
+      "path": "res://assets/nightmarket/masters/bomber.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 98
+    },
+    "raider": {
+      "path": "res://assets/nightmarket/masters/raider.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 113
+    },
+    "imp": {
+      "path": "res://assets/nightmarket/masters/imp.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 77
+    },
+    "brute": {
+      "path": "res://assets/nightmarket/masters/brute.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 140
+    },
+    "shaman": {
+      "path": "res://assets/nightmarket/masters/shaman.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 103
+    },
+    "bulwark": {
+      "path": "res://assets/nightmarket/masters/bulwark.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 106
+    },
+    "sapper": {
+      "path": "res://assets/nightmarket/masters/sapper.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 106
+    },
+    "boss": {
+      "path": "res://assets/nightmarket/masters/boss.png",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        232
+      ],
+      "display_height": 156
+    }
+  },
+  "palette": {
+    "ink": "231c29",
+    "lacquer": "783427",
+    "gold": "c49753",
+    "paper": "f1dfb7",
+    "jade": "7fc6a0"
+  }
+}

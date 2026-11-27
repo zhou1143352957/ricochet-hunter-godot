@@ -1,0 +1,418 @@
+{
+  "background": {
+    "size": [
+      1600,
+      900
+    ],
+    "mode": "RGB"
+  },
+  "actors": {
+    "guard": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 45244,
+      "partial_alpha_pixels": 1038,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        67,
+        16,
+        220,
+        233
+      ]
+    },
+    "spear": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 52729,
+      "partial_alpha_pixels": 1357,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        37,
+        30,
+        244,
+        232
+      ]
+    },
+    "gunner": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 49635,
+      "partial_alpha_pixels": 1301,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        68,
+        16,
+        235,
+        233
+      ]
+    },
+    "fox": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 47330,
+      "partial_alpha_pixels": 1503,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        31,
+        16,
+        202,
+        233
+      ]
+    },
+    "bomber": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 42938,
+      "partial_alpha_pixels": 1323,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        34,
+        16,
+        231,
+        233
+      ]
+    },
+    "raider": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 53588,
+      "partial_alpha_pixels": 1517,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        73,
+        52,
+        244,
+        233
+      ]
+    },
+    "imp": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 52521,
+      "partial_alpha_pixels": 1506,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        59,
+        16,
+        212,
+        231
+      ]
+    },
+    "brute": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 49373,
+      "partial_alpha_pixels": 1268,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        63,
+        66,
+        244,
+        232
+      ]
+    },
+    "shaman": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 43715,
+      "partial_alpha_pixels": 2241,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        23,
+        16,
+        210,
+        233
+      ]
+    },
+    "bulwark": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 38759,
+      "partial_alpha_pixels": 1294,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        50,
+        22,
+        244,
+        234
+      ]
+    },
+    "sapper": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 50055,
+      "partial_alpha_pixels": 1399,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        60,
+        36,
+        244,
+        232
+      ]
+    },
+    "boss": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 44631,
+      "partial_alpha_pixels": 1683,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        40,
+        41,
+        244,
+        232
+      ]
+    }
+  },
+  "portraits": {
+    "guard": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 12183,
+      "partial_alpha_pixels": 625,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        11,
+        12,
+        149,
+        151
+      ]
+    },
+    "spear": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 20932,
+      "partial_alpha_pixels": 681,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        19,
+        32,
+        150,
+        129
+      ]
+    },
+    "gunner": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 16674,
+      "partial_alpha_pixels": 806,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        12,
+        16,
+        150,
+        145
+      ]
+    },
+    "fox": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 16702,
+      "partial_alpha_pixels": 904,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        10,
+        18,
+        150,
+        144
+      ]
+    },
+    "bomber": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 16469,
+      "partial_alpha_pixels": 724,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        10,
+        26,
+        150,
+        135
+      ]
+    },
+    "ice": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 13120,
+      "partial_alpha_pixels": 1145,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        6,
+        10,
+        154,
+        150
+      ]
+    },
+    "lightning": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 19874,
+      "partial_alpha_pixels": 1775,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        28,
+        6,
+        131,
+        154
+      ]
+    },
+    "blast": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 15251,
+      "partial_alpha_pixels": 1224,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        6,
+        6,
+        154,
+        153
+      ]
+    },
+    "heal": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 14257,
+      "partial_alpha_pixels": 1310,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        6,
+        9,
+        154,
+        151
+      ]
+    },
+    "barrier": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 15018,
+      "partial_alpha_pixels": 2586,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        6,
+        24,
+        154,
+        135
+      ]
+    },
+    "repel": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 18349,
+      "partial_alpha_pixels": 1575,
+      "visible_key_pixels": 0,
+      "visible_bounds": [
+        6,
+        32,
+        154,
+        128
+      ]
+    }
+  },
+  "machine": {
+    "size": [
+      480,
+      320
+    ],
+    "mode": "RGBA",
+    "transparent_pixels": 59891,
+    "partial_alpha_pixels": 6889,
+    "visible_key_pixels": 0,
+    "visible_bounds": [
+      0,
+      0,
+      462,
+      319
+    ],
+    "reel_alpha_max": [
+      0,
+      0,
+      0
+    ]
+  },
+  "card_frame": {
+    "size": [
+      160,
+      190
+    ],
+    "mode": "RGBA",
+    "transparent_pixels": 4988,
+    "partial_alpha_pixels": 2119,
+    "visible_key_pixels": 0,
+    "visible_bounds": [
+      1,
+      2,
+      159,
+      190
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+[
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 5.95,
+			"events_us": 0.541666666666667,
+			"present_us": 563.708333333333,
+			"rules_us": 16.725,
+			"ui_us": 48.1416666666667
+		},
+		"draw_calls": 171.0,
+		"fps": 50.0,
+		"primitives": 67468.0,
+		"stage": "animated",
+		"wall_mean_ms": 20.137775
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 5.65833333333333,
+			"events_us": 0.541666666666667,
+			"present_us": 547.566666666667,
+			"rules_us": 0.125,
+			"ui_us": 45.4416666666667
+		},
+		"draw_calls": 171.0,
+		"fps": 37.0,
+		"primitives": 67468.0,
+		"stage": "static_pose",
+		"wall_mean_ms": 26.4536166666667
+	},
+	{
+		"actors": 64,
+		"cpu_mean_us": {
+			"advance_us": 40.6416666666667,
+			"events_us": 0.633333333333333,
+			"present_us": 0.0416666666666667,
+			"rules_us": 0.116666666666667,
+			"ui_us": 58.7833333333333
+		},
+		"draw_calls": 171.0,
+		"fps": 75.0,
+		"primitives": 67468.0,
+		"stage": "no_present",
+		"wall_mean_ms": 13.3376916666667
+	}
+]

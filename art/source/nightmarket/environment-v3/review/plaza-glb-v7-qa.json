@@ -1,0 +1,289 @@
+{
+  "glb": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/plaza-structure-v7.glb",
+  "bytes": 16083060,
+  "runtime_integrated": false,
+  "meshes": [
+    {
+      "name": "FlagstonePavingMesh",
+      "node": "FlagstonePaving",
+      "vertices": 98294,
+      "triangles": 50572,
+      "primitives": 6,
+      "godot_height_range_metres": [
+        -0.11999999731779099,
+        0.0
+      ],
+      "issues": {
+        "nonfinite_values": 0,
+        "invalid_indices": 0,
+        "nonunit_normals": 0,
+        "degenerate_geometry_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "reversed_corner_normals": 0
+      }
+    },
+    {
+      "name": "RecessedJointMossMesh",
+      "node": "RecessedJointMoss",
+      "vertices": 200062,
+      "triangles": 97898,
+      "primitives": 1,
+      "godot_height_range_metres": [
+        -0.02800000086426735,
+        0.0024967999197542667
+      ],
+      "issues": {
+        "nonfinite_values": 0,
+        "invalid_indices": 0,
+        "nonunit_normals": 0,
+        "degenerate_geometry_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "reversed_corner_normals": 0
+      }
+    },
+    {
+      "name": "Cube",
+      "node": "RecessedStoneFoundation",
+      "vertices": 24,
+      "triangles": 12,
+      "primitives": 1,
+      "godot_height_range_metres": [
+        -0.18599999696016312,
+        -0.026000000536441803
+      ],
+      "issues": {
+        "nonfinite_values": 0,
+        "invalid_indices": 0,
+        "nonunit_normals": 0,
+        "degenerate_geometry_triangles": 0,
+        "degenerate_uv_triangles": 0,
+        "reversed_corner_normals": 0
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "BlueGrayFlagstoneTone0",
+      "base_color_factor": [
+        0.9399999976158142,
+        0.9599999785423279,
+        0.9700000286102295,
+        1
+      ],
+      "roughness": 0.8799999952316284,
+      "metallic": 0.0,
+      "alpha_mode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "BlueGrayFlagstoneTone1",
+      "base_color_factor": [
+        0.8799999952316284,
+        0.949999988079071,
+        1,
+        1
+      ],
+      "roughness": 0.8799999952316284,
+      "metallic": 0.0,
+      "alpha_mode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "BlueGrayFlagstoneTone2",
+      "base_color_factor": [
+        1,
+        0.9850000143051147,
+        0.9399999976158142,
+        1
+      ],
+      "roughness": 0.8799999952316284,
+      "metallic": 0.0,
+      "alpha_mode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "BlueGrayFlagstoneTone3",
+      "base_color_factor": [
+        0.7200000286102295,
+        0.7599999904632568,
+        0.8299999833106995,
+        1
+      ],
+      "roughness": 0.8799999952316284,
+      "metallic": 0.0,
+      "alpha_mode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "BlueGrayFlagstoneTone4",
+      "base_color_factor": [
+        0.9900000095367432,
+        0.8999999761581421,
+        0.7799999713897705,
+        1
+      ],
+      "roughness": 0.8799999952316284,
+      "metallic": 0.0,
+      "alpha_mode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "BlueGrayFlagstoneTone5",
+      "base_color_factor": [
+        0.8500000238418579,
+        0.8700000047683716,
+        0.8700000047683716,
+        1
+      ],
+      "roughness": 0.8799999952316284,
+      "metallic": 0.0,
+      "alpha_mode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "MutedOliveJointMoss",
+      "base_color_factor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness": 0.9800000190734863,
+      "metallic": 0.0,
+      "alpha_mode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "RecessedStoneFoundation",
+      "base_color_factor": [
+        0.17000000178813934,
+        0.1599999964237213,
+        0.14499999582767487,
+        1
+      ],
+      "roughness": 0.9800000190734863,
+      "metallic": 0.0,
+      "alpha_mode": "OPAQUE",
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "flagstone-normal-v7",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "bit_depth": 8,
+      "channels": "RGB",
+      "bytes": 135231
+    },
+    {
+      "name": "flagstone-basecolor-v7",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "bit_depth": 8,
+      "channels": "RGB",
+      "bytes": 2453578
+    },
+    {
+      "name": "moss-basecolor-v7",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "bit_depth": 8,
+      "channels": "RGB",
+      "bytes": 2456235
+    }
+  ],
+  "camera": {
+    "elevation_degrees": 55.00000251578662,
+    "godot_keep_height_size": 10.702096581459045,
+    "actor_projected_height_pixels": 81.99999746839268,
+    "anchors": [
+      {
+        "name": "Anchor_Camp",
+        "projected_pixels": [
+          184.99999548875667,
+          384.9998675526447
+        ],
+        "error_pixels": 0.00013252416100270595
+      },
+      {
+        "name": "Anchor_FieldBottomLeft",
+        "projected_pixels": [
+          209.99998295752505,
+          659.9998847370782
+        ],
+        "error_pixels": 0.00011651603790908754
+      },
+      {
+        "name": "Anchor_FieldBottomRight",
+        "projected_pixels": [
+          1550.000025062463,
+          659.9998847370782
+        ],
+        "error_pixels": 0.00011795621301858498
+      },
+      {
+        "name": "Anchor_FieldCentre",
+        "projected_pixels": [
+          880.0000040099941,
+          429.9998690581904
+        ],
+        "error_pixels": 0.00013100319670455358
+      },
+      {
+        "name": "Anchor_FieldTopLeft",
+        "projected_pixels": [
+          209.99998295752505,
+          199.99985748529616
+        ],
+        "error_pixels": 0.00014353009009533086
+      },
+      {
+        "name": "Anchor_FieldTopRight",
+        "projected_pixels": [
+          1550.000025062463,
+          199.99985748529616
+        ],
+        "error_pixels": 0.0001447016512083662
+      }
+    ]
+  }
+}

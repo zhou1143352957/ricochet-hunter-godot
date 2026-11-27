@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="80" viewBox="0 0 128 80" data-anchor="96 40">
+<title>ice flight, frame 03</title>
+<desc>Code-drawn elemental motion; fixed pivot 96,40; facing right.</desc>
+<defs><radialGradient id="frost-halo"><stop offset="0%" stop-color="#d7ede8" stop-opacity="0.32"/><stop offset="58%" stop-color="#a5d4dc" stop-opacity="0.16"/><stop offset="100%" stop-color="#a5d4dc" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="96" cy="40" rx="22" ry="22" fill="url(#frost-halo)" opacity="1"/>
+<path d="M12,39.201 C13.833,38.123 19.167,36.114 23,35.325 C26.833,34.536 30.833,34.165 35,34.467 C39.167,34.769 43.5,37.069 48,37.137 C52.5,37.205 57.5,35.244 62,34.876 C66.5,34.509 70.667,34.535 75,34.932 C79.333,35.33 85.833,36.604 88,37.26 C90.167,37.916 90.167,37.826 88,38.87 C85.833,39.914 79.333,41.91 75,43.525 C70.667,45.14 66.5,48.313 62,48.561 C57.5,48.809 52.5,46.025 48,45.014 C43.5,44.003 39.167,43.098 35,42.495 C30.833,41.893 26.833,41.517 23,41.4 C19.167,41.283 13.833,42.158 12,41.792 C10.167,41.425 10.167,40.279 12,39.201 Z" fill="#aacfd6" opacity="0.36"/>
+<path d="M70.15,36.395 C70.15,36.867 69.835,36.723 69.357,36.894 C68.879,37.064 68.056,37.142 67.282,37.418 C66.509,37.694 65.491,38.566 64.718,38.551 C63.944,38.535 63.121,37.919 62.643,37.326 C62.165,36.734 61.85,35.467 61.85,34.995 C61.85,34.523 62.165,34.667 62.643,34.497 C63.121,34.326 63.944,34.248 64.718,33.972 C65.491,33.696 66.509,32.824 67.282,32.84 C68.056,32.855 68.879,33.471 69.357,34.064 C69.835,34.657 70.15,35.923 70.15,36.395 Z" fill="#d9e9e4" opacity="0.372"/>
+<path d="M63.925,36.11 Q66,33.537 68.698,35.156" fill="none" opacity="0.307" stroke="#80b6c7" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53.775,47.078 C53.775,47.677 53.375,47.686 52.768,47.96 C52.16,48.234 51.113,48.406 50.13,48.721 C49.147,49.037 47.853,49.909 46.87,49.854 C45.887,49.799 44.84,49.089 44.232,48.393 C43.625,47.697 43.225,46.277 43.225,45.678 C43.225,45.079 43.625,45.07 44.232,44.796 C44.84,44.522 45.887,44.35 46.87,44.035 C47.853,43.719 49.147,42.847 50.13,42.902 C51.113,42.957 52.16,43.667 52.768,44.363 C53.375,45.059 53.775,46.479 53.775,47.078 Z" fill="#d9e9e4" opacity="0.454"/>
+<path d="M45.862,46.905 Q48.5,43.635 51.929,45.692" fill="none" opacity="0.375" stroke="#80b6c7" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37.4,30.861 C37.4,31.588 36.915,31.749 36.178,32.127 C35.441,32.504 34.17,32.77 32.978,33.125 C31.785,33.48 30.215,34.352 29.022,34.258 C27.83,34.163 26.559,33.359 25.822,32.559 C25.085,31.76 24.6,30.188 24.6,29.461 C24.6,28.734 25.085,28.573 25.822,28.196 C26.559,27.818 27.83,27.552 29.022,27.197 C30.215,26.842 31.785,25.97 32.978,26.065 C34.17,26.159 35.441,26.964 36.178,27.763 C36.915,28.562 37.4,30.134 37.4,30.861 Z" fill="#d9e9e4" opacity="0.27"/>
+<path d="M27.8,30.801 Q31,26.833 35.16,29.329" fill="none" opacity="0.223" stroke="#80b6c7" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86.525,46.436 C86.525,46.78 86.296,46.484 85.947,46.551 C85.599,46.618 84.998,46.602 84.435,46.838 C83.871,47.075 83.129,47.947 82.565,47.971 C82.002,47.995 81.401,47.473 81.053,46.984 C80.704,46.494 80.475,45.38 80.475,45.036 C80.475,44.692 80.704,44.988 81.053,44.921 C81.401,44.854 82.002,44.87 82.565,44.634 C83.129,44.397 83.871,43.525 84.435,43.501 C84.998,43.477 85.599,43.999 85.947,44.488 C86.296,44.978 86.525,46.092 86.525,46.436 Z" fill="#d9e9e4" opacity="0.072"/>
+<path d="M81.987,46.039 Q83.5,44.163 85.466,45.343" fill="none" opacity="0.059" stroke="#80b6c7" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63.455,29.1 L59.261,26.046 L56.465,29.4 L60.484,32.154 Z" fill="#d7eeea" opacity="0.93" stroke="#6cabc1" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63.455,29.1 L59.261,26.046 L59.96,29.1 Z" fill="#eff8ed" opacity="0.93"/>
+<path d="M44.105,52.55 L40.163,49.306 L37.535,52.85 L41.313,55.794 Z" fill="#d7eeea" opacity="0.79" stroke="#6cabc1" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44.105,52.55 L40.163,49.306 L40.82,52.55 Z" fill="#eff8ed" opacity="0.79"/>
+<path d="M81.968,30.8 L79.222,29.2 L77.392,31.1 L80.023,32.4 Z" fill="#d7eeea" opacity="0.125" stroke="#6cabc1" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M81.968,30.8 L79.222,29.2 L79.68,30.8 Z" fill="#eff8ed" opacity="0.125"/>
+<path d="M81,40 L96.989,25.574 L114,40 L96.742,52.006 Z" fill="#9dcbda" opacity="1" stroke="#5d8ba3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114,40 L96.742,52.006 L97.8,42.24 Z" fill="#8fc9d8" opacity="1" stroke="#6f9fb4" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114,40 L97.8,42.24 L96.989,25.574 Z" fill="#f3f8e9" opacity="1" stroke="#6f9fb4" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M109.24,38.253 L100.006,39.53 L102.93,35.938 Z" fill="#f4faef" opacity="0.24"/>
+<path d="M109.24,38.253 L100.006,39.53" fill="none" opacity="0.8" stroke="#f8fcf4" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M81,40 L96.742,52.006 L97.8,42.24 Z" fill="#6096ad" opacity="1" stroke="#6f9fb4" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M81,40 L97.8,42.24 L96.989,25.574 Z" fill="#c7e7e7" opacity="1" stroke="#6f9fb4" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M85.7,38.253 L95.276,39.53 L91.93,35.938 Z" fill="#f4faef" opacity="0.24"/>
+<path d="M81,40 L97.8,42.24 L114,40" fill="none" opacity="0.78" stroke="#e6f3ea" stroke-width="0.92" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="96" cy="40" rx="1.05" ry="1.05" fill="#edf6eb" opacity="0.8"/>
+</svg>

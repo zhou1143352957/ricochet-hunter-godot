@@ -1,0 +1,356 @@
+{
+  "stage": "production_ground_camera_lighting",
+  "tripo_models_included": false,
+  "runtime_integrated": false,
+  "canvas": [
+    1600,
+    900
+  ],
+  "elevation_degrees": 55.0,
+  "pixels_per_metre": 84.09566896525297,
+  "ground_pixels_per_metre": 68.88713914873729,
+  "actor_height_metres": 1.7,
+  "actor_projected_height_pixels": 82.00001120567322,
+  "blender_horizontal_ortho_scale": 19.025949478149414,
+  "godot_keep_height_size": 10.702096922159761,
+  "stone_count": 935,
+  "stone_thickness_metres": 0.12,
+  "paving_pattern": "jittered_delaunay_shared_edge_convex_flagstone_merges",
+  "outline_side_counts": {
+    "3": 51,
+    "4": 227,
+    "5": 377,
+    "6": 241,
+    "7": 34,
+    "8": 5
+  },
+  "joint_width_range_metres": [
+    0.012002019102458166,
+    0.019995267845798005
+  ],
+  "bevel_width_range_metres": [
+    0.008018069254448354,
+    0.011991191569465934
+  ],
+  "bevel_construction": "rounded_worn_outlines_with_two_curved_shoulder_rings",
+  "fractured_pieces": 32,
+  "weather_cracked_stones": 271,
+  "weathering": "uneven_tops_rounded_chipped_edges_carved_branching_fissures_and_vertex_patina",
+  "minimum_outline_edge_metres": 0.03,
+  "non_manifold_edges": 0,
+  "normal_validation": "rendered_corner_normals",
+  "paving_volume_cubic_metres": 34.63771555343215,
+  "moss": {
+    "joint_segment_count": 1902,
+    "junction_count": 1078,
+    "placement": "constrained_delaunay_complement_of_all_actual_stone_silhouettes",
+    "density": "continuous_fill_in_every_internal_joint_and_junction",
+    "connected_components": 1,
+    "top_height_metres": -0.0015,
+    "shoulder_height_metres": -0.0015,
+    "bottom_height_metres": -0.028,
+    "stone_clearance_metres": 0.0006,
+    "soil_bed_top_height_metres": -0.026,
+    "root_depth_in_soil_metres": 0.0020000000000000018,
+    "opaque": true,
+    "metallic": 0.0,
+    "emission": 0.0,
+    "placement_samples": 62151,
+    "samples_covered_by_stones": 0,
+    "joint_coverage_samples": 6658,
+    "uncovered_joint_samples": 0,
+    "uv_layout": "continuous_world_metres_with_leaf_cluster_relief"
+  },
+  "meshes": [
+    {
+      "name": "FlagstonePaving",
+      "vertices": 54150,
+      "triangles": 104560,
+      "degenerate_geometry_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "reversed_normals": 0,
+      "non_manifold_edges": 0,
+      "volume_cubic_metres": 34.63771555343215,
+      "dimensions_metres": [
+        21.586082458496094,
+        14.386835098266602,
+        0.12378690391778946
+      ]
+    },
+    {
+      "name": "RecessedJointMoss",
+      "vertices": 23366,
+      "triangles": 50468,
+      "degenerate_geometry_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "reversed_normals": 0,
+      "non_manifold_edges": 0,
+      "volume_cubic_metres": 0.5793435038022151,
+      "dimensions_metres": [
+        21.600000381469727,
+        14.399999618530273,
+        0.026500001549720764
+      ]
+    },
+    {
+      "name": "RecessedStoneFoundation",
+      "vertices": 8,
+      "triangles": 12,
+      "degenerate_geometry_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "reversed_normals": 0,
+      "non_manifold_edges": 0,
+      "volume_cubic_metres": 50.3440006447434,
+      "dimensions_metres": [
+        21.700000762939453,
+        14.5,
+        0.1599999964237213
+      ]
+    }
+  ],
+  "camera_checks": [
+    {
+      "anchor": "FieldTopLeft",
+      "expected_pixels": [
+        210.0,
+        200.0
+      ],
+      "projected_pixels": [
+        209.99999046325684,
+        199.99982714653015
+      ],
+      "error_pixels": 0.00017311635251728678,
+      "blender_position": [
+        -7.015819072723389,
+        3.629124402999878,
+        0.0
+      ]
+    },
+    {
+      "anchor": "FieldTopRight",
+      "expected_pixels": [
+        1550.0,
+        200.0
+      ],
+      "projected_pixels": [
+        1550.0,
+        199.99982714653015
+      ],
+      "error_pixels": 0.0001728534698486328,
+      "blender_position": [
+        8.918414115905762,
+        3.629124402999878,
+        0.0
+      ]
+    },
+    {
+      "anchor": "FieldBottomLeft",
+      "expected_pixels": [
+        210.0,
+        660.0
+      ],
+      "projected_pixels": [
+        209.99999046325684,
+        659.9998265504837
+      ],
+      "error_pixels": 0.00017371149695293,
+      "blender_position": [
+        -7.015819072723389,
+        -3.04846453666687,
+        0.0
+      ]
+    },
+    {
+      "anchor": "FieldBottomRight",
+      "expected_pixels": [
+        1550.0,
+        660.0
+      ],
+      "projected_pixels": [
+        1550.0,
+        659.9998265504837
+      ],
+      "error_pixels": 0.00017344951629638672,
+      "blender_position": [
+        8.918414115905762,
+        -3.04846453666687,
+        0.0
+      ]
+    },
+    {
+      "anchor": "Camp",
+      "expected_pixels": [
+        185.0,
+        385.0
+      ],
+      "projected_pixels": [
+        184.99999046325684,
+        384.99982953071594
+      ],
+      "error_pixels": 0.000170735837706364,
+      "blender_position": [
+        -7.313099384307861,
+        0.9435723423957825,
+        0.0
+      ]
+    },
+    {
+      "anchor": "FieldCentre",
+      "expected_pixels": [
+        880.0,
+        430.0
+      ],
+      "projected_pixels": [
+        880.0000190734863,
+        429.999840259552
+      ],
+      "error_pixels": 0.00016087513358914698,
+      "blender_position": [
+        0.9512975215911865,
+        0.2903299629688263,
+        0.0
+      ]
+    }
+  ],
+  "maps": {
+    "base_color": "textures/flagstone-basecolor-v9.png",
+    "normal": "textures/flagstone-normal-v9.png",
+    "roughness": "textures/flagstone-roughness-v9.png",
+    "moss_base_color": "textures/moss-basecolor-v9.png",
+    "moss_normal": "textures/moss-normal-v9.png",
+    "moss_roughness": "textures/moss-roughness-v9.png",
+    "relief_source": "actual_generated_albedo_strata_fissures_and_leaf_clusters",
+    "stone_repeat_metres": 0.88,
+    "moss_repeat_metres": 0.36,
+    "stone_vertex_color_tones": [
+      [
+        0.94,
+        0.96,
+        0.97
+      ],
+      [
+        0.88,
+        0.95,
+        1.0
+      ],
+      [
+        1.0,
+        0.985,
+        0.94
+      ],
+      [
+        0.72,
+        0.76,
+        0.83
+      ],
+      [
+        0.99,
+        0.9,
+        0.78
+      ],
+      [
+        0.85,
+        0.87,
+        0.87
+      ]
+    ]
+  },
+  "material_contracts": [
+    {
+      "name": "BlueGrayWeatheredFlagstone",
+      "base_color_factor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness_factor": 1.0,
+      "normal_strength": 1.0,
+      "roughness_texture": true,
+      "vertex_color_attribute": "Weathering"
+    },
+    {
+      "name": "ForestGreenJointMoss",
+      "base_color_factor": [
+        0.72,
+        1.0,
+        0.84,
+        1.0
+      ],
+      "roughness_factor": 1.0,
+      "normal_strength": 1.0,
+      "roughness_texture": true,
+      "vertex_color_attribute": null
+    },
+    {
+      "name": "RecessedStoneFoundation",
+      "base_color_factor": [
+        0.17,
+        0.16,
+        0.145,
+        1.0
+      ],
+      "roughness_factor": 0.98,
+      "normal_strength": null,
+      "roughness_texture": false,
+      "vertex_color_attribute": null
+    }
+  ],
+  "world_export_note": "glTF does not export the Blender world; native integration must author the matching cool ambient environment.",
+  "image_contracts": [
+    {
+      "name": "flagstone-basecolor-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "file": "textures/flagstone-basecolor-v9.png"
+    },
+    {
+      "name": "flagstone-normal-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "file": "textures/flagstone-normal-v9.png"
+    },
+    {
+      "name": "flagstone-roughness-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "file": "textures/flagstone-roughness-v9.png"
+    },
+    {
+      "name": "moss-basecolor-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "file": "textures/moss-basecolor-v9.png"
+    },
+    {
+      "name": "moss-normal-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "file": "textures/moss-normal-v9.png"
+    },
+    {
+      "name": "moss-roughness-v9",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "file": "textures/moss-roughness-v9.png"
+    }
+  ],
+  "source_image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/stone-surface-v5.png",
+  "moss_source_image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/moss-surface-v5.png",
+  "art_direction_reference": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/direction/slot-redesign-20261127/concepts/open-battle-v4.png",
+  "blend_path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/plaza-structure-v9.blend",
+  "glb_path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/plaza-structure-v9.glb",
+  "glb_bytes": 21353336
+}

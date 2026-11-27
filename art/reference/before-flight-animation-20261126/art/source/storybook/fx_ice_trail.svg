@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="56" viewBox="0 0 144 56" data-codeart="storybook-element-ice_trail" data-anchor="126 28"><defs></defs><g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 29 C14 20 24 24 29 21 C36 14 50 21 57 19 C66 10 80 14 86 20 C107 11 126 14 138 27 C127 41 110 43 99 37 C88 46 77 40 70 40 C58 48 44 39 39 40 C22 43 10 37 7 29Z" fill="#a5d3df" fill-opacity="0.20"/>
+<path d="M23 25 C42 15 49 28 66 22 C81 17 96 23 110 20 C123 18 131 21 139 27 C125 37 111 37 99 31 C83 38 67 35 58 32 C44 38 31 32 23 34 C35 32 34 27 23 25Z" fill="#bfe4e8" fill-opacity="0.44"/>
+<path d="M49 27 C67 21 79 30 92 25 C112 21 126 24 138 27 C122 28 111 32 95 29 C78 34 65 27 49 31Z" fill="#e9f5eb" fill-opacity="0.76"/>
+<path d="M59 19 L66 25 L62 33 L54 27Z M91 34 L97 38 L94 45 L88 40Z M111 12 L117 18 L113 24 L107 18Z" fill="#cae9e4" stroke="#85b8c7" stroke-width="0.85"/>
+<path d="M60 21 L60 26 L65 25 M112 14 L111 18 L116 18" fill="none" stroke="#fff9e4" stroke-width="1.0"/>
+<path d="M16 22 L22 22 M19 19 L19 25 M40 42 L47 42 M43.5 38.5 L43.5 45.5 M82 11 L88 11 M85 8 L85 14" fill="none" stroke="#d8eee8" stroke-width="1.0" stroke-opacity="0.78"/>
+<path d="M74 35 C92 37 107 31 123 34 M27 18 Q35 15 43 18" fill="none" stroke="#81b6c8" stroke-width="1.1" stroke-opacity="0.46"/>
+</g></svg>

@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/cartoon_outline.gdshader" id="1"]
+
+[resource]
+resource_name = "EnvironmentContour"
+shader = ExtResource("1")
+shader_parameter/line_color = Color(0.207843, 0.270588, 0.301961, 1)
+shader_parameter/line_width = 0.4

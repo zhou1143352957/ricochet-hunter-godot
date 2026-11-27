@@ -1,0 +1,3973 @@
+{
+	"fixed_step": 0.00833333333333333,
+	"input": "viewport-pointer",
+	"levels": [
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 1.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.448296004108709,
+					"element": "fire",
+					"pointer": {
+						"x": 86.17132568359375,
+						"y": 556.1847534179688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "forest"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 2.0,
+			"reactions": {
+				"chain": 18.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.6316028966417253,
+					"element": "storm",
+					"pointer": {
+						"x": 65.45008850097656,
+						"y": 586.3663330078125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "forest"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 3.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.6773610305988875,
+					"element": "fire",
+					"pointer": {
+						"x": 395.8458862304687,
+						"y": 558.6522216796875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.0507958837933948,
+					"element": "fire",
+					"pointer": {
+						"x": 339.3760986328125,
+						"y": 510.4362182617187
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "forest"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 4.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.6568860443067375,
+					"element": "fire",
+					"pointer": {
+						"x": 63.03765869140625,
+						"y": 590.8102416992188
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.448296004108709,
+					"element": "fire",
+					"pointer": {
+						"x": 86.17132568359375,
+						"y": 556.1847534179688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "forest"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 5.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.513295926302407,
+					"element": "fire",
+					"pointer": {
+						"x": 78.19403076171875,
+						"y": 566.4464721679688
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.7257960208029419,
+					"element": "fire",
+					"pointer": {
+						"x": 389.5942687988281,
+						"y": 551.2537841796875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "forest"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 6.0,
+			"reactions": {
+				"chain": 21.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.33579607294258235,
+					"element": "storm",
+					"pointer": {
+						"x": 428.82965087890625,
+						"y": 618.0958251953125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.6932961222113323,
+					"element": "fire",
+					"pointer": {
+						"x": 393.8287658691406,
+						"y": 556.184814453125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "forest"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 7.0,
+			"reactions": {
+				"chain": 30.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.7743199374198464,
+					"element": "storm",
+					"pointer": {
+						"x": 382.9793395996094,
+						"y": 544.1539916992188
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.8392779921825415,
+					"element": "fire",
+					"pointer": {
+						"x": 49.07000732421875,
+						"y": 624.453857421875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "forest"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 8.0,
+			"reactions": {
+				"chain": 26.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.3507960525855296,
+					"element": "storm",
+					"pointer": {
+						"x": 99.34416198730467,
+						"y": 541.8172607421875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.5525809654889633,
+					"element": "fire",
+					"pointer": {
+						"x": 73.70196533203125,
+						"y": 572.89208984375
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "forest"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 9.0,
+			"reactions": {
+				"chain": 30.0,
+				"explosion": 0.0,
+				"melt": 1.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.39290285525482865,
+					"element": "storm",
+					"pointer": {
+						"x": 424.76031494140625,
+						"y": 607.4256591796875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.870796042557429,
+					"element": "ice",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.1882960007797254,
+					"element": "fire",
+					"pointer": {
+						"x": 124.20032501220705,
+						"y": 520.9342651367188
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "forest"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 10.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 3.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.3318900473180224,
+					"element": "ice",
+					"pointer": {
+						"x": 102.0572509765625,
+						"y": 539.18359375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.448296004108709,
+					"element": "fire",
+					"pointer": {
+						"x": 86.17132568359375,
+						"y": 556.1847534179688
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.675795912035459,
+					"element": "fire",
+					"pointer": {
+						"x": 61.30718994140625,
+						"y": 594.1730346679688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "forest"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 11.0,
+			"reactions": {
+				"chain": 15.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.4657960591621519,
+					"element": "storm",
+					"pointer": {
+						"x": 418.69287109375,
+						"y": 594.1731567382813
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.805795954103947,
+					"element": "fire",
+					"pointer": {
+						"x": 51.170379638671875,
+						"y": 618.095703125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "bamboo"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 12.0,
+			"reactions": {
+				"chain": 11.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.1882960007797254,
+					"element": "storm",
+					"pointer": {
+						"x": 124.20032501220705,
+						"y": 520.9342651367188
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "bamboo"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 13.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.155796048711663,
+					"element": "fire",
+					"pointer": {
+						"x": 129.5601806640625,
+						"y": 517.257568359375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2563929657069264,
+					"element": "fire",
+					"pointer": {
+						"x": 113.37300872802734,
+						"y": 529.1917114257813
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.805795954103947,
+					"element": "fire",
+					"pointer": {
+						"x": 51.170379638671875,
+						"y": 618.095703125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "bamboo"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 14.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.8955201577074493,
+					"element": "fire",
+					"pointer": {
+						"x": 365.0225830078125,
+						"y": 527.8931274414063
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2374849673484323,
+					"element": "fire",
+					"pointer": {
+						"x": 116.32257843017578,
+						"y": 526.8252563476563
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "bamboo"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 15.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.437399061622122,
+					"element": "fire",
+					"pointer": {
+						"x": 87.57322692871094,
+						"y": 554.51611328125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.9075070597456084,
+					"element": "fire",
+					"pointer": {
+						"x": 363.1423950195313,
+						"y": 526.40576171875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.870796042557429,
+					"element": "fire",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "bamboo"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 16.0,
+			"reactions": {
+				"chain": 25.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.3507960525855296,
+					"element": "storm",
+					"pointer": {
+						"x": 99.34416198730467,
+						"y": 541.8172607421875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.870796042557429,
+					"element": "fire",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "bamboo"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 17.0,
+			"reactions": {
+				"chain": 42.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.7737980110329338,
+					"element": "storm",
+					"pointer": {
+						"x": 383.05230712890625,
+						"y": 544.2286376953125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.415795872429503,
+					"element": "storm",
+					"pointer": {
+						"x": 90.40582275390624,
+						"y": 551.253662109375
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "bamboo"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 18.0,
+			"reactions": {
+				"chain": 37.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.5808460159010194,
+					"element": "storm",
+					"pointer": {
+						"x": 407.1997375488281,
+						"y": 574.2537231445313
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.9607960159744005,
+					"element": "storm",
+					"pointer": {
+						"x": 163.96237182617188,
+						"y": 499.0181579589844
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "bamboo"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 19.0,
+			"reactions": {
+				"chain": 33.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.7986988874122228,
+					"element": "storm",
+					"pointer": {
+						"x": 379.52789306640625,
+						"y": 540.710205078125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.6607959475724936,
+					"element": "fire",
+					"pointer": {
+						"x": 397.9007873535156,
+						"y": 561.2509155273438
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.530796057023847,
+					"element": "fire",
+					"pointer": {
+						"x": 412.48089599609375,
+						"y": 582.7559814453125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "bamboo"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 20.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 3.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.3258730300827684,
+					"element": "ice",
+					"pointer": {
+						"x": 102.93109130859376,
+						"y": 538.356201171875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.3507960525855296,
+					"element": "fire",
+					"pointer": {
+						"x": 99.34416198730467,
+						"y": 541.8172607421875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.870796042557429,
+					"element": "fire",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "bamboo"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 21.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.090796012667915,
+					"element": "fire",
+					"pointer": {
+						"x": 140.6240234375,
+						"y": 510.4361267089844
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.54579610120629,
+					"element": "fire",
+					"pointer": {
+						"x": 74.45965576171875,
+						"y": 571.766357421875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "meadow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 22.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.1813510320950495,
+					"element": "fire",
+					"pointer": {
+						"x": 315.93505859375,
+						"y": 498.9760437011719
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "meadow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 23.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.4809590533003942,
+					"element": "fire",
+					"pointer": {
+						"x": 82.07928466796875,
+						"y": 561.2765502929688
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.870796042557429,
+					"element": "ice",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "meadow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 24.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.565852019689256,
+					"element": "fire",
+					"pointer": {
+						"x": 72.24214172363281,
+						"y": 575.1087646484375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.4982959930265714,
+					"element": "fire",
+					"pointer": {
+						"x": 415.67962646484375,
+						"y": 588.4141235351563
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.220852994046153,
+					"element": "fire",
+					"pointer": {
+						"x": 118.95369720458984,
+						"y": 524.7901000976563
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "meadow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 25.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.552760022554318,
+					"element": "fire",
+					"pointer": {
+						"x": 73.68208312988281,
+						"y": 572.921875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.5027170182398291,
+					"element": "fire",
+					"pointer": {
+						"x": 415.2553405761719,
+						"y": 587.6383666992188
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "meadow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 26.0,
+			"reactions": {
+				"chain": 33.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.7907960067116492,
+					"element": "storm",
+					"pointer": {
+						"x": 380.6559448242187,
+						"y": 541.8173217773438
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.870796042557429,
+					"element": "fire",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "meadow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 27.0,
+			"reactions": {
+				"chain": 39.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.782450010127044,
+					"element": "storm",
+					"pointer": {
+						"x": 381.837646484375,
+						"y": 542.9962158203125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.54579610120629,
+					"element": "fire",
+					"pointer": {
+						"x": 74.45965576171875,
+						"y": 571.766357421875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "meadow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 28.0,
+			"reactions": {
+				"chain": 8.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.572575892253672,
+					"element": "fire",
+					"pointer": {
+						"x": 71.51376342773438,
+						"y": 576.2391967773438
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2298551027789615,
+					"element": "storm",
+					"pointer": {
+						"x": 117.5254135131836,
+						"y": 525.88623046875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "meadow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 29.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.381955989096203,
+					"element": "fire",
+					"pointer": {
+						"x": 425.58746337890625,
+						"y": 609.4527587890625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2298630990795023,
+					"element": "fire",
+					"pointer": {
+						"x": 117.5241470336914,
+						"y": 525.88720703125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "meadow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 30.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.4458450141939543,
+					"element": "fire",
+					"pointer": {
+						"x": 86.48506164550781,
+						"y": 555.80810546875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.480795943191921,
+					"element": "fire",
+					"pointer": {
+						"x": 82.09930419921875,
+						"y": 561.2507934570313
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.220796016501192,
+					"element": "fire",
+					"pointer": {
+						"x": 118.9627685546875,
+						"y": 524.783203125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "meadow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 31.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.237456912785768,
+					"element": "fire",
+					"pointer": {
+						"x": 116.32698059082033,
+						"y": 526.82177734375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.870796042557429,
+					"element": "fire",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "ruins"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 32.0,
+			"reactions": {
+				"chain": 28.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.9769329760621337,
+					"element": "storm",
+					"pointer": {
+						"x": 160.98736572265625,
+						"y": 500.2692260742187
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "ruins"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 33.0,
+			"reactions": {
+				"chain": 16.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.30329590676305096,
+					"element": "storm",
+					"pointer": {
+						"x": 430.8714599609375,
+						"y": 624.2665405273438
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.8232959663984568,
+					"element": "fire",
+					"pointer": {
+						"x": 375.9615478515625,
+						"y": 537.3218994140625
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "ruins"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 34.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.5748650851594072,
+					"element": "fire",
+					"pointer": {
+						"x": 407.8531494140625,
+						"y": 575.2556762695313
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.740796020051675,
+					"element": "fire",
+					"pointer": {
+						"x": 55.84989929199219,
+						"y": 605.9696044921875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "ruins"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 35.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.560564063933434,
+					"element": "fire",
+					"pointer": {
+						"x": 72.8203125,
+						"y": 574.2232055664063
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.8868689908631817,
+					"element": "fire",
+					"pointer": {
+						"x": 366.368408203125,
+						"y": 528.9805297851563
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.220796016501192,
+					"element": "fire",
+					"pointer": {
+						"x": 118.9627685546875,
+						"y": 524.783203125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "ruins"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 36.0,
+			"reactions": {
+				"chain": 42.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.1385340469408844,
+					"element": "storm",
+					"pointer": {
+						"x": 132.45480346679688,
+						"y": 515.3760986328125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.720516005490344,
+					"element": "storm",
+					"pointer": {
+						"x": 57.470123291015625,
+						"y": 602.2513427734375
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "ruins"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 37.0,
+			"reactions": {
+				"chain": 46.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.6053030294609596,
+					"element": "storm",
+					"pointer": {
+						"x": 68.07792663574219,
+						"y": 581.8099975585938
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.4407960716402568,
+					"element": "fire",
+					"pointer": {
+						"x": 265.9268798828125,
+						"y": 485.6876220703125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.7007959767481753,
+					"element": "fire",
+					"pointer": {
+						"x": 214.0732421875,
+						"y": 485.6876220703125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "ruins"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 38.0,
+			"reactions": {
+				"chain": 49.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.361183025456787,
+					"element": "storm",
+					"pointer": {
+						"x": 97.87492370605467,
+						"y": 543.285888671875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.090796012667915,
+					"element": "fire",
+					"pointer": {
+						"x": 140.6240234375,
+						"y": 510.4361267089844
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "ruins"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 39.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.7802300233995174,
+					"element": "fire",
+					"pointer": {
+						"x": 52.91680908203125,
+						"y": 613.2901611328125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.95329607178362,
+					"element": "fire",
+					"pointer": {
+						"x": 355.7997741699219,
+						"y": 520.934326171875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.9860470121983145,
+					"element": "fire",
+					"pointer": {
+						"x": 159.31613159179688,
+						"y": 500.9969482421875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "ruins"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 40.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 3.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.32310410528834,
+					"element": "fire",
+					"pointer": {
+						"x": 103.33489990234376,
+						"y": 537.9772338867188
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.482450037087686,
+					"element": "ice",
+					"pointer": {
+						"x": 81.896484375,
+						"y": 561.5121459960938
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.482450037087686,
+					"element": "fire",
+					"pointer": {
+						"x": 81.896484375,
+						"y": 561.5121459960938
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "ruins"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 41.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.36829601612709384,
+					"element": "fire",
+					"pointer": {
+						"x": 426.58843994140625,
+						"y": 611.9947509765625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.54579610120629,
+					"element": "fire",
+					"pointer": {
+						"x": 74.45965576171875,
+						"y": 571.766357421875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "autumn"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 42.0,
+			"reactions": {
+				"chain": 29.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.870796042557429,
+					"element": "storm",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "autumn"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 43.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.610796101651831,
+					"element": "fire",
+					"pointer": {
+						"x": 67.51919555664063,
+						"y": 582.7559204101563
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.805795954103947,
+					"element": "fire",
+					"pointer": {
+						"x": 51.170379638671875,
+						"y": 618.095703125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "autumn"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 44.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.589379959515844,
+					"element": "fire",
+					"pointer": {
+						"x": 406.257080078125,
+						"y": 572.8308715820313
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.6682960160997966,
+					"element": "fire",
+					"pointer": {
+						"x": 220.53094482421875,
+						"y": 484.9498901367187
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "autumn"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 45.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.561990975318095,
+					"element": "fire",
+					"pointer": {
+						"x": 72.663818359375,
+						"y": 574.4618530273438
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.870796042557429,
+					"element": "fire",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "autumn"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 46.0,
+			"reactions": {
+				"chain": 50.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.0507958837933948,
+					"element": "storm",
+					"pointer": {
+						"x": 339.3760986328125,
+						"y": 510.4362182617187
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2857960256879393,
+					"element": "fire",
+					"pointer": {
+						"x": 108.87657165527344,
+						"y": 532.9813232421875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "autumn"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 47.0,
+			"reactions": {
+				"chain": 57.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.1678079781377653,
+					"element": "storm",
+					"pointer": {
+						"x": 127.56527709960938,
+						"y": 518.5961303710938
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.1882960007797254,
+					"element": "storm",
+					"pointer": {
+						"x": 124.20032501220705,
+						"y": 520.9342651367188
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.0182959515313696,
+					"element": "fire",
+					"pointer": {
+						"x": 344.96343994140625,
+						"y": 513.7570190429688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "autumn"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 48.0,
+			"reactions": {
+				"chain": 52.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.7983419361044065,
+					"element": "storm",
+					"pointer": {
+						"x": 379.57904052734375,
+						"y": 540.760009765625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.220796016501192,
+					"element": "storm",
+					"pointer": {
+						"x": 118.9627685546875,
+						"y": 524.783203125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.224402038894462,
+					"element": "fire",
+					"pointer": {
+						"x": 118.38941955566406,
+						"y": 525.220703125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "autumn"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 49.0,
+			"reactions": {
+				"chain": 46.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.37515911042321454,
+					"element": "storm",
+					"pointer": {
+						"x": 426.0898742675781,
+						"y": 610.7158813476563
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.849316139712657,
+					"element": "fire",
+					"pointer": {
+						"x": 48.48191833496094,
+						"y": 626.3734130859375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.448296004108709,
+					"element": "fire",
+					"pointer": {
+						"x": 86.17132568359375,
+						"y": 556.1847534179688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "autumn"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 50.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 2.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.0959060558447855,
+					"element": "ice",
+					"pointer": {
+						"x": 139.73841857910156,
+						"y": 510.94622802734375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.7844261207363656,
+					"element": "ice",
+					"pointer": {
+						"x": 52.62176513671875,
+						"y": 614.0758056640625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.33579607294258235,
+					"element": "fire",
+					"pointer": {
+						"x": 428.82965087890625,
+						"y": 618.0958251953125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.8889220323241178,
+					"element": "fire",
+					"pointer": {
+						"x": 366.04986572265625,
+						"y": 528.721435546875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "autumn"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 51.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.1482961153205775,
+					"element": "fire",
+					"pointer": {
+						"x": 322.0084228515625,
+						"y": 501.586669921875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.805795954103947,
+					"element": "fire",
+					"pointer": {
+						"x": 51.170379638671875,
+						"y": 618.095703125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "canyon"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 52.0,
+			"reactions": {
+				"chain": 35.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.9932960581908052,
+					"element": "storm",
+					"pointer": {
+						"x": 157.99166870117188,
+						"y": 501.5866394042969
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.448296004108709,
+					"element": "fire",
+					"pointer": {
+						"x": 86.17132568359375,
+						"y": 556.1847534179688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "canyon"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 53.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.5647070858256519,
+					"element": "fire",
+					"pointer": {
+						"x": 408.9490966796875,
+						"y": 576.96630859375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2518029906419925,
+					"element": "fire",
+					"pointer": {
+						"x": 114.08489990234376,
+						"y": 528.6121215820313
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "canyon"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 54.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.558830042659011,
+					"element": "fire",
+					"pointer": {
+						"x": 73.01091003417969,
+						"y": 573.9334716796875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.8575330241164052,
+					"element": "fire",
+					"pointer": {
+						"x": 370.8610229492187,
+						"y": 532.7538452148438
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.220796016501192,
+					"element": "fire",
+					"pointer": {
+						"x": 118.9627685546875,
+						"y": 524.783203125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "canyon"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 55.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.118378079158337,
+					"element": "fire",
+					"pointer": {
+						"x": 135.87518310546875,
+						"y": 513.2427978515625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.3507960525855296,
+					"element": "fire",
+					"pointer": {
+						"x": 99.34416198730467,
+						"y": 541.8172607421875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.6863249723022276,
+					"element": "fire",
+					"pointer": {
+						"x": 60.37132263183594,
+						"y": 596.0594482421875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.7732959856365356,
+					"element": "fire",
+					"pointer": {
+						"x": 53.41160583496094,
+						"y": 611.99462890625
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "canyon"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 56.0,
+			"reactions": {
+				"chain": 49.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.1232960223564734,
+					"element": "storm",
+					"pointer": {
+						"x": 135.03668212890625,
+						"y": 513.7569580078125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.805795954103947,
+					"element": "fire",
+					"pointer": {
+						"x": 51.170379638671875,
+						"y": 618.095703125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "canyon"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 57.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.1329190560933218,
+					"element": "fire",
+					"pointer": {
+						"x": 133.4033203125,
+						"y": 514.77490234375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.1388570603770143,
+					"element": "ice",
+					"pointer": {
+						"x": 132.40032958984375,
+						"y": 515.4108276367188
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "canyon"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 58.0,
+			"reactions": {
+				"chain": 63.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.2941080289112588,
+					"element": "storm",
+					"pointer": {
+						"x": 107.62583923339844,
+						"y": 534.076416015625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.8451340183024267,
+					"element": "storm",
+					"pointer": {
+						"x": 372.7261962890625,
+						"y": 534.3880004882813
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2673659124878354,
+					"element": "fire",
+					"pointer": {
+						"x": 111.68194580078124,
+						"y": 530.5904541015625
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "canyon"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 59.0,
+			"reactions": {
+				"chain": 62.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.1882960007797254,
+					"element": "storm",
+					"pointer": {
+						"x": 124.20032501220705,
+						"y": 520.9342651367188
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.155796048711663,
+					"element": "storm",
+					"pointer": {
+						"x": 129.5601806640625,
+						"y": 517.257568359375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.301088971318099,
+					"element": "fire",
+					"pointer": {
+						"x": 106.58245849609376,
+						"y": 535.004150390625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.090796012667915,
+					"element": "fire",
+					"pointer": {
+						"x": 140.6240234375,
+						"y": 510.4361267089844
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "canyon"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 60.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 1.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.6315650813415252,
+					"element": "fire",
+					"pointer": {
+						"x": 65.45379638671875,
+						"y": 586.3597412109375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.48845301303663,
+					"element": "ice",
+					"pointer": {
+						"x": 81.16404724121094,
+						"y": 562.4634399414063
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.48845301303663,
+					"element": "fire",
+					"pointer": {
+						"x": 81.16404724121094,
+						"y": 562.4634399414063
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.870796042557429,
+					"element": "fire",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "canyon"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 61.0,
+			"reactions": {
+				"chain": 35.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.675795912035459,
+					"element": "storm",
+					"pointer": {
+						"x": 61.30718994140625,
+						"y": 594.1730346679688
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2857960256879393,
+					"element": "fire",
+					"pointer": {
+						"x": 108.87657165527344,
+						"y": 532.9813232421875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "marsh"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 62.0,
+			"reactions": {
+				"chain": 38.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.9607960159744005,
+					"element": "storm",
+					"pointer": {
+						"x": 163.96237182617188,
+						"y": 499.0181579589844
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.220796016501192,
+					"element": "fire",
+					"pointer": {
+						"x": 118.9627685546875,
+						"y": 524.783203125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.3832959775377067,
+					"element": "fire",
+					"pointer": {
+						"x": 94.79830932617188,
+						"y": 546.4628295898438
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "marsh"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 63.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.136844906207113,
+					"element": "fire",
+					"pointer": {
+						"x": 132.73976135253906,
+						"y": 515.1946411132813
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.838296095973737,
+					"element": "fire",
+					"pointer": {
+						"x": 49.12858581542969,
+						"y": 624.2664184570313
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.932960959120104,
+					"element": "fire",
+					"pointer": {
+						"x": 359.091552734375,
+						"y": 523.3226928710938
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "marsh"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 64.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.5757410144948524,
+					"element": "fire",
+					"pointer": {
+						"x": 407.7578125,
+						"y": 575.1087036132813
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.838296095973737,
+					"element": "fire",
+					"pointer": {
+						"x": 49.12858581542969,
+						"y": 624.2664184570313
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.9607960159744005,
+					"element": "fire",
+					"pointer": {
+						"x": 163.96237182617188,
+						"y": 499.0181579589844
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "marsh"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 65.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.979401010675308,
+					"element": "fire",
+					"pointer": {
+						"x": 160.53414916992188,
+						"y": 500.46478271484375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.148107018149671,
+					"element": "fire",
+					"pointer": {
+						"x": 130.84552001953125,
+						"y": 516.413330078125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.3507960525855296,
+					"element": "fire",
+					"pointer": {
+						"x": 99.34416198730467,
+						"y": 541.8172607421875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "marsh"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 66.0,
+			"reactions": {
+				"chain": 64.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.36938493423031,
+					"element": "storm",
+					"pointer": {
+						"x": 96.7255859375,
+						"y": 544.456298828125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.2707963267948965,
+					"element": "fire",
+					"pointer": {
+						"x": 432.711669921875,
+						"y": 630.5003051757813
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "marsh"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 67.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.0092239469571294,
+					"element": "fire",
+					"pointer": {
+						"x": 346.5035400390625,
+						"y": 514.7162475585938
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.1882960007797254,
+					"element": "fire",
+					"pointer": {
+						"x": 124.20032501220705,
+						"y": 520.9342651367188
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.7007959767481753,
+					"element": "fire",
+					"pointer": {
+						"x": 214.0732421875,
+						"y": 485.6876220703125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "marsh"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 68.0,
+			"reactions": {
+				"chain": 68.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.8579520034592197,
+					"element": "storm",
+					"pointer": {
+						"x": 370.7976379394531,
+						"y": 532.6990356445313
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.838296095973737,
+					"element": "storm",
+					"pointer": {
+						"x": 49.12858581542969,
+						"y": 624.2664184570313
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.870796042557429,
+					"element": "storm",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "marsh"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 69.0,
+			"reactions": {
+				"chain": 69.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.937103970438224,
+					"element": "storm",
+					"pointer": {
+						"x": 358.4248352050781,
+						"y": 522.8306884765625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.8978329943089869,
+					"element": "storm",
+					"pointer": {
+						"x": 175.7523651123047,
+						"y": 494.6003112792969
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.273375984809608,
+					"element": "storm",
+					"pointer": {
+						"x": 110.76228332519533,
+						"y": 531.3644409179688
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.6416820158941268,
+					"element": "fire",
+					"pointer": {
+						"x": 400.218017578125,
+						"y": 564.291259765625
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "marsh"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 70.0,
+			"reactions": {
+				"chain": 16.0,
+				"explosion": 0.0,
+				"melt": 3.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.6128589853893347,
+					"element": "storm",
+					"pointer": {
+						"x": 67.31069946289063,
+						"y": 583.1119384765625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.4982959930265714,
+					"element": "ice",
+					"pointer": {
+						"x": 415.67962646484375,
+						"y": 588.4141235351563
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2284660623481853,
+					"element": "fire",
+					"pointer": {
+						"x": 117.74514770507813,
+						"y": 525.7162475585938
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.480795943191921,
+					"element": "ice",
+					"pointer": {
+						"x": 82.09930419921875,
+						"y": 561.2507934570313
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.740796020051675,
+					"element": "ice",
+					"pointer": {
+						"x": 55.84989929199219,
+						"y": 605.9696044921875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.740796020051675,
+					"element": "fire",
+					"pointer": {
+						"x": 55.84989929199219,
+						"y": 605.9696044921875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "marsh"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 71.0,
+			"reactions": {
+				"chain": 33.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.4655789213443571,
+					"element": "storm",
+					"pointer": {
+						"x": 418.71234130859375,
+						"y": 594.2119750976563
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.8557960245599919,
+					"element": "fire",
+					"pointer": {
+						"x": 371.12353515625,
+						"y": 532.9813842773438
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.838296095973737,
+					"element": "fire",
+					"pointer": {
+						"x": 49.12858581542969,
+						"y": 624.2664184570313
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "cavern"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 72.0,
+			"reactions": {
+				"chain": 44.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.971490977222261,
+					"element": "storm",
+					"pointer": {
+						"x": 161.98838806152344,
+						"y": 499.8419494628906
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.058295998079997,
+					"element": "fire",
+					"pointer": {
+						"x": 146.31634521484375,
+						"y": 507.2986450195313
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "cavern"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 73.0,
+			"reactions": {
+				"chain": 10.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.6349349014514195,
+					"element": "storm",
+					"pointer": {
+						"x": 401.02203369140625,
+						"y": 565.375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.9282960386150865,
+					"element": "fire",
+					"pointer": {
+						"x": 170.0133819580078,
+						"y": 496.64508056640625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2365351417336727,
+					"element": "fire",
+					"pointer": {
+						"x": 116.4719467163086,
+						"y": 526.7078857421875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "cavern"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 74.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.5880030267501752,
+					"element": "fire",
+					"pointer": {
+						"x": 406.4100341796875,
+						"y": 573.0598754882813
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.4772680641294646,
+					"element": "fire",
+					"pointer": {
+						"x": 417.650634765625,
+						"y": 592.129150390625
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "cavern"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 75.0,
+			"reactions": {
+				"chain": 28.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.444713937134547,
+					"element": "storm",
+					"pointer": {
+						"x": 265.14971923828125,
+						"y": 485.5875854492187
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.4827620116660856,
+					"element": "fire",
+					"pointer": {
+						"x": 81.85826110839844,
+						"y": 561.5614624023438
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.364418949939536,
+					"element": "fire",
+					"pointer": {
+						"x": 97.42031860351564,
+						"y": 543.7465209960938
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "cavern"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 76.0,
+			"reactions": {
+				"chain": 65.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.142710059552617,
+					"element": "storm",
+					"pointer": {
+						"x": 131.75155639648438,
+						"y": 515.82666015625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.578296001824739,
+					"element": "fire",
+					"pointer": {
+						"x": 70.90011596679688,
+						"y": 577.2047119140625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.838296095973737,
+					"element": "fire",
+					"pointer": {
+						"x": 49.12858581542969,
+						"y": 624.2664184570313
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "cavern"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 77.0,
+			"reactions": {
+				"chain": 72.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.224116959687635,
+					"element": "storm",
+					"pointer": {
+						"x": 118.43468475341795,
+						"y": 525.18603515625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.8564809598217065,
+					"element": "fire",
+					"pointer": {
+						"x": 48.073944091796875,
+						"y": 627.7470703125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.708295960803191,
+					"element": "fire",
+					"pointer": {
+						"x": 58.482696533203125,
+						"y": 600.0269775390625
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "cavern"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 78.0,
+			"reactions": {
+				"chain": 59.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.3380449957662984,
+					"element": "storm",
+					"pointer": {
+						"x": 428.6809692382813,
+						"y": 617.6713256835938
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.090796012667915,
+					"element": "fire",
+					"pointer": {
+						"x": 140.6240234375,
+						"y": 510.4361267089844
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.9932960581908052,
+					"element": "fire",
+					"pointer": {
+						"x": 157.99166870117188,
+						"y": 501.5866394042969
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "cavern"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 79.0,
+			"reactions": {
+				"chain": 50.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.7614510877994505,
+					"element": "storm",
+					"pointer": {
+						"x": 54.27757263183594,
+						"y": 609.7896118164063
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.5808190597138285,
+					"element": "fire",
+					"pointer": {
+						"x": 70.6312255859375,
+						"y": 577.6317138671875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.530796057023847,
+					"element": "fire",
+					"pointer": {
+						"x": 412.48089599609375,
+						"y": 582.7559814453125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.838296095973737,
+					"element": "fire",
+					"pointer": {
+						"x": 49.12858581542969,
+						"y": 624.2664184570313
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "cavern"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 80.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 3.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.613813057663832,
+					"element": "ice",
+					"pointer": {
+						"x": 67.21450805664063,
+						"y": 583.2767333984375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.4407960716402568,
+					"element": "fire",
+					"pointer": {
+						"x": 265.9268798828125,
+						"y": 485.6876220703125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.740796020051675,
+					"element": "fire",
+					"pointer": {
+						"x": 55.84989929199219,
+						"y": 605.9696044921875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.7732959856365356,
+					"element": "ice",
+					"pointer": {
+						"x": 53.41160583496094,
+						"y": 611.99462890625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.740796020051675,
+					"element": "fire",
+					"pointer": {
+						"x": 55.84989929199219,
+						"y": 605.9696044921875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "cavern"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 81.0,
+			"reactions": {
+				"chain": 46.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.090796012667915,
+					"element": "storm",
+					"pointer": {
+						"x": 140.6240234375,
+						"y": 510.4361267089844
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2857960256879393,
+					"element": "storm",
+					"pointer": {
+						"x": 108.87657165527344,
+						"y": 532.9813232421875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.058295998079997,
+					"element": "fire",
+					"pointer": {
+						"x": 146.31634521484375,
+						"y": 507.2986450195313
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "snow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 82.0,
+			"reactions": {
+				"chain": 53.0,
+				"explosion": 1.0,
+				"melt": 1.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.95329607178362,
+					"element": "storm",
+					"pointer": {
+						"x": 355.7997741699219,
+						"y": 520.934326171875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.7947289237651163,
+					"element": "ice",
+					"pointer": {
+						"x": 380.09564208984375,
+						"y": 541.2652587890625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.0235790345378508,
+					"element": "fire",
+					"pointer": {
+						"x": 344.0625915527344,
+						"y": 513.204833984375
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "snow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 83.0,
+			"reactions": {
+				"chain": 26.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.4255471702169466,
+					"element": "storm",
+					"pointer": {
+						"x": 422.16259765625,
+						"y": 601.4361572265625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.155796048711663,
+					"element": "fire",
+					"pointer": {
+						"x": 129.5601806640625,
+						"y": 517.257568359375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.920796087982131,
+					"element": "ice",
+					"pointer": {
+						"x": 361.0373229980469,
+						"y": 524.7832641601563
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "snow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 84.0,
+			"reactions": {
+				"chain": 30.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.675795912035459,
+					"element": "storm",
+					"pointer": {
+						"x": 61.30718994140625,
+						"y": 594.1730346679688
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.415795872429503,
+					"element": "fire",
+					"pointer": {
+						"x": 90.40582275390624,
+						"y": 551.253662109375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.3832959775377067,
+					"element": "fire",
+					"pointer": {
+						"x": 94.79830932617188,
+						"y": 546.4628295898438
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "snow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 85.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.0444479171040688,
+					"element": "fire",
+					"pointer": {
+						"x": 340.4758605957031,
+						"y": 511.070556640625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.5957961285340283,
+					"element": "fire",
+					"pointer": {
+						"x": 405.5404052734375,
+						"y": 571.7664184570313
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.010499042272573,
+					"element": "fire",
+					"pointer": {
+						"x": 154.86590576171875,
+						"y": 503.02435302734375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2305089295609593,
+					"element": "fire",
+					"pointer": {
+						"x": 117.42203521728516,
+						"y": 525.96630859375
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "snow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 86.0,
+			"reactions": {
+				"chain": 88.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.0718701058885318,
+					"element": "storm",
+					"pointer": {
+						"x": 335.69659423828125,
+						"y": 508.380615234375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2722338864884857,
+					"element": "storm",
+					"pointer": {
+						"x": 110.93667602539064,
+						"y": 531.2169189453125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.740796020051675,
+					"element": "fire",
+					"pointer": {
+						"x": 55.84989929199219,
+						"y": 605.9696044921875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "snow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 87.0,
+			"reactions": {
+				"chain": 58.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.0182959515313696,
+					"element": "storm",
+					"pointer": {
+						"x": 344.96343994140625,
+						"y": 513.7570190429688
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.9791930226095265,
+					"element": "fire",
+					"pointer": {
+						"x": 351.53851318359375,
+						"y": 517.990478515625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.7007959767481753,
+					"element": "fire",
+					"pointer": {
+						"x": 214.0732421875,
+						"y": 485.6876220703125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "snow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 88.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.402324976538075,
+					"element": "fire",
+					"pointer": {
+						"x": 92.2075653076172,
+						"y": 549.2506103515625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.1621631017881096,
+					"element": "fire",
+					"pointer": {
+						"x": 128.50076293945313,
+						"y": 517.964111328125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2161540652157683,
+					"element": "fire",
+					"pointer": {
+						"x": 119.70315551757813,
+						"y": 524.2230834960938
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.4874451031330604,
+					"element": "fire",
+					"pointer": {
+						"x": 81.28662109375,
+						"y": 562.3034057617188
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "snow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 89.0,
+			"reactions": {
+				"chain": 60.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.6686221599646779,
+					"element": "storm",
+					"pointer": {
+						"x": 396.935302734375,
+						"y": 560.0189208984375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.740796020051675,
+					"element": "fire",
+					"pointer": {
+						"x": 55.84989929199219,
+						"y": 605.9696044921875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.578296001824739,
+					"element": "fire",
+					"pointer": {
+						"x": 70.90011596679688,
+						"y": 577.2047119140625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.838296095973737,
+					"element": "fire",
+					"pointer": {
+						"x": 49.12858581542969,
+						"y": 624.2664184570313
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "snow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 90.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 2.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.0678060094360995,
+					"element": "fire",
+					"pointer": {
+						"x": 144.64016723632813,
+						"y": 508.1975402832031
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.4575800951683533,
+					"element": "ice",
+					"pointer": {
+						"x": 84.9913330078125,
+						"y": 557.618408203125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.8337610632246757,
+					"element": "fire",
+					"pointer": {
+						"x": 49.40144348144531,
+						"y": 623.4014282226563
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.40079598225792673,
+					"element": "fire",
+					"pointer": {
+						"x": 424.150146484375,
+						"y": 605.9697265625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.643296051505271,
+					"element": "fire",
+					"pointer": {
+						"x": 64.32040405273438,
+						"y": 588.4140014648438
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.7744108988725976,
+					"element": "fire",
+					"pointer": {
+						"x": 382.9666137695313,
+						"y": 544.1409912109375
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "snow"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 91.0,
+			"reactions": {
+				"chain": 45.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.671752042046574,
+					"element": "storm",
+					"pointer": {
+						"x": 61.67192077636719,
+						"y": 593.451171875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.870796042557429,
+					"element": "fire",
+					"pointer": {
+						"x": 47.28839111328125,
+						"y": 630.5001831054688
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2862559396563777,
+					"element": "fire",
+					"pointer": {
+						"x": 108.80711364746094,
+						"y": 533.0416259765625
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "sanctuary"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 92.0,
+			"reactions": {
+				"chain": 54.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -1.9802889733133515,
+					"element": "storm",
+					"pointer": {
+						"x": 160.37120056152344,
+						"y": 500.535400390625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.0600640051228236,
+					"element": "fire",
+					"pointer": {
+						"x": 146.0040740966797,
+						"y": 507.4645385742187
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "sanctuary"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 93.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.4662410380115767,
+					"element": "fire",
+					"pointer": {
+						"x": 83.90255737304688,
+						"y": 558.9656372070313
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.5057960335311358,
+					"element": "fire",
+					"pointer": {
+						"x": 252.99090576171875,
+						"y": 484.42236328125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.9339759323208238,
+					"element": "fire",
+					"pointer": {
+						"x": 358.92840576171875,
+						"y": 523.201904296875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "sanctuary"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 94.0,
+			"reactions": {
+				"chain": 48.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.5466961501661403,
+					"element": "storm",
+					"pointer": {
+						"x": 74.35871887207031,
+						"y": 571.9154052734375
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.48696507295157415,
+					"element": "fire",
+					"pointer": {
+						"x": 416.75140380859375,
+						"y": 590.4108276367188
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.220796016501192,
+					"element": "fire",
+					"pointer": {
+						"x": 118.9627685546875,
+						"y": 524.783203125
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "sanctuary"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 95.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.110416048842332,
+					"element": "fire",
+					"pointer": {
+						"x": 137.23805236816406,
+						"y": 512.419189453125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.9319110368337609,
+					"element": "fire",
+					"pointer": {
+						"x": 169.3365478515625,
+						"y": 496.8992919921875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.220796016501192,
+					"element": "fire",
+					"pointer": {
+						"x": 118.9627685546875,
+						"y": 524.783203125
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.480795943191921,
+					"element": "fire",
+					"pointer": {
+						"x": 82.09930419921875,
+						"y": 561.2507934570313
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "sanctuary"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 96.0,
+			"reactions": {
+				"chain": 90.0,
+				"explosion": 1.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.068964970211024,
+					"element": "storm",
+					"pointer": {
+						"x": 144.4364776611328,
+						"y": 508.30816650390625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.090796012667915,
+					"element": "storm",
+					"pointer": {
+						"x": 140.6240234375,
+						"y": 510.4361267089844
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.5821888663906412,
+					"element": "fire",
+					"pointer": {
+						"x": 407.0522155761719,
+						"y": 574.029296875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "sanctuary"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 97.0,
+			"reactions": {
+				"chain": 75.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.7666469081363835,
+					"element": "storm",
+					"pointer": {
+						"x": 384.0481567382813,
+						"y": 545.2551879882813
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.781475016799833,
+					"element": "fire",
+					"pointer": {
+						"x": 52.82891845703125,
+						"y": 613.5231323242188
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.9393651518656648,
+					"element": "storm",
+					"pointer": {
+						"x": 358.06011962890625,
+						"y": 522.5632934570313
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "sanctuary"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 98.0,
+			"reactions": {
+				"chain": 87.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.5491791210547388,
+					"element": "storm",
+					"pointer": {
+						"x": 74.08091735839844,
+						"y": 572.3270263671875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.610796101651831,
+					"element": "storm",
+					"pointer": {
+						"x": 67.51919555664063,
+						"y": 582.7559204101563
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.3507960525855296,
+					"element": "storm",
+					"pointer": {
+						"x": 99.34416198730467,
+						"y": 541.8172607421875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.9607960159744005,
+					"element": "fire",
+					"pointer": {
+						"x": 163.96237182617188,
+						"y": 499.0181579589844
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "sanctuary"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 99.0,
+			"reactions": {
+				"chain": 76.0,
+				"explosion": 0.0,
+				"melt": 0.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -0.31742310947851754,
+					"element": "storm",
+					"pointer": {
+						"x": 430.0085754394531,
+						"y": 621.5761108398438
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.558178979509647,
+					"element": "storm",
+					"pointer": {
+						"x": 73.08259582519531,
+						"y": 573.8247680664063
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -0.7257960208029419,
+					"element": "fire",
+					"pointer": {
+						"x": 389.5942687988281,
+						"y": 551.2537841796875
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.4732960300371585,
+					"element": "fire",
+					"pointer": {
+						"x": 259.46917724609375,
+						"y": 484.9498901367187
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "sanctuary"
+		},
+		{
+			"continues": 0.0,
+			"hp": 3.0,
+			"id": 100.0,
+			"reactions": {
+				"chain": 0.0,
+				"explosion": 0.0,
+				"melt": 1.0,
+				"shatter": 0.0
+			},
+			"shots": [
+				{
+					"angle": -2.610796101651831,
+					"element": "fire",
+					"pointer": {
+						"x": 67.51919555664063,
+						"y": 582.7559204101563
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.0746469265771004,
+					"element": "ice",
+					"pointer": {
+						"x": 335.20855712890625,
+						"y": 508.1155700683594
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.2246079201487574,
+					"element": "ice",
+					"pointer": {
+						"x": 118.35671997070313,
+						"y": 525.2457275390625
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -1.115795983928577,
+					"element": "ice",
+					"pointer": {
+						"x": 327.89251708984375,
+						"y": 504.3478393554687
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.448296004108709,
+					"element": "fire",
+					"pointer": {
+						"x": 86.17132568359375,
+						"y": 556.1847534179688
+					},
+					"power": 1.0
+				},
+				{
+					"angle": -2.3507960525855296,
+					"element": "fire",
+					"pointer": {
+						"x": 99.34416198730467,
+						"y": 541.8172607421875
+					},
+					"power": 1.0
+				}
+			],
+			"stars": 3.0,
+			"theme": "sanctuary"
+		}
+	],
+	"max_projectile_distance": 2304.0,
+	"pointer_distance": 200.0,
+	"stats": {
+		"beam_width": 2.0,
+		"candidates": 15.0,
+		"fixed_steps": 6447333.0,
+		"replay_volleys": 303.0,
+		"search_volleys": 10548.0
+	},
+	"status": "verified"
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+ <linearGradient id="rim" x1="0" y1="0" x2="0.25" y2="1"><stop stop-color="#DFCAFF"/><stop offset=".45" stop-color="#B298F1"/><stop offset="1" stop-color="#6E51B5"/></linearGradient>
+ <linearGradient id="field" x1="0" y1="0" x2="0.5" y2="1"><stop stop-color="#B298F1"/><stop offset="1" stop-color="#6E51B5"/></linearGradient>
+</defs>
+<circle cx="64" cy="68" r="54" fill="#6E51B5" stroke="#25384E" stroke-width="7"/>
+<circle cx="64" cy="60" r="54" fill="url(#rim)" stroke="#25384E" stroke-width="7"/>
+<circle cx="64" cy="61" r="42" fill="url(#field)"/>
+<path d="M24 42C30 28 40 21 54 19" fill="none" stroke="#DFCAFF" stroke-width="6" stroke-linecap="round"/>
+
+<path d="M77 23L39 66L58 68L48 105L94 54L71 52Z" fill="#F4E9FF" stroke="#25384E" stroke-width="6" stroke-linejoin="round"/>
+<path d="M77 23L52 61L66 63L48 105L77 61L64 59Z" fill="#FFFFFF"/>
+<path d="M71 52L94 54L48 105L77 61Z" fill="#CCB9F0"/>
+<path d="M39 66L58 68L48 105L63 70Z" fill="#B79ED8"/>
+
+</svg>

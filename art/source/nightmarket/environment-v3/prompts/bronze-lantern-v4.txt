@@ -1,0 +1,10 @@
+Use case: lighting-weather
+Asset type: isolated source reference for Tripo image-to-3D reconstruction.
+
+Input images: Image 1 is the approved open-battle-v4.png for the shared fantasy night-market art direction. Image 2 is the approved slot-machine-v1.png for the bronze, lacquer, jade, and carving finish. Image 3 is bronze-lantern-v3.png and is the exact lantern to correct. Preserve the complete lantern design from Image 3: hanging ring, octagonal caps, guardian-mask relief, jade inset, red lacquer bands, eight connected bronze ribs, ivory paper panels, and bottom cap.
+
+Primary request: turn Image 3 into a softly lit, unlit product reference. Change only the background and illumination. The entire background, including the aperture in the hanging ring, must be seamless very pale neutral gray. Remove all dark vignette, amber background haze, glow, bloom, and spill light. Switch the paper's internal light off: the paper remains opaque warm ivory with visible fibres and printed cloud motifs, lit only by the same broad near-neutral studio light as the bronze. Remove warm light shining from inside the panels. Preserve the mature hand-painted material detail and shallow carved recesses; retain restrained bronze reflections and moderate, readable form shading.
+
+Composition: one complete centered object in the same slightly elevated front-right three-quarter view, with clear margin around the complete ring and bottom cap. No floor, ground patch, supporting pedestal, wall, mounting scene, cast-shadow patch, extra object, split view, label, text, watermark, or white outline.
+
+Constraints: do not change geometry, ornament, colors, or identity. No emissive surface, illuminated paper, light source inside the object, halo, rim light, atmospheric effect, vignette, or dark background. This is the unlit source asset; actual amber emission and lights will be authored in Blender and the game.

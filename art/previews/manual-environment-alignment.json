@@ -1,0 +1,65 @@
+{
+  "source": {
+    "meshes": 14,
+    "triangles": 19954,
+    "surfaces": 22,
+    "atlas_image": "EchoRuins PaintedAtlas",
+    "atlas_size": [
+      2048,
+      2048
+    ],
+    "ground": {
+      "threshold_screen_bounds": [
+        187.5000023841858,
+        623.9999981440211,
+        292.4999976158142,
+        724.4614638248331
+      ],
+      "join_screen_y": 682.7023647076383,
+      "threshold_coincident_positions": 9,
+      "shared_join_positions": 2,
+      "threshold_uv_top_join_bottom": [
+        0.28076171875,
+        0.16264088451862335,
+        0.07861331105232239
+      ],
+      "paving_uv_top_bottom": [
+        0.99169921875,
+        0.29345703125
+      ],
+      "max_threshold_uv_error": 7.0536479990224166e-09
+    }
+  },
+  "glb": {
+    "meshes": 14,
+    "triangles": 19954,
+    "surfaces": 22,
+    "atlas_image": "environment_atlas",
+    "atlas_size": [
+      2048,
+      2048
+    ],
+    "ground": {
+      "threshold_screen_bounds": [
+        187.5000023841858,
+        623.9999981440211,
+        292.4999976158142,
+        724.4614638248331
+      ],
+      "join_screen_y": 682.7023647076383,
+      "threshold_coincident_positions": 9,
+      "shared_join_positions": 2,
+      "threshold_uv_top_join_bottom": [
+        0.28076171875,
+        0.16264086961746216,
+        0.07861328125
+      ],
+      "paving_uv_top_bottom": [
+        0.99169921875,
+        0.29345703125
+      ],
+      "max_threshold_uv_error": 2.8196729617846472e-08
+    }
+  },
+  "failures": []
+}

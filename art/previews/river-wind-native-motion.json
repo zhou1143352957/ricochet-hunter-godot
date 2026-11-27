@@ -1,0 +1,545 @@
+{
+	"checks": 125,
+	"failures": 0,
+	"frames": [
+		{
+			"motion_time": 0.731434666666667,
+			"path": "res://art/previews/river-wind-frames/frame-000.png"
+		},
+		{
+			"motion_time": 0.768464,
+			"path": "res://art/previews/river-wind-frames/frame-001.png"
+		},
+		{
+			"motion_time": 0.844846333333334,
+			"path": "res://art/previews/river-wind-frames/frame-002.png"
+		},
+		{
+			"motion_time": 0.947832333333334,
+			"path": "res://art/previews/river-wind-frames/frame-003.png"
+		},
+		{
+			"motion_time": 1.03437233333333,
+			"path": "res://art/previews/river-wind-frames/frame-004.png"
+		},
+		{
+			"motion_time": 1.11253088888889,
+			"path": "res://art/previews/river-wind-frames/frame-005.png"
+		},
+		{
+			"motion_time": 1.19576688888889,
+			"path": "res://art/previews/river-wind-frames/frame-006.png"
+		},
+		{
+			"motion_time": 1.271553,
+			"path": "res://art/previews/river-wind-frames/frame-007.png"
+		},
+		{
+			"motion_time": 1.357998,
+			"path": "res://art/previews/river-wind-frames/frame-008.png"
+		},
+		{
+			"motion_time": 1.44063833333333,
+			"path": "res://art/previews/river-wind-frames/frame-009.png"
+		},
+		{
+			"motion_time": 1.52515933333333,
+			"path": "res://art/previews/river-wind-frames/frame-010.png"
+		},
+		{
+			"motion_time": 1.61875222222222,
+			"path": "res://art/previews/river-wind-frames/frame-011.png"
+		},
+		{
+			"motion_time": 1.691632,
+			"path": "res://art/previews/river-wind-frames/frame-012.png"
+		},
+		{
+			"motion_time": 1.77676,
+			"path": "res://art/previews/river-wind-frames/frame-013.png"
+		},
+		{
+			"motion_time": 1.864903,
+			"path": "res://art/previews/river-wind-frames/frame-014.png"
+		},
+		{
+			"motion_time": 1.94823966666667,
+			"path": "res://art/previews/river-wind-frames/frame-015.png"
+		},
+		{
+			"motion_time": 2.03405133333333,
+			"path": "res://art/previews/river-wind-frames/frame-016.png"
+		},
+		{
+			"motion_time": 2.11352988888889,
+			"path": "res://art/previews/river-wind-frames/frame-017.png"
+		},
+		{
+			"motion_time": 2.182862,
+			"path": "res://art/previews/river-wind-frames/frame-018.png"
+		},
+		{
+			"motion_time": 2.27621366666667,
+			"path": "res://art/previews/river-wind-frames/frame-019.png"
+		},
+		{
+			"motion_time": 2.36241466666667,
+			"path": "res://art/previews/river-wind-frames/frame-020.png"
+		},
+		{
+			"motion_time": 2.44602988888889,
+			"path": "res://art/previews/river-wind-frames/frame-021.png"
+		},
+		{
+			"motion_time": 2.52933688888889,
+			"path": "res://art/previews/river-wind-frames/frame-022.png"
+		},
+		{
+			"motion_time": 2.61194988888889,
+			"path": "res://art/previews/river-wind-frames/frame-023.png"
+		},
+		{
+			"motion_time": 2.68362666666666,
+			"path": "res://art/previews/river-wind-frames/frame-024.png"
+		},
+		{
+			"motion_time": 2.771267,
+			"path": "res://art/previews/river-wind-frames/frame-025.png"
+		},
+		{
+			"motion_time": 2.86458333333333,
+			"path": "res://art/previews/river-wind-frames/frame-026.png"
+		},
+		{
+			"motion_time": 2.941606,
+			"path": "res://art/previews/river-wind-frames/frame-027.png"
+		},
+		{
+			"motion_time": 3.02215488888889,
+			"path": "res://art/previews/river-wind-frames/frame-028.png"
+		},
+		{
+			"motion_time": 3.10380888888889,
+			"path": "res://art/previews/river-wind-frames/frame-029.png"
+		},
+		{
+			"motion_time": 3.19278433333333,
+			"path": "res://art/previews/river-wind-frames/frame-030.png"
+		},
+		{
+			"motion_time": 3.28076466666666,
+			"path": "res://art/previews/river-wind-frames/frame-031.png"
+		},
+		{
+			"motion_time": 3.36411433333333,
+			"path": "res://art/previews/river-wind-frames/frame-032.png"
+		},
+		{
+			"motion_time": 3.44477588888889,
+			"path": "res://art/previews/river-wind-frames/frame-033.png"
+		},
+		{
+			"motion_time": 3.51666666666666,
+			"path": "res://art/previews/river-wind-frames/frame-034.png"
+		},
+		{
+			"motion_time": 3.609758,
+			"path": "res://art/previews/river-wind-frames/frame-035.png"
+		},
+		{
+			"motion_time": 3.69762933333333,
+			"path": "res://art/previews/river-wind-frames/frame-036.png"
+		},
+		{
+			"motion_time": 3.782245,
+			"path": "res://art/previews/river-wind-frames/frame-037.png"
+		},
+		{
+			"motion_time": 3.866851,
+			"path": "res://art/previews/river-wind-frames/frame-038.png"
+		},
+		{
+			"motion_time": 3.94404188888889,
+			"path": "res://art/previews/river-wind-frames/frame-039.png"
+		},
+		{
+			"motion_time": 4.01960666666666,
+			"path": "res://art/previews/river-wind-frames/frame-040.png"
+		},
+		{
+			"motion_time": 4.10619266666666,
+			"path": "res://art/previews/river-wind-frames/frame-041.png"
+		},
+		{
+			"motion_time": 4.19051633333333,
+			"path": "res://art/previews/river-wind-frames/frame-042.png"
+		},
+		{
+			"motion_time": 4.278692,
+			"path": "res://art/previews/river-wind-frames/frame-043.png"
+		},
+		{
+			"motion_time": 4.36449833333333,
+			"path": "res://art/previews/river-wind-frames/frame-044.png"
+		},
+		{
+			"motion_time": 4.44657188888889,
+			"path": "res://art/previews/river-wind-frames/frame-045.png"
+		},
+		{
+			"motion_time": 4.51666666666666,
+			"path": "res://art/previews/river-wind-frames/frame-046.png"
+		},
+		{
+			"motion_time": 4.60503288888889,
+			"path": "res://art/previews/river-wind-frames/frame-047.png"
+		},
+		{
+			"motion_time": 4.68877288888889,
+			"path": "res://art/previews/river-wind-frames/frame-048.png"
+		},
+		{
+			"motion_time": 4.77221133333333,
+			"path": "res://art/previews/river-wind-frames/frame-049.png"
+		},
+		{
+			"motion_time": 4.85139266666666,
+			"path": "res://art/previews/river-wind-frames/frame-050.png"
+		},
+		{
+			"motion_time": 4.94305833333333,
+			"path": "res://art/previews/river-wind-frames/frame-051.png"
+		},
+		{
+			"motion_time": 5.01666666666666,
+			"path": "res://art/previews/river-wind-frames/frame-052.png"
+		},
+		{
+			"motion_time": 5.103516,
+			"path": "res://art/previews/river-wind-frames/frame-053.png"
+		},
+		{
+			"motion_time": 5.19150733333333,
+			"path": "res://art/previews/river-wind-frames/frame-054.png"
+		},
+		{
+			"motion_time": 5.28593833333333,
+			"path": "res://art/previews/river-wind-frames/frame-055.png"
+		},
+		{
+			"motion_time": 5.359154,
+			"path": "res://art/previews/river-wind-frames/frame-056.png"
+		},
+		{
+			"motion_time": 5.434499,
+			"path": "res://art/previews/river-wind-frames/frame-057.png"
+		},
+		{
+			"motion_time": 5.52252666666667,
+			"path": "res://art/previews/river-wind-frames/frame-058.png"
+		},
+		{
+			"motion_time": 5.606176,
+			"path": "res://art/previews/river-wind-frames/frame-059.png"
+		},
+		{
+			"motion_time": 5.691312,
+			"path": "res://art/previews/river-wind-frames/frame-060.png"
+		},
+		{
+			"motion_time": 5.78555333333333,
+			"path": "res://art/previews/river-wind-frames/frame-061.png"
+		},
+		{
+			"motion_time": 5.860089,
+			"path": "res://art/previews/river-wind-frames/frame-062.png"
+		},
+		{
+			"motion_time": 5.94698,
+			"path": "res://art/previews/river-wind-frames/frame-063.png"
+		},
+		{
+			"motion_time": 6.02983522222222,
+			"path": "res://art/previews/river-wind-frames/frame-064.png"
+		},
+		{
+			"motion_time": 6.11357988888889,
+			"path": "res://art/previews/river-wind-frames/frame-065.png"
+		},
+		{
+			"motion_time": 6.199944,
+			"path": "res://art/previews/river-wind-frames/frame-066.png"
+		},
+		{
+			"motion_time": 6.27638888888889,
+			"path": "res://art/previews/river-wind-frames/frame-067.png"
+		},
+		{
+			"motion_time": 6.38055555555555,
+			"path": "res://art/previews/river-wind-frames/frame-068.png"
+		},
+		{
+			"motion_time": 6.466151,
+			"path": "res://art/previews/river-wind-frames/frame-069.png"
+		},
+		{
+			"motion_time": 6.550896,
+			"path": "res://art/previews/river-wind-frames/frame-070.png"
+		},
+		{
+			"motion_time": 6.635641,
+			"path": "res://art/previews/river-wind-frames/frame-071.png"
+		},
+		{
+			"motion_time": 6.703437,
+			"path": "res://art/previews/river-wind-frames/frame-072.png"
+		},
+		{
+			"motion_time": 6.788182,
+			"path": "res://art/previews/river-wind-frames/frame-073.png"
+		},
+		{
+			"motion_time": 6.87292700000001,
+			"path": "res://art/previews/river-wind-frames/frame-074.png"
+		},
+		{
+			"motion_time": 6.95767200000001,
+			"path": "res://art/previews/river-wind-frames/frame-075.png"
+		},
+		{
+			"motion_time": 7.04241700000001,
+			"path": "res://art/previews/river-wind-frames/frame-076.png"
+		},
+		{
+			"motion_time": 7.12716200000001,
+			"path": "res://art/previews/river-wind-frames/frame-077.png"
+		},
+		{
+			"motion_time": 7.21190700000001,
+			"path": "res://art/previews/river-wind-frames/frame-078.png"
+		},
+		{
+			"motion_time": 7.29665200000001,
+			"path": "res://art/previews/river-wind-frames/frame-079.png"
+		},
+		{
+			"motion_time": 7.36444800000001,
+			"path": "res://art/previews/river-wind-frames/frame-080.png"
+		},
+		{
+			"motion_time": 7.44919300000002,
+			"path": "res://art/previews/river-wind-frames/frame-081.png"
+		},
+		{
+			"motion_time": 7.53393800000002,
+			"path": "res://art/previews/river-wind-frames/frame-082.png"
+		},
+		{
+			"motion_time": 7.61868300000002,
+			"path": "res://art/previews/river-wind-frames/frame-083.png"
+		},
+		{
+			"motion_time": 7.70342800000002,
+			"path": "res://art/previews/river-wind-frames/frame-084.png"
+		},
+		{
+			"motion_time": 7.78817300000002,
+			"path": "res://art/previews/river-wind-frames/frame-085.png"
+		},
+		{
+			"motion_time": 7.87291800000002,
+			"path": "res://art/previews/river-wind-frames/frame-086.png"
+		},
+		{
+			"motion_time": 7.95766300000003,
+			"path": "res://art/previews/river-wind-frames/frame-087.png"
+		},
+		{
+			"motion_time": 8.02545900000003,
+			"path": "res://art/previews/river-wind-frames/frame-088.png"
+		},
+		{
+			"motion_time": 8.11020400000003,
+			"path": "res://art/previews/river-wind-frames/frame-089.png"
+		},
+		{
+			"motion_time": 8.19494900000003,
+			"path": "res://art/previews/river-wind-frames/frame-090.png"
+		},
+		{
+			"motion_time": 8.27969400000003,
+			"path": "res://art/previews/river-wind-frames/frame-091.png"
+		},
+		{
+			"motion_time": 8.36443900000003,
+			"path": "res://art/previews/river-wind-frames/frame-092.png"
+		},
+		{
+			"motion_time": 8.4364016666667,
+			"path": "res://art/previews/river-wind-frames/frame-093.png"
+		},
+		{
+			"motion_time": 8.5380956666667,
+			"path": "res://art/previews/river-wind-frames/frame-094.png"
+		},
+		{
+			"motion_time": 8.62255833333337,
+			"path": "res://art/previews/river-wind-frames/frame-095.png"
+		}
+	],
+	"regions": {
+		"bridge_planks": {
+			"bounds": [
+				199,
+				664,
+				12,
+				12
+			],
+			"minimum_changed_pixels": 0,
+			"paused": {
+				"changed_pixels": 0,
+				"mean_channel_difference": 0.0
+			},
+			"playing": {
+				"changed_pixels": 0,
+				"mean_channel_difference": 0.0
+			},
+			"resumed": {
+				"changed_pixels": 0,
+				"mean_channel_difference": 0.0
+			}
+		},
+		"leaves_left": {
+			"bounds": [
+				0,
+				20,
+				17,
+				65
+			],
+			"minimum_changed_pixels": 30,
+			"paused": {
+				"changed_pixels": 0,
+				"mean_channel_difference": 0.0
+			},
+			"playing": {
+				"changed_pixels": 422,
+				"mean_channel_difference": 0.051972910056107
+			},
+			"resumed": {
+				"changed_pixels": 371,
+				"mean_channel_difference": 0.0367089582963946
+			}
+		},
+		"leaves_right": {
+			"bounds": [
+				465,
+				20,
+				15,
+				65
+			],
+			"minimum_changed_pixels": 30,
+			"paused": {
+				"changed_pixels": 0,
+				"mean_channel_difference": 0.0
+			},
+			"playing": {
+				"changed_pixels": 297,
+				"mean_channel_difference": 0.0451737905007142
+			},
+			"resumed": {
+				"changed_pixels": 262,
+				"mean_channel_difference": 0.0331784824988781
+			}
+		},
+		"reeds_left": {
+			"bounds": [
+				0,
+				463,
+				18,
+				34
+			],
+			"minimum_changed_pixels": 10,
+			"paused": {
+				"changed_pixels": 0,
+				"mean_channel_difference": 0.0
+			},
+			"playing": {
+				"changed_pixels": 178,
+				"mean_channel_difference": 0.0213187240827058
+			},
+			"resumed": {
+				"changed_pixels": 174,
+				"mean_channel_difference": 0.0174056989889519
+			}
+		},
+		"reeds_right": {
+			"bounds": [
+				463,
+				468,
+				17,
+				33
+			],
+			"minimum_changed_pixels": 10,
+			"paused": {
+				"changed_pixels": 0,
+				"mean_channel_difference": 0.0
+			},
+			"playing": {
+				"changed_pixels": 206,
+				"mean_channel_difference": 0.0491932016076322
+			},
+			"resumed": {
+				"changed_pixels": 189,
+				"mean_channel_difference": 0.0385283054656665
+			}
+		},
+		"river_left": {
+			"bounds": [
+				73,
+				687,
+				82,
+				30
+			],
+			"minimum_changed_pixels": 30,
+			"paused": {
+				"changed_pixels": 0,
+				"mean_channel_difference": 0.0
+			},
+			"playing": {
+				"changed_pixels": 1148,
+				"mean_channel_difference": 0.0241569684328749
+			},
+			"resumed": {
+				"changed_pixels": 1032,
+				"mean_channel_difference": 0.0220319885548537
+			}
+		},
+		"river_right": {
+			"bounds": [
+				321,
+				679,
+				104,
+				38
+			],
+			"minimum_changed_pixels": 30,
+			"paused": {
+				"changed_pixels": 0,
+				"mean_channel_difference": 0.0
+			},
+			"playing": {
+				"changed_pixels": 1778,
+				"mean_channel_difference": 0.0195979203138998
+			},
+			"resumed": {
+				"changed_pixels": 1661,
+				"mean_channel_difference": 0.0180433173883862
+			}
+		}
+	},
+	"renderer": "Apple M4",
+	"resolution": [
+		480,
+		800
+	],
+	"status": "pass"
+}

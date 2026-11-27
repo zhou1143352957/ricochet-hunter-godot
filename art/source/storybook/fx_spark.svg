@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" data-codeart="storybook-element-spark" data-anchor="48 48"><defs></defs><g stroke-linecap="round" stroke-linejoin="round">
+<path d="M48 8 Q52 39 59 42 L88 48 L60 55 Q53 63 48 88 Q43 63 36 55 L8 48 L35 42 Q43 35 48 8Z" fill="#e3c7df" stroke="#a183a5" stroke-width="1.5"/>
+<path d="M48 24 L52 44 L73 48 L52 52 L48 73 L44 52 L24 48 L44 44Z" fill="#fff8dd"/>
+<path d="M20 19 L27 26 M72 21 L66 27 M72 72 L78 78 M25 72 L19 78" fill="none" stroke="#f1dfb8" stroke-width="2.0"/>
+</g></svg>

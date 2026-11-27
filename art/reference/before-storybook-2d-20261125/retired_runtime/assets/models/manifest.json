@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "units": "metres",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "authored_in": "5.1.1",
+  "assets": [
+    {
+      "asset": "hunter",
+      "path": "res://assets/models/hunter.glb",
+      "root": "Hunter",
+      "bounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.3840065002441406
+        ],
+        "max": [
+          0.5,
+          1.7509888410568237,
+          0.3840065002441406
+        ]
+      },
+      "center_y": 0.8275567034262324,
+      "height": 1.7509888930278135,
+      "width": 1.0,
+      "triangles": 12080,
+      "mesh_nodes": 10,
+      "surface_count": 23,
+      "material_count": 9,
+      "materials": [
+        "Hunter_DetailInk",
+        "Hunter_EyeSurface",
+        "Hunter_FaceSkin",
+        "Hunter_ToonFabric",
+        "Hunter_ToonHair",
+        "Hunter_ToonLeaf",
+        "Hunter_ToonLeather",
+        "Hunter_ToonMetal",
+        "Hunter_ToonWood"
+      ],
+      "parts": [
+        "Body",
+        "Cape",
+        "Charm",
+        "DrawHand",
+        "ElasticLeft",
+        "ElasticRight",
+        "Head",
+        "LeftArm",
+        "LeftForearm",
+        "RightArm"
+      ],
+      "bytes": 804556,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        512,
+        512
+      ],
+      "texture_path": "res://assets/textures/characters/hunter-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art",
+      "animations": [
+        "idle",
+        "draw",
+        "release"
+      ],
+      "animation_lengths": {
+        "idle": 2,
+        "draw": 1,
+        "release": 0.4
+      },
+      "animation_fps": 120
+    },
+    {
+      "asset": "slime",
+      "path": "res://assets/models/slime.glb",
+      "root": "Slime",
+      "bounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.37983325123786926
+        ],
+        "max": [
+          0.5,
+          1.0348786115646362,
+          0.37983325123786926
+        ]
+      },
+      "center_y": 0.37193809018667606,
+      "height": 1.0348786400502799,
+      "width": 1.0,
+      "triangles": 3540,
+      "mesh_nodes": 3,
+      "surface_count": 6,
+      "material_count": 5,
+      "materials": [
+        "Slime_DetailInk",
+        "Slime_EyeSurface",
+        "Slime_ToonLeaf",
+        "Slime_ToonMetal",
+        "Slime_ToonSap"
+      ],
+      "parts": [
+        "Body",
+        "Crown",
+        "Head"
+      ],
+      "bytes": 198768,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        256,
+        256
+      ],
+      "texture_path": "res://assets/textures/characters/slime-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art"
+    },
+    {
+      "asset": "golem",
+      "path": "res://assets/models/golem.glb",
+      "root": "Golem",
+      "bounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.2377246618270874
+        ],
+        "max": [
+          0.5,
+          1.0186424255371094,
+          0.2377246618270874
+        ]
+      },
+      "center_y": 0.4660611860480912,
+      "height": 1.0186424067785638,
+      "width": 1.0,
+      "triangles": 3556,
+      "mesh_nodes": 6,
+      "surface_count": 17,
+      "material_count": 7,
+      "materials": [
+        "Golem_AmberCore",
+        "Golem_DetailInk",
+        "Golem_EyeSurface",
+        "Golem_ToonFabric",
+        "Golem_ToonLeaf",
+        "Golem_ToonMetal",
+        "Golem_ToonStone"
+      ],
+      "parts": [
+        "Body",
+        "Head",
+        "LeftArm",
+        "LeftShoulder",
+        "RightArm",
+        "RightShoulder"
+      ],
+      "bytes": 252144,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        256,
+        256
+      ],
+      "texture_path": "res://assets/textures/characters/golem-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art"
+    },
+    {
+      "asset": "boss",
+      "path": "res://assets/models/boss.glb",
+      "root": "Boss",
+      "bounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.20025531947612762
+        ],
+        "max": [
+          0.5,
+          0.9642963409423828,
+          0.20025531947612762
+        ]
+      },
+      "center_y": 0.4802247617582155,
+      "height": 0.9642963340543397,
+      "width": 1.0,
+      "triangles": 5324,
+      "mesh_nodes": 6,
+      "surface_count": 18,
+      "material_count": 6,
+      "materials": [
+        "Boss_AmberCore",
+        "Boss_DetailInk",
+        "Boss_EyeSurface",
+        "Boss_ToonLeaf",
+        "Boss_ToonMetal",
+        "Boss_ToonStone"
+      ],
+      "parts": [
+        "Body",
+        "Head",
+        "LeftArm",
+        "LeftShoulder",
+        "RightArm",
+        "RightShoulder"
+      ],
+      "bytes": 428212,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        512,
+        512
+      ],
+      "texture_path": "res://assets/textures/characters/boss-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art"
+    },
+    {
+      "asset": "barrel",
+      "path": "res://assets/models/barrel.glb",
+      "root": "Barrel",
+      "bounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.5430722832679749
+        ],
+        "max": [
+          0.5,
+          1.1080421209335327,
+          0.5430722832679749
+        ]
+      },
+      "center_y": 0.4342715357344789,
+      "height": 1.1080420802294322,
+      "width": 1.0,
+      "triangles": 3008,
+      "mesh_nodes": 1,
+      "surface_count": 6,
+      "material_count": 6,
+      "materials": [
+        "Barrel_AmberCore",
+        "Barrel_DetailInk",
+        "Barrel_ToonLeaf",
+        "Barrel_ToonMetal",
+        "Barrel_ToonWood",
+        "Barrel_ToonWoodEnd"
+      ],
+      "parts": [
+        "Body"
+      ],
+      "bytes": 210492,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        256,
+        256
+      ],
+      "texture_path": "res://assets/textures/characters/barrel-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art"
+    },
+    {
+      "asset": "pillar",
+      "path": "res://assets/models/pillar.glb",
+      "root": "Pillar",
+      "bounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.5601243376731873,
+          0.5
+        ]
+      },
+      "center_y": 0.26,
+      "height": 0.5601243376731873,
+      "width": 1.0,
+      "triangles": 1260,
+      "mesh_nodes": 1,
+      "surface_count": 5,
+      "material_count": 5,
+      "materials": [
+        "Pillar_DetailInk",
+        "Pillar_ToonFabric",
+        "Pillar_ToonLeaf",
+        "Pillar_ToonMetal",
+        "Pillar_ToonStone"
+      ],
+      "parts": [
+        "Body"
+      ],
+      "bytes": 96440,
+      "vertex_color": "COLOR_0",
+      "textures": 1,
+      "texture_size": [
+        256,
+        256
+      ],
+      "texture_path": "res://assets/textures/characters/pillar-albedo.png",
+      "uv": "TEXCOORD_0",
+      "vertex_color_role": "White multiplier; PaintSource retained in Blender",
+      "source": "Original artwork authored with Blender; no third-party art"
+    }
+  ],
+  "total_bytes": 1990612,
+  "total_triangles": 28768,
+  "note": "Original rounded geometry with hand-painted material atlases. COLOR_0 is a white multiplier. Runtime collision remains in the battle simulation."
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="32" viewBox="0 0 64 32" data-codeart="storybook-fieldstone-course" data-anchor="32 16"><defs><style>
+.stone{fill:url(#stone-wash);stroke:#59726a;stroke-width:1.25;}
+.light{fill:#dedfc1;stroke:none;}
+.face{fill:#b5c5ae;stroke:none;}
+.shade{fill:#829c90;stroke:none;}
+.moss{fill:#87ab78;stroke:none;}
+.moss-light{fill:#b4c695;stroke:none;}
+.mark{fill:none;stroke:#91a698;stroke-width:0.9;}
+.rim{fill:none;stroke:#edf0d4;stroke-width:0.85;}
+</style><linearGradient id="stone-wash" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#d1d6b8"/><stop offset="0.55" stop-color="#bac6ad"/><stop offset="1" stop-color="#95aa9b"/></linearGradient></defs><g stroke-linecap="round" stroke-linejoin="round">
+<g data-rock="left-course">
+ <path class="stone" d="M5 8 L10 5 L19 6 L25 11 L24 24 L19 29 L9 28 L3 23 L3 14Z"/>
+ <path class="light" d="M6 9 L10 6 L19 7 L24 11 L18 15 L11 13 L4 15Z"/>
+ <path class="face" d="M4 16 L11 15 L18 17 L19 25 L13 27 L7 25 L4 22Z"/>
+ <path class="shade" d="M19 16 L24 12 L23 24 L18 28 L15 28Z"/>
+ <path class="rim" d="M9 9 L14 8 L19 10"/>
+ <path class="mark" d="M8 18 L12 20 L10 23 M16 11 L17 15"/>
+</g>
+<g data-rock="middle-course">
+ <path class="stone" d="M26 4 L32 2 L40 5 L44 11 L42 23 L36 28 L25 26 L22 18 L23 10Z"/>
+ <path class="light" d="M26 5 L32 3 L39 6 L43 11 L34 14 L26 11 L24 10Z"/>
+ <path class="face" d="M24 12 L33 15 L36 14 L35 23 L29 26 L25 24 L23 18Z"/>
+ <path class="shade" d="M37 14 L43 12 L41 23 L36 27 L32 26Z"/>
+ <path class="rim" d="M28 7 L32 5 L36 7"/>
+ <path class="mark" d="M29 14 L28 19 L31 22"/>
+</g>
+<g data-rock="right-course">
+ <path class="stone" d="M45 7 L53 5 L59 9 L61 17 L59 26 L53 29 L43 27 L40 20 L41 12Z"/>
+ <path class="light" d="M45 8 L52 6 L58 10 L60 15 L53 17 L46 14 L42 14Z"/>
+ <path class="face" d="M42 16 L47 15 L53 18 L54 25 L48 27 L43 24 L41 20Z"/>
+ <path class="shade" d="M54 18 L60 16 L58 25 L53 28 L50 27Z"/>
+ <path class="rim" d="M47 10 L51 8 L55 10"/>
+ <path class="mark" d="M47 19 L50 22 L48 25"/>
+</g>
+<path class="moss" d="M27 24 L30 21 L34 22 L35 25 L40 23 L40 26 L35 27 L29 26Z M55 9 L58 10 L59 14 L56 16 L54 14Z"/>
+<path class="moss-light" d="M29 23 L32 22 L33 24 L30 25Z M56 11 L58 12 L57 14 L55 14Z"/>
+</g></svg>

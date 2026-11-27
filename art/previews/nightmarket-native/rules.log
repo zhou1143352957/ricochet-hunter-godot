@@ -1,0 +1,24 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+CONFIG rules: income=1/4.0s kill_reward_interval=6 wave_groups=[[4, 4, 4], [6, 6, 6], [24], [32], [38], [40, 7]] total_enemies=171
+CASE rules: run lifecycle
+CASE rules: run-local deterministic randomness
+CASE rules: draw cost and unclaimed rewards
+CASE rules: unclaimed reward credit at the affordability boundary
+CASE rules: card ownership and free placement
+CASE rules: full hand preserves reel actions
+CASE rules: open two-dimensional pursuit
+CASE rules: attacks require actual range
+CASE rules: death and target reselection
+CASE rules: ranged fighters create distance
+CASE rules: real spell reward coverage
+CASE rules: area spell ice
+CASE rules: area spell lightning
+CASE rules: area spell blast
+CASE rules: area spell heal
+CASE rules: area spell barrier
+CASE rules: area spell repel
+CASE rules: camp damage and terminal defeat
+CASE rules: complete simulation pause
+CASE rules: normal wave entry
+PASS rules: 385 checks

@@ -1,0 +1,78 @@
+"""Author the forest courtyard as editable, portable SVG illustrations."""
+
+import json
+import math
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+
+SOURCE = Path(__file__).resolve().parent
+
+
+def element(tag, **attributes):
+    attributes = {
+        key.replace("_", "-"): value
+        for key, value in attributes.items()
+        if value is not None
+    }
+    values = " ".join(
+        f'{name}="{escape(str(value))}"' for name, value in attributes.items()
+    )
+    return f"<{tag} {values}/>"
+
+
+def path(d, fill, stroke=None, width=1.0, **attributes):
+    return element(
+        "path",
+        d=d,
+        fill=fill,
+        stroke=stroke,
+        stroke_width=width if stroke else None,
+        stroke_linecap="round" if stroke else None,
+        stroke_linejoin="round" if stroke else None,
+        **attributes,
+    )
+
+
+def group(contents, transform=None, opacity=None):
+    attributes = ""
+    if transform:
+        attributes += f' transform="{transform}"'
+    if opacity is not None:
+        attributes += f' opacity="{opacity}"'
+    return "<g" + attributes + ">" + "".join(contents) + "</g>"
+
+
+def leaf(x, y, scale=1.0, turn=0.0, color="#90b58e", shade="#5c9276"):
+    return group(
+        [
+            path(
+                "M0 0 C-9 -10 -11 -21 -5 -33 C4 -30 12 -18 9 -7 C7 -2 3 0 0 0Z",
+                color,
+                "#527d62",
+                0.7,
+            ),
+            path("M0 0 C0 -10 -1 -21 -5 -30", "none", shade, 0.8),
+            path("M-1 -10 Q-6 -14 -7 -20 M-2 -18 Q3 -20 5 -24", "none", shade, 0.5),
+            path("M-4 -29 C-8 -22 -7 -16 -5 -12", "none", "#d7e0b9", 1.25),
+        ],
+        f"translate({x} {y}) rotate({turn}) scale({scale})",
+    )
+
+
+
+
+
+
+def document(width, height, contents, definitions="", anchor=None):
+    anchor_attribute = f' data-anchor="{anchor}"' if anchor else ""
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+        f'viewBox="0 0 {width} {height}" data-codeart="storybook"{anchor_attribute}>\n'
+        + definitions
+        + "\n".join(contents)
+        + "\n</svg>\n"
+    )
+
+

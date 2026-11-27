@@ -1,0 +1,43 @@
+{
+  "art_source": "Blender-authored geometry and pigment materials + gpt-image-2.5-flare visual reference",
+  "image_model_used": true,
+  "visual_reference": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/references/riverbank-oak-turnaround.png",
+  "reference_use": "Upper-left design guides crown layers, roots and bark; image pixels are not mapped as textures.",
+  "reference_limit": "The generated views are visually similar frontal views; engineering consistency is checked with real model renders.",
+  "engine": "CYCLES",
+  "blender": "5.3.0",
+  "preview": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/forest-study-draft.png",
+  "blend": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/forest-study.blend",
+  "planned_output": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/blender-cartoon/forest-study.png",
+  "game_view": {
+    "resolution": [
+      480,
+      800
+    ],
+    "camera": "PortraitOrthographicGameView",
+    "battle_field": [
+      22,
+      96,
+      436,
+      548
+    ],
+    "bridge_foot_anchor": {
+      "object": "HunterFootPlacement",
+      "world": [
+        0.0,
+        -6.252420425415039,
+        0.5099999904632568
+      ],
+      "pixel": [
+        240.0,
+        720.3000903129578
+      ]
+    }
+  },
+  "objects": 2420,
+  "mesh_objects": 2001,
+  "polygons": 103633,
+  "materials": 34,
+  "textures": 0,
+  "status": "needs-visual-review"
+}

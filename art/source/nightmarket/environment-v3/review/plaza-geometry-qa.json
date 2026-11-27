@@ -1,0 +1,167 @@
+{
+  "stage": "production_ground_camera_lighting",
+  "tripo_models_included": false,
+  "runtime_integrated": false,
+  "canvas": [
+    1600,
+    900
+  ],
+  "elevation_degrees": 55.0,
+  "pixels_per_metre": 84.09566896525297,
+  "ground_pixels_per_metre": 68.88713914873729,
+  "actor_height_metres": 1.7,
+  "actor_projected_height_pixels": 82.00001120567322,
+  "blender_horizontal_ortho_scale": 19.025949478149414,
+  "godot_keep_height_size": 10.702096922159761,
+  "stone_count": 1426,
+  "stone_thickness_metres": 0.12,
+  "joint_width_metres": 0.016,
+  "bevel_width_metres": 0.018,
+  "bevel_construction": "explicit_concentric_rings",
+  "minimum_outline_edge_metres": 0.03,
+  "non_manifold_edges": 0,
+  "paving_volume_cubic_metres": 33.72205038812573,
+  "meshes": [
+    {
+      "name": "FlagstonePaving",
+      "vertices": 30816,
+      "triangles": 55928,
+      "degenerate_geometry_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "reversed_normals": 0,
+      "dimensions_metres": [
+        21.583999633789062,
+        14.383999824523926,
+        0.11999999731779099
+      ]
+    },
+    {
+      "name": "RecessedStoneFoundation",
+      "vertices": 8,
+      "triangles": 12,
+      "degenerate_geometry_triangles": 0,
+      "degenerate_uv_triangles": 0,
+      "reversed_normals": 0,
+      "dimensions_metres": [
+        21.700000762939453,
+        14.5,
+        0.1599999964237213
+      ]
+    }
+  ],
+  "camera_checks": [
+    {
+      "anchor": "FieldTopLeft",
+      "expected_pixels": [
+        210.0,
+        200.0
+      ],
+      "projected_pixels": [
+        209.99999046325684,
+        199.99982714653015
+      ],
+      "error_pixels": 0.00017311635251728678,
+      "blender_position": [
+        -7.015819072723389,
+        3.629124402999878,
+        0.0
+      ]
+    },
+    {
+      "anchor": "FieldTopRight",
+      "expected_pixels": [
+        1550.0,
+        200.0
+      ],
+      "projected_pixels": [
+        1550.0,
+        199.99982714653015
+      ],
+      "error_pixels": 0.0001728534698486328,
+      "blender_position": [
+        8.918414115905762,
+        3.629124402999878,
+        0.0
+      ]
+    },
+    {
+      "anchor": "FieldBottomLeft",
+      "expected_pixels": [
+        210.0,
+        660.0
+      ],
+      "projected_pixels": [
+        209.99999046325684,
+        659.9998265504837
+      ],
+      "error_pixels": 0.00017371149695293,
+      "blender_position": [
+        -7.015819072723389,
+        -3.04846453666687,
+        0.0
+      ]
+    },
+    {
+      "anchor": "FieldBottomRight",
+      "expected_pixels": [
+        1550.0,
+        660.0
+      ],
+      "projected_pixels": [
+        1550.0,
+        659.9998265504837
+      ],
+      "error_pixels": 0.00017344951629638672,
+      "blender_position": [
+        8.918414115905762,
+        -3.04846453666687,
+        0.0
+      ]
+    },
+    {
+      "anchor": "Camp",
+      "expected_pixels": [
+        185.0,
+        385.0
+      ],
+      "projected_pixels": [
+        184.99999046325684,
+        384.99982953071594
+      ],
+      "error_pixels": 0.000170735837706364,
+      "blender_position": [
+        -7.313099384307861,
+        0.9435723423957825,
+        0.0
+      ]
+    },
+    {
+      "anchor": "FieldCentre",
+      "expected_pixels": [
+        880.0,
+        430.0
+      ],
+      "projected_pixels": [
+        880.0000190734863,
+        429.999840259552
+      ],
+      "error_pixels": 0.00016087513358914698,
+      "blender_position": [
+        0.9512975215911865,
+        0.2903299629688263,
+        0.0
+      ]
+    }
+  ],
+  "maps": {
+    "base_color": "textures/flagstone-basecolor-v3.png",
+    "normal": "textures/flagstone-normal-v3.png",
+    "roughness": 0.88,
+    "metallic": 0.0
+  },
+  "world_export_note": "glTF does not export the Blender world; native integration must author the matching cool ambient environment.",
+  "source_image": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/raw/stone-surface-v3.png",
+  "blend_path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/plaza-structure-v3.blend",
+  "glb_path": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/source/nightmarket/environment-v3/plaza-structure-v3.glb",
+  "glb_bytes": 6894820
+}

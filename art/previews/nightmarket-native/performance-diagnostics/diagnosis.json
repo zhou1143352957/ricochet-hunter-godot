@@ -1,0 +1,873 @@
+{
+  "created_utc": "2026-11-27T00:52:35.031706+00:00",
+  "author_scope": "Performance diagnosis subtask nightmarket_performance; no production source, tests, or art modified by this subtask.",
+  "project_root": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot",
+  "godot_executable": "/Applications/Godot.app/Contents/MacOS/Godot",
+  "godot_version": "4.7.2.stable.official.ed1daf0bf",
+  "native_runtime": {
+    "device": "Apple M4",
+    "gl_banner": "OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M4",
+    "metal_banner": "Metal 4.0 - Forward Mobile - Using Device #0: Apple - Apple M4 (Apple9)",
+    "screen_refresh_hz_observed": 75.0,
+    "default_vsync_mode_observed": 1,
+    "viewport_pixels": [
+      1600,
+      900
+    ],
+    "physics_ticks_per_second": 60
+  },
+  "fixture": {
+    "seed": 27112026,
+    "ally_count": 32,
+    "enemy_count": 32,
+    "wave_label": 6,
+    "scheduled_spawns_removed_for_fixture": true,
+    "normal_input_playtest": false,
+    "source_scripts": [
+      "res://scripts/arena_view.gd",
+      "res://scripts/combat_rules.gd",
+      "res://scripts/game_ui.gd"
+    ],
+    "art": "Original painted actor textures and continuous triangulated meshes; no resolution, triangle-count, actor-count or animation-frequency reduction.",
+    "bones_per_actor": 7,
+    "vertex_count_range_by_kind": [
+      443,
+      679
+    ],
+    "triangles_per_actor_range_by_kind": [
+      770,
+      1230
+    ],
+    "steady_draw_calls": 171,
+    "steady_primitives": 67468
+  },
+  "sampling": {
+    "warmup_frames_per_stage": 60,
+    "measured_frames_per_stage": 120,
+    "wall_clock_metric": "Time.get_ticks_usec differences at SceneTree.process_frame boundaries",
+    "direct_script_metric": "Time.get_ticks_usec around each GDScript function call",
+    "measured_gpu_time": false,
+    "fixture_action_age_increment": "1/60 simulation seconds per presented frame when animate=true; this is a renderer load probe, not wall-time-correct normal gameplay.",
+    "bone_updates_per_second": "Every presented frame, including 75 bone-pose updates per second in uncapped Metal VSync stages. Production simulation remains 60 Hz and must be validated separately."
+  },
+  "findings": [
+    {
+      "finding": "Bone2D.rotation writes trigger the expensive deferred rendering work in the GL Compatibility path.",
+      "evidence": {
+        "gl_baseline_no_present_ms": 16.6659083333333,
+        "gl_skeleton_position_static_ms": 16.6657833333333,
+        "gl_skeleton_position_animated_ms": 16.6653916666667,
+        "gl_seven_rotations_static_ms": 24.8053,
+        "gl_seven_rotations_animated_ms": 24.68105,
+        "gl_one_rotation_static_ms": 23.5604833333333,
+        "gl_one_rotation_animated_ms": 23.4434166666667,
+        "gl_uniform_flash_only_ms": 16.664825,
+        "gl_uniform_constant_only_ms": 16.673875,
+        "gl_alpha_only_ms": 16.6674,
+        "gl_placement_only_ms": 16.66595
+      },
+      "interpretation": "Direct script calls are substantially shorter than the added frame interval. Uniform/material writes are not the primary cause. One rotation write invalidates the skeleton and invokes whole-mesh skinning."
+    },
+    {
+      "finding": "Godot cap60 plus enabled VSync can wait two refresh periods on the observed 75 Hz screen.",
+      "evidence": {
+        "metal_cap60_vsync_animated_ms": 26.6727,
+        "metal_cap60_vsync_static_ms": 26.6751833333333,
+        "metal_cap60_vsync_no_present_ms": 26.679775,
+        "metal_uncapped_vsync_animated_ms": 13.345775,
+        "metal_uncapped_vsync_static_ms": 13.338875,
+        "metal_uncapped_vsync_no_present_ms": 13.33835,
+        "metal_cap60_no_vsync_animated_ms": 16.6602833333333,
+        "metal_cap60_no_vsync_static_ms": 16.6708583333333,
+        "metal_cap60_no_vsync_no_present_ms": 16.6657083333333
+      },
+      "interpretation": "Use one presentation cadence. Uncapped Metal with enabled VSync follows the actual display refresh and preserves 60 Hz simulation. A bare renderer switch while retaining cap60 does not solve frame pacing."
+    }
+  ],
+  "upstream_source_evidence": [
+    {
+      "version_tag": "4.7.2-stable",
+      "url": "https://raw.githubusercontent.com/godotengine/godot/4.7.2-stable/scene/2d/skeleton_2d.cpp",
+      "local_file": "/tmp/nightmarket-source-skeleton_2d.cpp",
+      "lines": [
+        580,
+        614
+      ],
+      "observation": "Bone local-transform writes mark Skeleton2D dirty; its deferred update writes all seven skeleton transforms."
+    },
+    {
+      "version_tag": "4.7.2-stable",
+      "url": "https://raw.githubusercontent.com/godotengine/godot/4.7.2-stable/drivers/gles3/storage/mesh_storage.cpp",
+      "local_file": "/tmp/nightmarket-source-mesh_storage.cpp",
+      "lines": [
+        1266,
+        1284,
+        1318,
+        1351,
+        2484,
+        2535
+      ],
+      "observation": "GL skeleton updates mark the whole mesh instance dirty, upload its transform texture with glTexImage2D, and compute mesh deformation through transform feedback. These individual costs were not separately timed."
+    },
+    {
+      "version_tag": "4.7.2-stable",
+      "url": "https://raw.githubusercontent.com/godotengine/godot/4.7.2-stable/drivers/gles3/rasterizer_canvas_gles3.cpp",
+      "local_file": "/tmp/nightmarket-source-rasterizer_canvas_gles3.cpp",
+      "lines": [
+        448,
+        460
+      ],
+      "observation": "Skinned canvas mesh commands queue renderer mesh-instance updates after scene presentation."
+    }
+  ],
+  "recommended_single_production_path": {
+    "renderer": "mobile",
+    "macos_driver": "metal",
+    "vsync": "enabled",
+    "max_fps": 0,
+    "physics_hz": 60,
+    "project_settings_exact_names": {
+      "rendering/renderer/rendering_method": "mobile",
+      "rendering/rendering_device/driver.macos": "metal",
+      "display/window/vsync/vsync_mode": 1,
+      "physics/common/physics_ticks_per_second": 60
+    },
+    "existing_override_to_remove_or_replace": "rendering/renderer/rendering_method.mobile = gl_compatibility",
+    "script_change": "Delete the Engine.max_fps = 60 assignment in scripts/main.gd; default max_fps is 0.",
+    "application_feature_tag": "Mobile",
+    "no_parallel_legacy_or_alternative_animation_path": true
+  },
+  "runtime_api_verification": {
+    "method_names_confirmed_live_via_classdb": [
+      "RenderingServer.get_current_rendering_method()",
+      "RenderingServer.get_current_rendering_driver_name()"
+    ],
+    "return_types": [
+      "String",
+      "String"
+    ],
+    "arguments": [
+      [],
+      []
+    ],
+    "classdb_probe_script": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_render_apis.gd",
+    "classdb_probe_exit_code": 0,
+    "settings_probe_script": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_render_settings.gd",
+    "registered_macos_driver_default_observed": "metal",
+    "registered_vsync_default_observed": 1,
+    "note": "Final native runtime report should read actual method/driver from RenderingServer, not infer them from project configuration or headless results."
+  },
+  "normal_input_validation": {
+    "performed_by_this_subtask": false,
+    "performed_by_parent_after_production_change": true,
+    "runtime_report": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/runtime-report.json",
+    "checks": 348,
+    "failures": [],
+    "rendering_method": "mobile",
+    "rendering_driver": "metal",
+    "screen_refresh_hz": 75.0,
+    "vsync_mode": 1,
+    "max_fps": 0,
+    "physics_hz": 60,
+    "enemy_peak": 40,
+    "ally_peak": 35,
+    "result": {
+      "camp_hp": 100.0,
+      "fallen_allies": 7,
+      "kills": 171,
+      "min_camp_hp": 100.0,
+      "spell_uses": {
+        "barrier": 5,
+        "blast": 4,
+        "heal": 2,
+        "ice": 3,
+        "lightning": 1,
+        "repel": 3
+      },
+      "status": "won",
+      "summoned_allies": 42,
+      "time": 177.8666666667,
+      "wave": 6
+    },
+    "normal_speed_samples": {
+      "4": {
+        "sample_count": 76,
+        "mean_wall_frame_ms": 13.32932894736842,
+        "mean_engine_fps": 75.0
+      },
+      "6": {
+        "sample_count": 75,
+        "mean_wall_frame_ms": 13.330293333333334,
+        "mean_engine_fps": 75.0
+      }
+    }
+  },
+  "visual_evidence": {
+    "metal_fixture_screenshot": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal.png",
+    "resolution": [
+      1600,
+      900
+    ],
+    "scope": "Confirms original actor meshes and textures draw under Metal; does not replace final normal-input visual and state verification."
+  },
+  "conditions": [
+    {
+      "name": "gl_full_probe",
+      "script": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_probe.gd",
+      "data_file": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-probe.json",
+      "log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-probe.log",
+      "reproduction_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_probe.gd --rendering-method gl_compatibility --rendering-driver opengl3 > /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-probe.log 2>&1",
+      "native_exit_code": 0,
+      "renderer": "gl_compatibility",
+      "driver": "opengl3",
+      "max_fps": 60,
+      "vsync_mode": 1,
+      "results": [
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 5.51666666666667,
+            "events_us": 0.625,
+            "present_us": 555.291666666667,
+            "rules_us": 16.2333333333333,
+            "ui_us": 43.8833333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 41.0,
+          "primitives": 67468.0,
+          "stage": "animated",
+          "wall_mean_ms": 24.5559666666667
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 5.65833333333333,
+            "events_us": 0.608333333333333,
+            "present_us": 551.816666666667,
+            "rules_us": 0.125,
+            "ui_us": 43.9833333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 40.0,
+          "primitives": 67468.0,
+          "stage": "static_pose",
+          "wall_mean_ms": 24.1004083333333
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 72.525,
+            "events_us": 1.075,
+            "present_us": 0.0833333333333333,
+            "rules_us": 0.191666666666667,
+            "ui_us": 115.525
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "no_present",
+          "wall_mean_ms": 16.666525
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 11.4083333333333,
+            "events_us": 0.891666666666667,
+            "present_us": 959.591666666667,
+            "rules_us": 31.2416666666667,
+            "ui_us": 92.8333333333333
+          },
+          "draw_calls": 107.0,
+          "fps": 60.0,
+          "primitives": 4852.0,
+          "stage": "hidden_actor_meshes",
+          "wall_mean_ms": 16.6626166666667
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 5.68333333333333,
+            "events_us": 0.5,
+            "present_us": 548.9,
+            "rules_us": 15.6166666666667,
+            "ui_us": 43.5083333333333
+          },
+          "draw_calls": 106.0,
+          "fps": 43.0,
+          "primitives": 65916.0,
+          "stage": "hidden_ground_overlay",
+          "wall_mean_ms": 23.6689333333333
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 5.425,
+            "events_us": 0.491666666666667,
+            "present_us": 556.166666666667,
+            "rules_us": 15.925,
+            "ui_us": 0.075
+          },
+          "draw_calls": 171.0,
+          "fps": 40.0,
+          "primitives": 67468.0,
+          "stage": "no_ui_present",
+          "wall_mean_ms": 25.160275
+        },
+        {
+          "actors": 56,
+          "cpu_mean_us": {
+            "advance_us": 23.5416666666667,
+            "events_us": 4.18333333333333,
+            "present_us": 542.083333333333,
+            "rules_us": 1427.125,
+            "ui_us": 43.05
+          },
+          "draw_calls": 240.0,
+          "fps": 38.0,
+          "primitives": 68210.0,
+          "stage": "live_rules",
+          "wall_mean_ms": 26.147525
+        }
+      ],
+      "evidence_scope": "Controlled 64-actor fixture. The live_rules stage, where present, runs production Rules.step but does not use normal user input.",
+      "executed_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /tmp/nightmarket_perf_probe.gd > /tmp/nightmarket-perf-probe.log 2>&1",
+      "executed_command_context": "Executed while project.godot selected gl_compatibility. Reproduction command explicitly forces that backend so later production renderer changes do not affect comparison."
+    },
+    {
+      "name": "gl_property_isolation",
+      "script": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_properties.gd",
+      "data_file": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-properties.json",
+      "log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-properties.log",
+      "reproduction_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_properties.gd --rendering-method gl_compatibility --rendering-driver opengl3 > /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-properties.log 2>&1",
+      "native_exit_code": 0,
+      "renderer": "gl_compatibility",
+      "driver": "opengl3",
+      "max_fps": 60,
+      "vsync_mode": 1,
+      "results": [
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 78.0583333333333,
+            "events_us": 1.30833333333333,
+            "present_us": 0.175,
+            "rules_us": 0.258333333333333,
+            "ui_us": 114.333333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "baseline_no_present",
+          "wall_mean_ms": 16.665725
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 68.0583333333333,
+            "events_us": 1.19166666666667,
+            "present_us": 107.675,
+            "rules_us": 0.225,
+            "ui_us": 95.2666666666667
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "uniform_only",
+          "wall_mean_ms": 16.673875
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 76.325,
+            "events_us": 1.31666666666667,
+            "present_us": 99.125,
+            "rules_us": 0.3,
+            "ui_us": 113.191666666667
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "alpha_only",
+          "wall_mean_ms": 16.6674
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 13.7083333333333,
+            "events_us": 1.25,
+            "present_us": 181.633333333333,
+            "rules_us": 0.175,
+            "ui_us": 105.491666666667
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "placement_only",
+          "wall_mean_ms": 16.66595
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 16.925,
+            "events_us": 0.566666666666667,
+            "present_us": 405.158333333333,
+            "rules_us": 0.125,
+            "ui_us": 46.4583333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 42.0,
+          "primitives": 67468.0,
+          "stage": "bone_pose_static",
+          "wall_mean_ms": 24.3429
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 17.2666666666667,
+            "events_us": 0.616666666666667,
+            "present_us": 438.958333333333,
+            "rules_us": 16.175,
+            "ui_us": 47.0666666666667
+          },
+          "draw_calls": 171.0,
+          "fps": 40.0,
+          "primitives": 67468.0,
+          "stage": "bone_pose_animated",
+          "wall_mean_ms": 24.727475
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 73.45,
+            "events_us": 1.40833333333333,
+            "present_us": 119.158333333333,
+            "rules_us": 38.9166666666667,
+            "ui_us": 106.3
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "uniform_flash",
+          "wall_mean_ms": 16.664825
+        }
+      ],
+      "evidence_scope": "Controlled 64-actor fixture. The live_rules stage, where present, runs production Rules.step but does not use normal user input.",
+      "executed_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /tmp/nightmarket_perf_properties.gd > /tmp/nightmarket-perf-properties.log 2>&1",
+      "executed_command_context": "Executed while project.godot selected gl_compatibility. Reproduction command explicitly forces that backend so later production renderer changes do not affect comparison."
+    },
+    {
+      "name": "gl_bone_isolation",
+      "script": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_bones.gd",
+      "data_file": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-bones.json",
+      "log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-bones.log",
+      "reproduction_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_bones.gd --rendering-method gl_compatibility --rendering-driver opengl3 > /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-bones.log 2>&1",
+      "native_exit_code": 0,
+      "renderer": "gl_compatibility",
+      "driver": "opengl3",
+      "max_fps": 60,
+      "vsync_mode": 1,
+      "results": [
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 81.1666666666667,
+            "events_us": 1.03333333333333,
+            "present_us": 0.208333333333333,
+            "rules_us": 0.2,
+            "ui_us": 109.283333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "baseline_no_present",
+          "wall_mean_ms": 16.6659083333333
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 37.225,
+            "events_us": 1.18333333333333,
+            "present_us": 156.983333333333,
+            "rules_us": 0.175,
+            "ui_us": 101.075
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "skeleton_static",
+          "wall_mean_ms": 16.6657833333333
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 32.4333333333333,
+            "events_us": 1.08333333333333,
+            "present_us": 136.408333333333,
+            "rules_us": 32.2916666666667,
+            "ui_us": 89.15
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "skeleton_animated",
+          "wall_mean_ms": 16.6653916666667
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 24.2083333333333,
+            "events_us": 0.616666666666667,
+            "present_us": 359.891666666667,
+            "rules_us": 0.166666666666667,
+            "ui_us": 50.8583333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 41.0,
+          "primitives": 67468.0,
+          "stage": "rotations_static",
+          "wall_mean_ms": 24.8053
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 23.0416666666667,
+            "events_us": 0.691666666666667,
+            "present_us": 372.5,
+            "rules_us": 17.65,
+            "ui_us": 49.8583333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 40.0,
+          "primitives": 67468.0,
+          "stage": "rotations_animated",
+          "wall_mean_ms": 24.68105
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 23.0083333333333,
+            "events_us": 0.541666666666667,
+            "present_us": 133.5,
+            "rules_us": 0.175,
+            "ui_us": 46.5666666666667
+          },
+          "draw_calls": 171.0,
+          "fps": 43.0,
+          "primitives": 67468.0,
+          "stage": "one_rotation_static",
+          "wall_mean_ms": 23.5604833333333
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 22.8083333333333,
+            "events_us": 0.566666666666667,
+            "present_us": 133.55,
+            "rules_us": 16.175,
+            "ui_us": 46.3666666666667
+          },
+          "draw_calls": 171.0,
+          "fps": 42.0,
+          "primitives": 67468.0,
+          "stage": "one_rotation_animated",
+          "wall_mean_ms": 23.4434166666667
+        }
+      ],
+      "evidence_scope": "Controlled 64-actor fixture. The live_rules stage, where present, runs production Rules.step but does not use normal user input.",
+      "executed_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /tmp/nightmarket_perf_bones.gd > /tmp/nightmarket-perf-bones.log 2>&1",
+      "executed_command_context": "Executed while project.godot selected gl_compatibility. Reproduction command explicitly forces that backend so later production renderer changes do not affect comparison."
+    },
+    {
+      "name": "metal_cap60_vsync",
+      "script": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_metal.gd",
+      "data_file": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal.json",
+      "log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal.log",
+      "reproduction_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_metal.gd --rendering-method mobile --rendering-driver metal > /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal.log 2>&1",
+      "native_exit_code": 0,
+      "renderer": "mobile",
+      "driver": "metal",
+      "max_fps": 60,
+      "vsync_mode": 1,
+      "results": [
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 10.3166666666667,
+            "events_us": 0.941666666666667,
+            "present_us": 1180.05833333333,
+            "rules_us": 40.575,
+            "ui_us": 83.725
+          },
+          "draw_calls": 171.0,
+          "fps": 38.0,
+          "primitives": 67468.0,
+          "stage": "animated",
+          "wall_mean_ms": 26.6727
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 10.625,
+            "events_us": 0.983333333333333,
+            "present_us": 1261.61666666667,
+            "rules_us": 0.333333333333333,
+            "ui_us": 90.3
+          },
+          "draw_calls": 171.0,
+          "fps": 38.0,
+          "primitives": 67468.0,
+          "stage": "static_pose",
+          "wall_mean_ms": 26.6751833333333
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 131.841666666667,
+            "events_us": 1.70833333333333,
+            "present_us": 0.0916666666666667,
+            "rules_us": 0.258333333333333,
+            "ui_us": 168.65
+          },
+          "draw_calls": 171.0,
+          "fps": 37.0,
+          "primitives": 67468.0,
+          "stage": "no_present",
+          "wall_mean_ms": 26.679775
+        },
+        {
+          "actors": 56,
+          "cpu_mean_us": {
+            "advance_us": 49.9916666666667,
+            "events_us": 7.88333333333333,
+            "present_us": 941.675,
+            "rules_us": 2101.04166666667,
+            "ui_us": 79.1333333333333
+          },
+          "draw_calls": 240.0,
+          "fps": 37.0,
+          "primitives": 68210.0,
+          "stage": "live_rules",
+          "wall_mean_ms": 26.676325
+        }
+      ],
+      "evidence_scope": "Controlled 64-actor fixture. The live_rules stage, where present, runs production Rules.step but does not use normal user input.",
+      "executed_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /tmp/nightmarket_perf_metal.gd --rendering-method mobile --rendering-driver metal > /tmp/nightmarket-perf-metal.log 2>&1"
+    },
+    {
+      "name": "gl_uncapped_vsync",
+      "script": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_gl_uncapped.gd",
+      "data_file": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-gl-uncapped.json",
+      "log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-gl-uncapped.log",
+      "reproduction_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_gl_uncapped.gd --rendering-method gl_compatibility --rendering-driver opengl3 > /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-gl-uncapped.log 2>&1",
+      "native_exit_code": 0,
+      "renderer": "gl_compatibility",
+      "driver": "opengl3",
+      "max_fps": 0,
+      "vsync_mode": 1,
+      "results": [
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 5.95,
+            "events_us": 0.541666666666667,
+            "present_us": 563.708333333333,
+            "rules_us": 16.725,
+            "ui_us": 48.1416666666667
+          },
+          "draw_calls": 171.0,
+          "fps": 50.0,
+          "primitives": 67468.0,
+          "stage": "animated",
+          "wall_mean_ms": 20.137775
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 5.65833333333333,
+            "events_us": 0.541666666666667,
+            "present_us": 547.566666666667,
+            "rules_us": 0.125,
+            "ui_us": 45.4416666666667
+          },
+          "draw_calls": 171.0,
+          "fps": 37.0,
+          "primitives": 67468.0,
+          "stage": "static_pose",
+          "wall_mean_ms": 26.4536166666667
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 40.6416666666667,
+            "events_us": 0.633333333333333,
+            "present_us": 0.0416666666666667,
+            "rules_us": 0.116666666666667,
+            "ui_us": 58.7833333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 75.0,
+          "primitives": 67468.0,
+          "stage": "no_present",
+          "wall_mean_ms": 13.3376916666667
+        }
+      ],
+      "evidence_scope": "Controlled 64-actor fixture. The live_rules stage, where present, runs production Rules.step but does not use normal user input.",
+      "executed_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /tmp/nightmarket_perf_gl_uncapped.gd > /tmp/nightmarket-perf-gl-uncapped.log 2>&1",
+      "executed_command_context": "Executed while project.godot selected gl_compatibility. Reproduction command explicitly forces that backend so later production renderer changes do not affect comparison."
+    },
+    {
+      "name": "metal_uncapped_vsync",
+      "script": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_metal_uncapped.gd",
+      "data_file": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal-uncapped.json",
+      "log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal-uncapped.log",
+      "reproduction_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_metal_uncapped.gd --rendering-method mobile --rendering-driver metal > /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal-uncapped.log 2>&1",
+      "native_exit_code": 0,
+      "renderer": "mobile",
+      "driver": "metal",
+      "max_fps": 0,
+      "vsync_mode": 1,
+      "results": [
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 7.425,
+            "events_us": 0.683333333333333,
+            "present_us": 1048.60833333333,
+            "rules_us": 23.5666666666667,
+            "ui_us": 61.4083333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 75.0,
+          "primitives": 67468.0,
+          "stage": "animated",
+          "wall_mean_ms": 13.345775
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 7.68333333333333,
+            "events_us": 0.658333333333333,
+            "present_us": 1078.39166666667,
+            "rules_us": 0.133333333333333,
+            "ui_us": 63.0083333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 75.0,
+          "primitives": 67468.0,
+          "stage": "static_pose",
+          "wall_mean_ms": 13.338875
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 64.1666666666667,
+            "events_us": 1.35,
+            "present_us": 0.0333333333333333,
+            "rules_us": 0.25,
+            "ui_us": 108.9
+          },
+          "draw_calls": 171.0,
+          "fps": 75.0,
+          "primitives": 67468.0,
+          "stage": "no_present",
+          "wall_mean_ms": 13.33835
+        }
+      ],
+      "evidence_scope": "Controlled 64-actor fixture. The live_rules stage, where present, runs production Rules.step but does not use normal user input.",
+      "executed_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /tmp/nightmarket_perf_metal_uncapped.gd --rendering-method mobile --rendering-driver metal > /tmp/nightmarket-perf-metal-uncapped.log 2>&1"
+    },
+    {
+      "name": "metal_cap60_no_vsync",
+      "script": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_metal_no_vsync.gd",
+      "data_file": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal-no-vsync.json",
+      "log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal-no-vsync.log",
+      "reproduction_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_metal_no_vsync.gd --rendering-method mobile --rendering-driver metal > /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal-no-vsync.log 2>&1",
+      "native_exit_code": 0,
+      "renderer": "mobile",
+      "driver": "metal",
+      "max_fps": 60,
+      "vsync_mode": 0,
+      "results": [
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 10.6166666666667,
+            "events_us": 1.08333333333333,
+            "present_us": 1038.28333333333,
+            "rules_us": 30.15,
+            "ui_us": 87.2583333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "animated",
+          "wall_mean_ms": 16.6602833333333
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 11.0333333333333,
+            "events_us": 1.05833333333333,
+            "present_us": 1028.04166666667,
+            "rules_us": 0.175,
+            "ui_us": 85.5916666666667
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "static_pose",
+          "wall_mean_ms": 16.6708583333333
+        },
+        {
+          "actors": 64,
+          "cpu_mean_us": {
+            "advance_us": 99.2333333333333,
+            "events_us": 1.425,
+            "present_us": 0.0833333333333333,
+            "rules_us": 0.258333333333333,
+            "ui_us": 147.733333333333
+          },
+          "draw_calls": 171.0,
+          "fps": 60.0,
+          "primitives": 67468.0,
+          "stage": "no_present",
+          "wall_mean_ms": 16.6657083333333
+        }
+      ],
+      "evidence_scope": "Controlled 64-actor fixture. The live_rules stage, where present, runs production Rules.step but does not use normal user input.",
+      "executed_command": "/Applications/Godot.app/Contents/MacOS/Godot --path /Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot --script /tmp/nightmarket_perf_metal_no_vsync.gd --rendering-method mobile --rendering-driver metal > /tmp/nightmarket-perf-metal-no-vsync.log 2>&1"
+    }
+  ],
+  "limitations": [
+    "All diagnostic stages are controlled fixtures, not a full player-input acceptance run.",
+    "Timing conclusions are specific to this Apple M4 and observed 75 Hz screen.",
+    "The source and attribute-isolation evidence locate the expensive GL skinning path; texture upload and transform-feedback costs were not individually profiled.",
+    "The live_rules stages execute real rule code inside the fixture; they must not be presented as normal-input gameplay acceptance."
+  ],
+  "archived_artifacts": {
+    "/tmp/nightmarket_perf_probe.gd": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_probe.gd",
+    "/tmp/nightmarket-perf-probe.json": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-probe.json",
+    "/tmp/nightmarket-perf-probe.log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-probe.log",
+    "/tmp/nightmarket_perf_properties.gd": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_properties.gd",
+    "/tmp/nightmarket-perf-properties.json": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-properties.json",
+    "/tmp/nightmarket-perf-properties.log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-properties.log",
+    "/tmp/nightmarket_perf_bones.gd": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_bones.gd",
+    "/tmp/nightmarket-perf-bones.json": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-bones.json",
+    "/tmp/nightmarket-perf-bones.log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-bones.log",
+    "/tmp/nightmarket_perf_metal.gd": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_metal.gd",
+    "/tmp/nightmarket-perf-metal.json": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal.json",
+    "/tmp/nightmarket-perf-metal.log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal.log",
+    "/tmp/nightmarket_perf_gl_uncapped.gd": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_gl_uncapped.gd",
+    "/tmp/nightmarket-perf-gl-uncapped.json": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-gl-uncapped.json",
+    "/tmp/nightmarket-perf-gl-uncapped.log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-gl-uncapped.log",
+    "/tmp/nightmarket_perf_metal_uncapped.gd": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_metal_uncapped.gd",
+    "/tmp/nightmarket-perf-metal-uncapped.json": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal-uncapped.json",
+    "/tmp/nightmarket-perf-metal-uncapped.log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal-uncapped.log",
+    "/tmp/nightmarket_perf_metal_no_vsync.gd": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_perf_metal_no_vsync.gd",
+    "/tmp/nightmarket-perf-metal-no-vsync.json": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal-no-vsync.json",
+    "/tmp/nightmarket-perf-metal-no-vsync.log": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal-no-vsync.log",
+    "/tmp/nightmarket_render_apis.gd": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_render_apis.gd",
+    "/tmp/nightmarket_render_settings.gd": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket_render_settings.gd",
+    "/tmp/nightmarket-perf-metal.png": "/Volumes/zhoujie/zhouJieWork/game/ricochet-hunter-godot/art/previews/nightmarket-native/performance-diagnostics/nightmarket-perf-metal.png"
+  }
+}

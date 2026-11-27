@@ -1,0 +1,24 @@
+# Godot import cache.
+/.godot/
+
+# Python environment and bytecode.
+/art/.venv/
+__pycache__/
+
+# macOS metadata and Blender automatic backups.
+.DS_Store
+*.blend1
+
+# Local exports and scratch captures.
+/exports/
+/shots/
+
+# Generated execution logs and process markers.
+*.log
+*.pid
+
+# Verification evidence referenced by VERIFICATION.md.
+!/art/previews/nightmarket-native/rules.log
+!/art/previews/nightmarket-native/runtime-headless.log
+!/art/previews/nightmarket-native/runtime-native.log
+!/art/previews/nightmarket-native/performance-diagnostics/*.log

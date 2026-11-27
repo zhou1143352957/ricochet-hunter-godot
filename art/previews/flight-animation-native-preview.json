@@ -1,0 +1,20 @@
+{
+  "source": "native Godot production CombatEffects body rendering",
+  "scope": "Isolated production CombatEffects body rendering; fixed test projectiles, no gameplay simulation.",
+  "capture": "art/previews/flight-animation-native/report.json",
+  "output": "art/previews/flight-animation-native.gif",
+  "frames": 12,
+  "native_frame_size": [
+    96,
+    60
+  ],
+  "display_zoom": 2,
+  "resolution": [
+    720,
+    228
+  ],
+  "duration_ms": 670,
+  "palette_colors": 256,
+  "dither": "none",
+  "bytes": 219108
+}

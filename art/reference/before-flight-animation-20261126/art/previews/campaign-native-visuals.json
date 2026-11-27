@@ -1,0 +1,5683 @@
+{
+	"baseline_instances": {
+		"background": 44660950632,
+		"bridge": 45315262060,
+		"foliage": [
+			46372226672,
+			46422558323,
+			46472889978,
+			46523221629,
+			46573553280,
+			46623884931,
+			46674216582,
+			46724548233,
+			46774879884,
+			46825211535,
+			46875543186,
+			46925874837,
+			46976206488,
+			47026538139,
+			47076869790,
+			47127201441,
+			47177533092,
+			47227864743
+		],
+		"foreground": 45550143089,
+		"prop_textures": {
+			"crystal": -9223371988670609742,
+			"fern": -9223371989073262928,
+			"flower_clump": -9223371989274589521,
+			"lantern": -9223371988469283149,
+			"mushroom": -9223371988871936335,
+			"stone_cluster": -9223371989475916116
+		},
+		"props": [
+			48502933163,
+			48519710388,
+			48536487597,
+			48553264814,
+			48570042037,
+			48586819254,
+			48603596471,
+			48620373688,
+			48637150905,
+			48653928122
+		],
+		"props_root": 47278196394,
+		"river": 44677727835,
+		"stage": 44644173401
+	},
+	"chapters": [
+		{
+			"background": "res://assets/illustration/arena_forest.png",
+			"drifting_leaves": true,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"bough_left",
+				"bough_right",
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_forest.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 1.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "fern",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "fern",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "fern",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "fern",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "flower_clump",
+					"position": [
+						82.0,
+						729.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "flower_clump",
+					"position": [
+						396.0,
+						733.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-001-forest.png",
+			"theme": "forest",
+			"visible_foliage": [
+				{
+					"index": 0,
+					"instance": 46372226672,
+					"kind": "bough_left"
+				},
+				{
+					"index": 1,
+					"instance": 46422558323,
+					"kind": "bough_right"
+				},
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_bamboo.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_bamboo.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 11.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "fern",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "fern",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "fern",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "fern",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "flower_clump",
+					"position": [
+						82.0,
+						729.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "flower_clump",
+					"position": [
+						396.0,
+						733.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-011-bamboo.png",
+			"theme": "bamboo",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_meadow.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_meadow.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 21.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "flower_clump",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "flower_clump",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "flower_clump",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "flower_clump",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "flower_clump",
+					"position": [
+						82.0,
+						729.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "flower_clump",
+					"position": [
+						396.0,
+						733.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-021-meadow.png",
+			"theme": "meadow",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_ruins.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_ruins.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 31.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "mushroom",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "mushroom",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "mushroom",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "mushroom",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "lantern",
+					"position": [
+						153.0,
+						748.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "lantern",
+					"position": [
+						325.0,
+						750.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-031-ruins.png",
+			"theme": "ruins",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_autumn.png",
+			"drifting_leaves": true,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"bough_left",
+				"bough_right",
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_autumn.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 41.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "mushroom",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "mushroom",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "mushroom",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "mushroom",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/mushroom.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "flower_clump",
+					"position": [
+						82.0,
+						729.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "flower_clump",
+					"position": [
+						396.0,
+						733.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-041-autumn.png",
+			"theme": "autumn",
+			"visible_foliage": [
+				{
+					"index": 0,
+					"instance": 46372226672,
+					"kind": "bough_left"
+				},
+				{
+					"index": 1,
+					"instance": 46422558323,
+					"kind": "bough_right"
+				},
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_canyon.png",
+			"drifting_leaves": false,
+			"expected_props": 8,
+			"foliage_kinds": [
+				"reed_clump"
+			],
+			"foreground": "res://assets/illustration/foreground_canyon.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 51.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "stone_cluster",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "stone_cluster",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "stone_cluster",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "stone_cluster",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-051-canyon.png",
+			"theme": "canyon",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				}
+			],
+			"visible_props": 8
+		},
+		{
+			"background": "res://assets/illustration/arena_marsh.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_marsh.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 61.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "fern",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "fern",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "fern",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "fern",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/fern.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "flower_clump",
+					"position": [
+						82.0,
+						729.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "flower_clump",
+					"position": [
+						396.0,
+						733.0
+					],
+					"texture": "res://assets/illustration/flower_clump.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-061-marsh.png",
+			"theme": "marsh",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_cavern.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [],
+			"foreground": "res://assets/illustration/foreground_cavern.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 71.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "crystal",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "crystal",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "crystal",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "crystal",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "lantern",
+					"position": [
+						153.0,
+						748.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "lantern",
+					"position": [
+						325.0,
+						750.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-071-cavern.png",
+			"theme": "cavern",
+			"visible_foliage": [],
+			"visible_props": 10
+		},
+		{
+			"background": "res://assets/illustration/arena_snow.png",
+			"drifting_leaves": false,
+			"expected_props": 8,
+			"foliage_kinds": [
+				"reed_clump"
+			],
+			"foreground": "res://assets/illustration/foreground_snow.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 81.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "crystal",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "crystal",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "crystal",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "crystal",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/crystal.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-081-snow.png",
+			"theme": "snow",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				}
+			],
+			"visible_props": 8
+		},
+		{
+			"background": "res://assets/illustration/arena_sanctuary.png",
+			"drifting_leaves": false,
+			"expected_props": 10,
+			"foliage_kinds": [
+				"reed_clump",
+				"sprig"
+			],
+			"foreground": "res://assets/illustration/foreground_sanctuary.png",
+			"instances": {
+				"background": 44660950632,
+				"bridge": 45315262060,
+				"foliage": [
+					46372226672,
+					46422558323,
+					46472889978,
+					46523221629,
+					46573553280,
+					46623884931,
+					46674216582,
+					46724548233,
+					46774879884,
+					46825211535,
+					46875543186,
+					46925874837,
+					46976206488,
+					47026538139,
+					47076869790,
+					47127201441,
+					47177533092,
+					47227864743
+				],
+				"foreground": 45550143089,
+				"prop_textures": {
+					"crystal": -9223371988670609742,
+					"fern": -9223371989073262928,
+					"flower_clump": -9223371989274589521,
+					"lantern": -9223371988469283149,
+					"mushroom": -9223371988871936335,
+					"stone_cluster": -9223371989475916116
+				},
+				"props": [
+					48502933163,
+					48519710388,
+					48536487597,
+					48553264814,
+					48570042037,
+					48586819254,
+					48603596471,
+					48620373688,
+					48637150905,
+					48653928122
+				],
+				"props_root": 47278196394,
+				"river": 44677727835,
+				"stage": 44644173401
+			},
+			"level_id": 91.0,
+			"prop_pool_capacity": 10,
+			"props": [
+				{
+					"index": 0,
+					"instance": 48502933163,
+					"kind": "stone_cluster",
+					"position": [
+						61.0,
+						677.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 1,
+					"instance": 48519710388,
+					"kind": "stone_cluster",
+					"position": [
+						433.0,
+						687.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 2,
+					"instance": 48536487597,
+					"kind": "stone_cluster",
+					"position": [
+						130.0,
+						746.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 3,
+					"instance": 48553264814,
+					"kind": "stone_cluster",
+					"position": [
+						361.0,
+						749.0
+					],
+					"texture": "res://assets/illustration/stone_cluster.png"
+				},
+				{
+					"index": 4,
+					"instance": 48570042037,
+					"kind": "lantern",
+					"position": [
+						49.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 5,
+					"instance": 48586819254,
+					"kind": "lantern",
+					"position": [
+						117.0,
+						758.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 6,
+					"instance": 48603596471,
+					"kind": "lantern",
+					"position": [
+						375.0,
+						759.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 7,
+					"instance": 48620373688,
+					"kind": "lantern",
+					"position": [
+						436.0,
+						744.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 8,
+					"instance": 48637150905,
+					"kind": "lantern",
+					"position": [
+						153.0,
+						748.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				},
+				{
+					"index": 9,
+					"instance": 48653928122,
+					"kind": "lantern",
+					"position": [
+						325.0,
+						750.0
+					],
+					"texture": "res://assets/illustration/lantern.png"
+				}
+			],
+			"reused_instances": true,
+			"screenshot": "res://art/previews/campaign-native/level-091-sanctuary.png",
+			"theme": "sanctuary",
+			"visible_foliage": [
+				{
+					"index": 2,
+					"instance": 46472889978,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 3,
+					"instance": 46523221629,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 4,
+					"instance": 46573553280,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 5,
+					"instance": 46623884931,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 6,
+					"instance": 46674216582,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 7,
+					"instance": 46724548233,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 8,
+					"instance": 46774879884,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 9,
+					"instance": 46825211535,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 10,
+					"instance": 46875543186,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 11,
+					"instance": 46925874837,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 12,
+					"instance": 46976206488,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 13,
+					"instance": 47026538139,
+					"kind": "reed_clump"
+				},
+				{
+					"index": 14,
+					"instance": 47076869790,
+					"kind": "sprig"
+				},
+				{
+					"index": 15,
+					"instance": 47127201441,
+					"kind": "sprig"
+				},
+				{
+					"index": 16,
+					"instance": 47177533092,
+					"kind": "sprig"
+				},
+				{
+					"index": 17,
+					"instance": 47227864743,
+					"kind": "sprig"
+				}
+			],
+			"visible_props": 10
+		}
+	],
+	"checks": 1139,
+	"engine": "4.7.2-stable (official)",
+	"entry": {
+		"chapter_selection": "main._select_level + main._start_run",
+		"flight_input": "production pointer press, charge and release",
+		"rules_confirmed": true,
+		"scene": "res://scenes/main.tscn"
+	},
+	"failures": [],
+	"flights": [
+		{
+			"charge_screenshot": "res://art/previews/campaign-native/charge-fire.png",
+			"element": "fire",
+			"frames": [
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 20,
+						"spark": 0
+					},
+					"presentation_time": 3.28924333333333,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								663.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 1,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-00.png",
+					"simulation_time": 0.05,
+					"trail_points": {
+						"1": 1
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 24,
+						"spark": 0
+					},
+					"presentation_time": 3.34619633333333,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								638.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								680.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-01.png",
+					"simulation_time": 0.108333333333333,
+					"trail_points": {
+						"1": 4,
+						"2": 1
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 28,
+						"spark": 0
+					},
+					"presentation_time": 3.40623633333333,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								610.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								652.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-02.png",
+					"simulation_time": 0.175,
+					"trail_points": {
+						"1": 7,
+						"2": 4
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 29,
+						"spark": 0
+					},
+					"presentation_time": 3.47257666666666,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								582.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								624.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								670.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 3,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-03.png",
+					"simulation_time": 0.241666666666667,
+					"trail_points": {
+						"1": 11,
+						"2": 8,
+						"3": 2
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 28,
+						"spark": 0
+					},
+					"presentation_time": 3.52669133333333,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								561.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								603.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								649.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 3,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-04.png",
+					"simulation_time": 0.291666666666667,
+					"trail_points": {
+						"1": 14,
+						"2": 11,
+						"3": 5
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 35,
+						"spark": 0
+					},
+					"presentation_time": 3.579285,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								540.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								582.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								628.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								670.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 4,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-05.png",
+					"simulation_time": 0.341666666666667,
+					"trail_points": {
+						"1": 16,
+						"2": 14,
+						"3": 8,
+						"4": 3
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 38,
+						"spark": 0
+					},
+					"presentation_time": 3.632272,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								516.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								558.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								603.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								645.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 4,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-06.png",
+					"simulation_time": 0.4,
+					"trail_points": {
+						"1": 16,
+						"2": 16,
+						"3": 11,
+						"4": 6
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 41,
+						"spark": 0
+					},
+					"presentation_time": 3.687761,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								495.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								537.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								582.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								624.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								670.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-07.png",
+					"simulation_time": 0.450000000000001,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 14,
+						"4": 9,
+						"5": 3
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 46,
+						"spark": 0
+					},
+					"presentation_time": 3.73789133333333,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								474.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								516.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								561.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								603.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								649.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-08.png",
+					"simulation_time": 0.500000000000001,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 17,
+						"4": 12,
+						"5": 6
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 52,
+						"spark": 0
+					},
+					"presentation_time": 3.793882,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								449.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								491.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								537.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								579.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								624.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-09.png",
+					"simulation_time": 0.558333333333334,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 15,
+						"5": 9
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 50,
+						"spark": 0
+					},
+					"presentation_time": 3.848758,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								425.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								467.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								512.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								554.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								600.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-10.png",
+					"simulation_time": 0.616666666666667,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 12
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 61,
+						"spark": 0
+					},
+					"presentation_time": 3.901979,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								426.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								446.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								491.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								533.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								579.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-11.png",
+					"simulation_time": 0.666666666666667,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 15
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 62,
+						"spark": 0
+					},
+					"presentation_time": 3.953819,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								447.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								425.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								470.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								512.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								558.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-12.png",
+					"simulation_time": 0.716666666666667,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 69,
+						"spark": 0
+					},
+					"presentation_time": 4.02047433333333,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								475.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								433.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								442.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								484.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								530.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-13.png",
+					"simulation_time": 0.783333333333333,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 70,
+						"spark": 0
+					},
+					"presentation_time": 4.07056133333333,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								496.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								454.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								421.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								463.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								509.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-14.png",
+					"simulation_time": 0.833333333333333,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 18
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 83,
+						"spark": 0
+					},
+					"presentation_time": 4.127364,
+					"projectiles": [
+						{
+							"element": "fire",
+							"id": 1,
+							"position": [
+								240.0,
+								520.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 2,
+							"position": [
+								240.0,
+								478.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 3,
+							"position": [
+								240.0,
+								433.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 4,
+							"position": [
+								240.0,
+								439.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "fire",
+							"id": 5,
+							"position": [
+								240.0,
+								484.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-fire-15.png",
+					"simulation_time": 0.891666666666666,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				}
+			],
+			"launch_angle": -1.5707963267949,
+			"launch_power": 1.0
+		},
+		{
+			"charge_screenshot": "res://art/previews/campaign-native/charge-ice.png",
+			"element": "ice",
+			"frames": [
+				{
+					"particles": {
+						"crystal": 21,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.29757666666666,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								663.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 1,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-00.png",
+					"simulation_time": 0.05,
+					"trail_points": {
+						"1": 1
+					}
+				},
+				{
+					"particles": {
+						"crystal": 23,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.35167033333333,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								638.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								680.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-01.png",
+					"simulation_time": 0.108333333333333,
+					"trail_points": {
+						"1": 4,
+						"2": 1
+					}
+				},
+				{
+					"particles": {
+						"crystal": 24,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.40548033333333,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								617.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								659.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-02.png",
+					"simulation_time": 0.158333333333333,
+					"trail_points": {
+						"1": 7,
+						"2": 4
+					}
+				},
+				{
+					"particles": {
+						"crystal": 28,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.46183299999999,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								593.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								635.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								680.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 3,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-03.png",
+					"simulation_time": 0.216666666666667,
+					"trail_points": {
+						"1": 10,
+						"2": 7,
+						"3": 1
+					}
+				},
+				{
+					"particles": {
+						"crystal": 29,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.51429499999999,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								568.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								610.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								656.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 3,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-04.png",
+					"simulation_time": 0.275,
+					"trail_points": {
+						"1": 13,
+						"2": 10,
+						"3": 4
+					}
+				},
+				{
+					"particles": {
+						"crystal": 32,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.56979199999999,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								547.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								589.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								635.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								677.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 4,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-05.png",
+					"simulation_time": 0.325,
+					"trail_points": {
+						"1": 15,
+						"2": 13,
+						"3": 7,
+						"4": 1
+					}
+				},
+				{
+					"particles": {
+						"crystal": 36,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.635818,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								519.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								561.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								607.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								649.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 4,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-06.png",
+					"simulation_time": 0.391666666666667,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 11,
+						"4": 5
+					}
+				},
+				{
+					"particles": {
+						"crystal": 34,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.68595599999999,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								498.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								540.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								586.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								628.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								673.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-07.png",
+					"simulation_time": 0.441666666666667,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 14,
+						"4": 8,
+						"5": 2
+					}
+				},
+				{
+					"particles": {
+						"crystal": 39,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.73767633333333,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								477.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								519.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								565.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								607.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								652.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-08.png",
+					"simulation_time": 0.491666666666667,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 17,
+						"4": 11,
+						"5": 5
+					}
+				},
+				{
+					"particles": {
+						"crystal": 47,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.796288,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								453.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								495.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								540.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								582.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								628.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-09.png",
+					"simulation_time": 0.55,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 14,
+						"5": 8
+					}
+				},
+				{
+					"particles": {
+						"crystal": 51,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.846873,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								432.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								474.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								519.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								561.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								607.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-10.png",
+					"simulation_time": 0.6,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 11
+					}
+				},
+				{
+					"particles": {
+						"crystal": 61,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.905973,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								426.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								446.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								491.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								533.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								579.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-11.png",
+					"simulation_time": 0.666666666666667,
+					"trail_points": {
+						"1": 16,
+						"2": 16,
+						"3": 16,
+						"4": 16,
+						"5": 14
+					}
+				},
+				{
+					"particles": {
+						"crystal": 65,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 5.96847233333333,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								450.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								421.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								467.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								509.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								554.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-12.png",
+					"simulation_time": 0.725,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				},
+				{
+					"particles": {
+						"crystal": 69,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 6.021093,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								471.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								429.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								446.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								488.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								533.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-13.png",
+					"simulation_time": 0.775,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				},
+				{
+					"particles": {
+						"crystal": 66,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 6.08791933333333,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								499.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								457.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								418.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								460.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								505.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-14.png",
+					"simulation_time": 0.841666666666666,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				},
+				{
+					"particles": {
+						"crystal": 75,
+						"dust": 0,
+						"ember": 0,
+						"spark": 0
+					},
+					"presentation_time": 6.141368,
+					"projectiles": [
+						{
+							"element": "ice",
+							"id": 1,
+							"position": [
+								240.0,
+								524.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 2,
+							"position": [
+								240.0,
+								482.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 3,
+							"position": [
+								240.0,
+								436.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 4,
+							"position": [
+								240.0,
+								435.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "ice",
+							"id": 5,
+							"position": [
+								240.0,
+								481.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-ice-15.png",
+					"simulation_time": 0.899999999999999,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				}
+			],
+			"launch_angle": -1.5707963267949,
+			"launch_power": 1.0
+		},
+		{
+			"charge_screenshot": "res://art/previews/campaign-native/charge-storm.png",
+			"element": "storm",
+			"frames": [
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 20
+					},
+					"presentation_time": 7.30590999999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								659.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 1,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-00.png",
+					"simulation_time": 0.0583333333333333,
+					"trail_points": {
+						"1": 2
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 24
+					},
+					"presentation_time": 7.35753699999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								638.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								680.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-01.png",
+					"simulation_time": 0.108333333333333,
+					"trail_points": {
+						"1": 5,
+						"2": 1
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 24
+					},
+					"presentation_time": 7.41094399999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								617.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								659.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-02.png",
+					"simulation_time": 0.158333333333333,
+					"trail_points": {
+						"1": 8,
+						"2": 4
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 28
+					},
+					"presentation_time": 7.46098099999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								596.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								638.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 2,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-03.png",
+					"simulation_time": 0.208333333333333,
+					"trail_points": {
+						"1": 11,
+						"2": 7
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 32
+					},
+					"presentation_time": 7.51501999999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								572.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								614.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								659.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 3,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-04.png",
+					"simulation_time": 0.266666666666667,
+					"trail_points": {
+						"1": 14,
+						"2": 10,
+						"3": 3
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 36
+					},
+					"presentation_time": 7.56988499999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								551.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								593.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								638.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								680.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 4,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-05.png",
+					"simulation_time": 0.316666666666667,
+					"trail_points": {
+						"1": 16,
+						"2": 13,
+						"3": 6,
+						"4": 1
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 35
+					},
+					"presentation_time": 7.62002299999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								530.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								572.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								617.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								659.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 4,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-06.png",
+					"simulation_time": 0.366666666666667,
+					"trail_points": {
+						"1": 17,
+						"2": 16,
+						"3": 9,
+						"4": 4
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 36
+					},
+					"presentation_time": 7.67403999999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								505.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								547.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								593.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								635.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								680.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-07.png",
+					"simulation_time": 0.425,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 12,
+						"4": 7,
+						"5": 1
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 43
+					},
+					"presentation_time": 7.72823499999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								484.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								526.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								572.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								614.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								659.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-08.png",
+					"simulation_time": 0.475000000000001,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 15,
+						"4": 10,
+						"5": 4
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 45
+					},
+					"presentation_time": 7.77971233333332,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								463.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								505.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								551.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								593.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								638.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-09.png",
+					"simulation_time": 0.525000000000001,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 13,
+						"5": 7
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 50
+					},
+					"presentation_time": 7.83628999999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								439.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								481.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								526.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								568.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								614.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-10.png",
+					"simulation_time": 0.583333333333334,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 16,
+						"5": 10
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 56
+					},
+					"presentation_time": 7.88984999999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								415.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								456.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								502.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								544.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								589.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-11.png",
+					"simulation_time": 0.641666666666667,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 13
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 59
+					},
+					"presentation_time": 7.95437333333333,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								440.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								432.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								477.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								519.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								565.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-12.png",
+					"simulation_time": 0.7,
+					"trail_points": {
+						"1": 18,
+						"2": 18,
+						"3": 18,
+						"4": 18,
+						"5": 17
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 64
+					},
+					"presentation_time": 8.00571033333333,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								461.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								419.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								456.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								498.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								544.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-13.png",
+					"simulation_time": 0.75,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 61
+					},
+					"presentation_time": 8.06292999999999,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								485.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								443.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								432.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								474.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								519.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-14.png",
+					"simulation_time": 0.808333333333333,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				},
+				{
+					"particles": {
+						"crystal": 0,
+						"dust": 0,
+						"ember": 0,
+						"spark": 58
+					},
+					"presentation_time": 8.13009133333333,
+					"projectiles": [
+						{
+							"element": "storm",
+							"id": 1,
+							"position": [
+								240.0,
+								513.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 2,
+							"position": [
+								240.0,
+								471.52
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 3,
+							"position": [
+								240.0,
+								426.02
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 4,
+							"position": [
+								240.0,
+								446.0
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						},
+						{
+							"element": "storm",
+							"id": 5,
+							"position": [
+								240.0,
+								491.5
+							],
+							"velocity": [
+								0.0000000000000257175827820944,
+								-420.0
+							]
+						}
+					],
+					"rendered_projectiles": 5,
+					"screenshot": "res://art/previews/campaign-native/flight-storm-15.png",
+					"simulation_time": 0.874999999999999,
+					"trail_points": {
+						"1": 17,
+						"2": 17,
+						"3": 17,
+						"4": 17,
+						"5": 17
+					}
+				}
+			],
+			"launch_angle": -1.5707963267949,
+			"launch_power": 1.0
+		}
+	],
+	"progress_path": "user://qa/campaign-visuals-492570.json",
+	"renderer": "Apple M4",
+	"status": "pass",
+	"viewport": [
+		480,
+		800
+	]
+}

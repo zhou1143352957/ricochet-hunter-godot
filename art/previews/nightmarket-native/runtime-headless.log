@@ -1,0 +1,6 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+CASE runtime: real reel, drag, stash, keyboard and spell inputs
+CASE runtime: normal wave movement and fighting
+CASE runtime: pause, menu input isolation and restart
+PASS runtime: 77 checks; native_capture=false; stress=false
